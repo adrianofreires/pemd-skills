@@ -54,6 +54,15 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Kotler et al., 2006 | 3 | Não verificada | Leitura sugerida |
 | Homburg et al., 2015 | 3 | Não verificada | Leitura sugerida |
 
+## Dica PEMD #1
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Enciclopédia Britannica | Dica 1 | Não verificada | |
+| Shaw, J. E., 2002 | Dica 1 | Não verificada | |
+| Brown e Cassady, 1947 | Dica 1 | Não verificada | |
+| Smith, S. D., 2005 | Dica 1 | Não verificada | |
+
 ## Capítulos 4 a 6
 
 | Referência | Cap. | Situação | Observação |
