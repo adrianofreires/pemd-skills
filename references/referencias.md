@@ -111,7 +111,7 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Chapman e Milham, 2006 | 7 | Consultada | [Artigo](https://quantuxbook.com/papers/Chapman-Milham-Personas-HFES2006-0139-0330.pdf). Provável estudo dos autores da Microsoft; é mais cauteloso que o resumo do livro |
 | Klepek, 2019 | 7 | Citação confirmada | O texto do capítulo traz 2009 |
-| Cooper, 2020 | 7 | Pendente | Nota 28; a busca não localizou o artigo desse ano |
+| Cooper, 2020 (texto de 2003) | 7 | Consultada | [Ensaio no Medium](https://mralancooper.medium.com/in-1983-i-created-secret-weapons-for-interactive-design-d154eb8cfd58), enviado pelo usuário. Defende as personas de design |
 | Neil Patel (persona) | 7 | Não verificada | Nota 27 |
 | Cooper, 1999 | 7 | Conhecida, não conferida | |
 | Revella, 2015 | 7 | Conhecida, não conferida | |
@@ -120,7 +120,8 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Braga, 2018 | 7 | Não verificada | |
 | Benetti, 2021 | 7 | Não verificada | |
 | Alves e Bandeira, 2014 | 7 | Não verificada | |
-| Casos da Dove | 8 | Pendente | Notas 30 e 31; parte do relato não foi confirmada |
+| Maynard, 2016 (nota 30) | 8 | Consultada | [Texto no Medium](https://medium.com/ogilvy-on-digital-advertising/the-dove-effect-ogilvy-on-positioning-4a88f68c48bc) |
+| Business Insider, 2017 (nota 31) | 8 | Consultada | [Reportagem](https://www.businessinsider.com/doves-racist-ad-10-9-2017-10). Não menciona Índia nem problemas legais |
 | Ries e Trout, 2009 | 8 | Conhecida, não conferida | |
 | Chaffey e Smith, 2017 | 8 | Conhecida, não conferida | |
 | Miceli e Salvador, 2017 | 8 | Não verificada | |
@@ -140,3 +141,38 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Salminen et al., 2021 | 7 | Consultada | [Revisão sobre personas baseadas em dados](https://research.utu.fi/converis/portal/detail/Publication/56622282?lang=en_US), lido o resumo |
 | NPR, 2021 (contrato JEDI) | 9 | Consultada | [Reportagem](https://www.npr.org/2021/07/06/1013420036/pentagon-scraps-10-billion-contract-with-microsoft-bitterly-contested-by-amazon) |
+
+## Capítulos 11 e 12 e Dica PEMD #5
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Hopkins, 1923 | 11 | Conhecida, não conferida | *Scientific Advertising* |
+| ANA (nota 33) | 11 | Não verificada | |
+| Common Language Marketing Dictionary (nota 34) | 11 | Não verificada | |
+| Drucker, 2021 | 12 | Conhecida, não conferida | |
+| Porter, 1996 | 12 | Conhecida, não conferida | *What is strategy?* |
+| Gilligan, Wilson e Hines, 2019 | 12 | Conhecida, não conferida | Base do Quadro 5 |
+| Porter, 1980 | Dica 5 | Conhecida, não conferida | |
+| Rumelt, 1974 | Dica 5 | Conhecida, não conferida | |
+| Mintzberg, Ahlstrand e Lampel, 2010 | Dica 5 | Conhecida, não conferida | |
+| Ansoff, 1977 | Dica 5 | Não verificada | |
+| Drucker, 1975 e 1994 | Dica 5 | Não verificada | |
+| French, 2009 | Dica 5 | Não verificada | |
+| Barney, 2007 | Dica 5 | Não verificada | |
+| Rangnekar, 2018 | Dica 5 | Não verificada | |
+| Motta, 1995 | Dica 5 | Não verificada | |
+| Viljoen, 1994 | Dica 5 | Não verificada | |
+| Wright, Kroll e Parnell, 2000 | Dica 5 | Não verificada | |
+| Greenwald e Kahn, 2006 | Dica 5 | Não verificada | Não vi na lista de referências enviada |
+| Drska e Manzoni Jr., 2015 | Dica 5 | Não verificada | |
+| Singer, 2008 | Dica 5 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Migalhas (LGPD e marketing) | 11 | Consultada | [Artigo](https://www.migalhas.com.br/depeso/341746/a-lgpd-e-o-marketing), lidos trechos |
+| QSRweb, 2010 (KFC) | 12 | Consultada | [Notícia](https://www.qsrweb.com/news/kfc-presents-susan-g-komen-with-42-million-check) |
+| Consumerist, 2011 (KFC) | 12 | Consultada | [Notícia](https://consumerist.com/2011/06/20/utah-kfc-buy-humongous-sugary-drink-and-well-contribute-1-to-diabetes-research/) |
+| Senado Notícias, 2026 (streaming) | Dica 5 | Consultada | [Notícia](https://www12.senado.leg.br/noticias/materias/2026/01/29/projeto-que-regulamenta-e-tributa-servicos-de-streaming-retorna-ao-senado) |
+
