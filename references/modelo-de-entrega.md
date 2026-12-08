@@ -30,7 +30,7 @@ Cada informação leva uma marca:
 
 O que não foi obtido aparece como `Lacuna`. Nunca preencha uma lacuna com suposição sem marca.
 
-Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. Use verde para positivo, vermelho para negativo e laranja ou cinza para neutro, sempre com legenda.
+Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. Use verde para positivo, vermelho para negativo e laranja ou cinza para neutro. A cor nunca vai sozinha: cada nível tem também um símbolo ou palavra própria (por exemplo, `✓ bom`, `~ médio`, `✕ ruim`, `– não se aplica`), com legenda.
 
 ## 4. Análise
 

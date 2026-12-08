@@ -1,0 +1,97 @@
+---
+name: macro-peste
+description: Etapa 1 do PEMD, análise do macroambiente com os fatores PESTE. Use quando o usuário quiser fazer uma análise PEST, PESTE ou PESTEL, levantar fatores políticos, legais, econômicos, socioculturais, tecnológicos e naturais, montar cenários ou identificar oportunidades e ameaças externas de um cliente.
+---
+
+# Macroambiente: PESTE (Etapa 1)
+
+Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
+
+O macroambiente reúne o que a organização não controla e que afeta todo o setor. É a primeira análise do Diagnóstico e alimenta as oportunidades e ameaças da SWOT.
+
+## 1. Peça os dados
+
+| Dado | Para quê | Obrigatório |
+| --- | --- | --- |
+| Objeto do PEMD aprovado (Etapa 0) | Limitar a análise | Sim |
+| Setor e lugares onde atua (cidade, estado, países) | Escolher fontes e leis | Sim |
+| Horizonte do plano | Separar o que pesa agora do que é distante | Sim |
+| Órgãos reguladores e conselhos de classe que já conhece | Ponto de partida legal | Sim |
+| Quem valida questões legais | Não decidir lei sem especialista | Recomendado |
+| Mudanças que o cliente já sente ou teme | Hipóteses iniciais | Recomendado |
+| Vendas, custos e sazonalidade por período | Ver efeitos externos nos números | Opcional |
+| Tempo disponível | Ajustar a profundidade | Sim |
+
+Sem a Etapa 0, avise que o resultado é rascunho.
+
+## 2. Fontes
+
+Use dados atuais, com fonte e data. Ordem de preferência (*complemento de fora do PEMD*):
+
+1. Oficiais: texto da lei, sites das agências, IBGE, Banco Central.
+2. Pesquisas setoriais com método declarado.
+3. Imprensa especializada, inclusive em inglês.
+4. Blogs e sites de avaliação, só como pista a confirmar.
+
+## 3. Passo a passo
+
+### 3.1 Lista longa
+
+Levante de 8 a 12 variáveis por fator, priorizando o que toca o digital.
+
+| Fator | O que olhar |
+| --- | --- |
+| Políticos e legais | Leis do negócio, trabalhistas, tributárias, de consumo, ambientais e de acessibilidade; proteção de dados; agências, conselhos e autorregulação (como o CONAR); sindicatos e grupos de pressão; estabilidade política; leis de outros países, se houver atuação fora |
+| Econômicos | Poder de compra e padrão de gasto, juros, inflação, emprego, renda, impostos, câmbio, PIB, custo de energia e de conexão |
+| Socioculturais | Barreiras ao uso da internet (benefício percebido, confiança, habilidade, custo), valores e estilo de vida, idade e escolaridade da população, exclusão digital, diferenças regionais e culturais, linguagem e tom, diversidade |
+| Tecnológicos | Novas tecnologias e produtos, inteligência artificial, automação de marketing, nuvem, mudanças em plataformas, diferenças de tecnologia entre concorrentes |
+| Naturais | Clima e eventos extremos, matérias-primas, água e energia, poluição, crises sanitárias |
+
+Políticos e legais ficam juntos; separe se fizer sentido para o cliente.
+
+### 3.2 Classifique e encaminhe
+
+- Marque cada variável como **oportunidade** ou **ameaça** para esta organização.
+- O que for relevante mas fora da alçada do Marketing vai para o responsável, com o registro de quem recebeu.
+- Ligue os fatores entre si: uma mudança tecnológica costuma mexer em leis, costumes e economia.
+
+### 3.3 Priorize
+
+Reconheça todas as variáveis, mas detalhe de 3 a 5 por fator. Para escolher, dê notas de 1 a 5 para o impacto e para a chance de acontecer dentro do horizonte (*complemento de fora do PEMD*). Em microempresas, reduza a quantidade e registre o corte.
+
+### 3.4 Crenças, implicações e o que fazer
+
+Para cada variável priorizada:
+
+| Crença (o que deve acontecer no horizonte) | Implicações para a organização e o mercado | O que precisa estar na estratégia | Evidência | Sinal a acompanhar |
+| --- | --- | --- | --- | --- |
+
+Crença sem evidência não entra. Toda crença é uma estimativa, com premissa. A coluna de sinal e a data de revisão são *complemento de fora do PEMD*.
+
+### 3.5 Cenários (recomendado)
+
+Monte ao menos três: **pessimista** (as piores hipóteses), **realista** (o mais provável) e **otimista** (as melhores). Diga o que muda para a marca em cada um. Cenário é estimativa, não previsão.
+
+### 3.6 Ações imediatas
+
+Separe as mudanças que permitem agir já, sem esperar o plano tático.
+
+## 4. Cuidados
+
+- **Lei muda.** Confira o texto vigente na data do trabalho. Não use listas de agências ou tecnologias copiadas de livros.
+- **Proteção de dados (LGPD):** avisar o titular não basta; todo tratamento precisa de uma das bases legais da lei. O teto de multa por infração não limita a indenização por danos. Agentes de pequeno porte podem ser dispensados de nomear encarregado, mas precisam de um canal para os titulares. Se o público inclui crianças ou adolescentes, confira também o ECA Digital. Isto não é parecer jurídico.
+- **Tecnologia da moda:** "todo mundo está lá" não é motivo para investir. Procure evidência de uso pelo público do cliente.
+- **Setor muito regulado:** garanta apoio da direção, aloque processos e recursos, trabalhe junto com o jurídico, conte com mais prazo e planeje como distribuir o conteúdo.
+- **Neutralidade:** descreva fatores políticos sem tomar partido e não acuse empresas sem fonte.
+
+## 5. Entrega
+
+Use o modelo de entrega, com: lista completa por fator; variáveis priorizadas e a tabela 3.4; cenários; ações imediatas; temas repassados a outras áreas.
+
+## 6. Pronto para avançar quando
+
+- Os cinco fatores foram analisados, ou a ausência está justificada.
+- Cada variável priorizada tem evidência, data e classificação.
+- O que é legal e relevante foi validado por quem entende, ou está marcado como pendente.
+
+**Próximo passo:** auditorias do microambiente, começando pelas capacidades internas (skill ainda não criada).

@@ -48,7 +48,30 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** a diretriz de acessibilidade [WCAG, critério 1.4.1](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color) pede que a cor não seja o único meio visual de transmitir informação; quem não distingue as cores perde a avaliação.
 - **Força:** alta como padrão técnico (diretriz do W3C, não um estudo). Ela foi escrita para conteúdo web; aplicar a relatórios é uma extensão.
 - **Proposta:** manter as cores e acrescentar um símbolo ou palavra diferente para cada nível, inclusive o médio.
+- **Decisão:** adotada em 08/12/2026.
+
+## D7. Cenários extremos (cap. 25)
+
+- **Metodologia:** montar três cenários; o pessimista com as piores hipóteses imagináveis e o otimista como um mundo ideal.
+- **Outras fontes:** [Schoemaker, 1995](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf) trata os mundos "tudo bom" e "tudo ruim" como ponto de partida, pede coerência interna e plausibilidade e sugere sinais de alerta para cada cenário.
+- **Força:** moderada a baixa (artigo de método, com casos e experimentos pequenos com estudantes; não mede resultado nas empresas).
+- **Proposta:** manter os três cenários, cada um plausível, coerente e com sinais a acompanhar.
 - **Decisão:** pendente.
+
+## D8. Hype Cycle como medida de adoção (cap. 25)
+
+- **Metodologia:** usar o Hype Cycle do Gartner para ver o grau de adoção de tecnologias, como alerta contra modismos.
+- **Outras fontes:** uma revisão crítica encontrou incoerências entre o modelo e os próprios dados do Gartner ([Dedehayir e Steinert, 2016](https://doi.org/10.1016/j.techfore.2016.04.005), não lido na íntegra).
+- **Força:** limitada nesta checagem (só o resumo).
+- **Proposta:** usar como termômetro de expectativas, não como medida de adoção nem previsão; decidir pela evidência de uso do público do cliente.
+- **Decisão:** pendente.
+
+## D9. Uso de dados com simples conhecimento do titular (Dica PEMD #10)
+
+- **Metodologia (texto de convidada):** não haveria impedimento ao uso dos dados se o titular souber como serão usados; o limite de R$ 50 milhões aparece ligado ao ressarcimento de danos.
+- **Outras fontes:** a LGPD só permite o tratamento nas hipóteses legais (art. 7º), e os R$ 50 milhões são o teto da [multa administrativa por infração](https://www.gov.br/participamaisbrasil/blob/baixar/5275) (art. 52).
+- **Força:** é o texto da lei.
+- **Decisão:** não depende de escolha. Vale a lei; a regra 12 já exige base legal.
 
 ---
 

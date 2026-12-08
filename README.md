@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.1.1: a Etapa 0 (Setup) está pronta para teste. As etapas 1 a 3 ainda não têm skills.
+Versão 0.2.0: a Etapa 0 (Setup) e o macroambiente da Etapa 1 estão prontos para teste. O restante ainda não tem skills.
 
 ## Instalação
 
@@ -26,6 +26,7 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | `/pemd:stakeholders` | Listar, classificar e selecionar os públicos |
 | `/pemd:competidores` | Escolher concorrentes e benchmarks e comparar atributos |
 | `/pemd:portfolio-canais` | Mapear os canais e fechar o setup |
+| `/pemd:macro-peste` | Analisar o macroambiente, priorizar e montar cenários |
 
 Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta do cliente. **Não envie dados de clientes para este repositório.**
 
@@ -35,6 +36,7 @@ Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta 
 | --- | --- |
 | `skills/iniciar/` | Porta de entrada |
 | `etapa-0-setup/` | Skills do Setup |
+| `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Documentos

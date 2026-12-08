@@ -279,3 +279,23 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | WCAG, critério 1.4.1 (uso de cor) | 23 | Citação confirmada | [W3C](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color), lido por trechos de busca |
 
+## Capítulos 25 e 26
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Rezende, 2018; Maçães, 2019 | 25 | Conhecida, não conferida | Definições dos fatores |
+| Singh e Pereira, 2005; Singh, Park e Kalliny, 2012; Benmamoun e outros, 2016; Cowan, 2019; Shi e Xu, 2020 | 25 | Não verificada | Adaptação cultural de sites; conferir antes da skill de experiência no site |
+| Orgaz, 2022 | 25 | Não verificada | |
+| Suzuki e outros, 2020 | 25 | Não verificada | |
+| Gartner, Hype Cycle for Emerging Technologies, 2022 | 25 | Conhecida, não conferida | Figura datada |
+| Yanaze e outros, 2013 | 26 | Conhecida, não conferida | Qualidade acima de volume nos dados |
+| LGPD, Lei 13.709/2018, e Resolução CD/ANPD 2/2022 | 25 (Dica #10) | Citação confirmada | [Multa](https://www.gov.br/participamaisbrasil/blob/baixar/5275) e [agentes de pequeno porte](https://www.normasbrasil.com.br/norma/resolucao-2-2022_426801.html) |
+| Notas 63 a 72 | 25 | Pendente | Conteúdo não recebido; a 63 não apareceu nas telas |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Schoemaker, 1995 | 25 | Consultada | [Sloan Management Review](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf) |
+| Dedehayir e Steinert, 2016 | 25 | Citação confirmada | [DOI](https://doi.org/10.1016/j.techfore.2016.04.005), não lido na íntegra |
+
