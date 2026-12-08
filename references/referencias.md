@@ -176,3 +176,34 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Consumerist, 2011 (KFC) | 12 | Consultada | [Notícia](https://consumerist.com/2011/06/20/utah-kfc-buy-humongous-sugary-drink-and-well-contribute-1-to-diabetes-research/) |
 | Senado Notícias, 2026 (streaming) | Dica 5 | Consultada | [Notícia](https://www12.senado.leg.br/noticias/materias/2026/01/29/projeto-que-regulamenta-e-tributa-servicos-de-streaming-retorna-ao-senado) |
 
+## Capítulos 13 a 16 e Dicas PEMD #6 a #8
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Carvalho e Salgado, 2015 | 13 | Não verificada | Obra do próprio autor |
+| Drucker, 2021 | 13 | Não verificada | |
+| Strauss, El-Ansary e Frost, 2006 | 13 | Conhecida, não conferida | Plano de guardanapo |
+| Miceli e Salvador, 2017 | 14 | Não verificada | |
+| Gartner, 2021 | 16 | Citação confirmada | Base do Quadro 8; é um modelo de comércio digital |
+| Pesquisa MIT e Deloitte | 16 | Não verificada | |
+| FutureGov | 16 | Não verificada | |
+| Daniel, 1992 | 16 | Não verificada | |
+| LeCounte, 2020 | 16 | Não verificada | Conferir o ano na lista de referências |
+| Weston, 2020 | 16 | Não verificada | |
+| Bresciani e outros, 2021 | 16 | Não verificada | |
+| Levitt, 1960 | 16 | Conhecida, não conferida | |
+| Bylinsky e Moore, 1987 | 16 | Não verificada | |
+| Sharma e Sheth, 2004 | 16 | Não verificada | |
+| Fernandes e Oliveira, 2021 | 16 | Não verificada | |
+| Maçães, 2019 | 16 | Não verificada | |
+| Hawking, 2018 | Dica 8 | Não verificada | |
+| Data Center Frontier | Dica 8 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gartner, página do modelo | 16 | Consultada | [Página](https://www.gartner.co.uk/en/marketing/research/digital-commerce-marketing-maturity-framework), trecho de apresentação |
+| Jackson e Foucault Welles (#myNYPD) | Dica 7 | Consultada | [Artigo](https://people.southwestern.edu/~bednarb/methods/articles/jackson-foucault-welles.pdf), lidos trechos |
+| WhatsApp, perguntas sobre privacidade | Dica 8 | Consultada | [Página](https://www.whatsapp.com/privacyquestions) |
+| Forbes Brasil, 2021 (ConectCar) | Dica 8 | Consultada | [Notícia](https://forbes.com.br/forbes-money/2021/06/ultrapar-vende-a-porto-seguro-participacao-na-conectcar-por-r-165-milhoes/) |
