@@ -179,8 +179,8 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D24. Comentário espontâneo como evidência (cap. 36)
 
 - **Metodologia:** todo comentário espontâneo deve ser levado em conta, sem necessidade de validação estatística.
-- **Outras fontes:** o sentimento medido muda conforme o lugar onde se escuta, e olhar um só canal ou somar tudo pode enganar ([Schweidel e Moe, 2014](https://doi.org/10.1509/jmr.12.0424), lido só por resumos).
-- **Força:** moderada (estudo revisado por pares, com poucas marcas).
+- **Outras fontes:** o sentimento muda conforme o lugar onde se escuta. Numa marca de software, a média simples dos comentários não acompanhou a pesquisa com clientes (correlação de -0,002), e uma medida ajustada por canal acompanhou melhor (0,60) ([Schweidel e Moe, 2014](https://doi.org/10.1509/jmr.12.0424); lida a [versão de trabalho de 2012](https://thearf-org-unified-admin.s3.amazonaws.com/MSI/2020/06/MSI_Report_12-100.pdf)).
+- **Força:** moderada (a comparação com pesquisa é de uma só marca).
 - **Proposta:** continuar lendo e respondendo cada comentário, mas não tratá-lo como opinião do público: relatar "o que apareceu", por canal, sem "X% do público pensa". Se uma decisão depender disso, confirmar com pesquisa.
 - **Decisão:** pendente.
 

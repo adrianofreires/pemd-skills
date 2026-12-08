@@ -418,5 +418,5 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Referência | Cap. | Situação | Observação |
 | --- | --- | --- | --- |
 | Rathje et al., 2024 | 36 | Consultada | [DOI](https://doi.org/10.1073/pnas.2308950121); texto integral no PubMed Central, lido nos trechos de método e resultados |
-| Schweidel e Moe, 2014 | 36 | Citação confirmada | [DOI](https://doi.org/10.1509/jmr.12.0424); só resumos de terceiros |
+| Schweidel e Moe, 2014 | 36 | Consultada | [DOI](https://doi.org/10.1509/jmr.12.0424); lida a versão de trabalho do MSI (2012), por resumo automático |
 | Meta, Emplifi, YouTube | 36 | Consultada | Trechos de busca |
