@@ -9,4 +9,5 @@
 7. **Qualquer setor.** Em organizações públicas ou sem fins lucrativos, o resultado esperado pode não ser financeiro.
 8. **Independência.** Nenhuma skill depende de outro plugin.
 9. **Privacidade.** Dados de clientes não entram neste repositório.
-10. **Segmentação, não persona.** Públicos são descritos por segmentos baseados em dados, nunca por personagens fictícios.
+10. **Segmentação, não persona.** Públicos são descritos por segmentos baseados em dados, nunca por personagens fictícios. Quem pedir uma persona recebe uma ficha de segmento.
+11. **Pesquisa rastreável.** Dado vindo de entrevista ou enquete registra quem respondeu, quantos, quais perguntas, quem perguntou, o formato e o momento.

@@ -104,3 +104,39 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Hernandez et al., 2020 | 6 | Não verificada | |
 | Gibbs et al., 2020 | 6 | Não verificada | |
 | Benítez-Martínez et al., 2021 | 6 | Não verificada | |
+
+## Capítulos 7 a 10 e Dicas PEMD #3 e #4
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Chapman e Milham, 2006 | 7 | Consultada | [Artigo](https://quantuxbook.com/papers/Chapman-Milham-Personas-HFES2006-0139-0330.pdf). Provável estudo dos autores da Microsoft; é mais cauteloso que o resumo do livro |
+| Klepek, 2019 | 7 | Citação confirmada | O texto do capítulo traz 2009 |
+| Cooper, 2020 | 7 | Pendente | Nota 28; a busca não localizou o artigo desse ano |
+| Neil Patel (persona) | 7 | Não verificada | Nota 27 |
+| Cooper, 1999 | 7 | Conhecida, não conferida | |
+| Revella, 2015 | 7 | Conhecida, não conferida | |
+| Malhotra, 2019 | 7 | Conhecida, não conferida | |
+| Argenti, 2014 | 7 | Conhecida, não conferida | |
+| Braga, 2018 | 7 | Não verificada | |
+| Benetti, 2021 | 7 | Não verificada | |
+| Alves e Bandeira, 2014 | 7 | Não verificada | |
+| Casos da Dove | 8 | Pendente | Notas 30 e 31; parte do relato não foi confirmada |
+| Ries e Trout, 2009 | 8 | Conhecida, não conferida | |
+| Chaffey e Smith, 2017 | 8 | Conhecida, não conferida | |
+| Miceli e Salvador, 2017 | 8 | Não verificada | |
+| Kotler e Pfoertsch, 2007 | 9 | Conhecida, não conferida | |
+| Strauss et al., 2006 | 9 | Não verificada | |
+| Scheiner e Menezes, 2019 | 9 | Não verificada | |
+| Sá et al., 2014 | 9 | Não verificada | |
+| Gummesson, 2009 | 10 | Conhecida, não conferida | |
+| Sterne, 2010 | 10 | Conhecida, não conferida | |
+| Berry, 1983 | 10 | Conhecida, não conferida | |
+| Marques, 2012 | 10 | Não verificada | |
+| Haythornthwaite, 2009 | 10 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Salminen et al., 2021 | 7 | Consultada | [Revisão sobre personas baseadas em dados](https://research.utu.fi/converis/portal/detail/Publication/56622282?lang=en_US), lido o resumo |
+| NPR, 2021 (contrato JEDI) | 9 | Consultada | [Reportagem](https://www.npr.org/2021/07/06/1013420036/pentagon-scraps-10-billion-contract-with-microsoft-bitterly-contested-by-amazon) |
