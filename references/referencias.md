@@ -227,3 +227,24 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | The Strategy Bridge (Clausewitz) | 16 | Consultada | [Artigo](https://thestrategybridge.org/the-bridge/2016/12/18/tactical-and-strategic-interdependence), lidos trechos |
 | Inquirer, 2016 (MySpace) | 17 | Consultada | [Notícia](https://technology.inquirer.net/?p=46572) |
 | Meta, 2019 (termos do Facebook) | 17 | Consultada | [Comunicado](https://about.fb.com/news/2019/06/updating-our-terms/) |
+
+## Capítulos 18 a 20
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Pinheiro e Gullo, 2014 | 20 | Não verificada | Definição de stakeholder |
+| Eden e Ackermann, 1998 | 20 | Não verificada | Grade conferida pela descrição de Bryson, 2004 |
+| Ackermann e Eden, 2011 | 20 | Não verificada | |
+| Kotler e Keller, 2019 | 20 | Não verificada | Ciclo colaborador, cliente e investidor |
+| Notas 47 e 48 | 20 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor neste trecho)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Mitchell, Agle e Wood, 1997 | 20 | Consultada | [DOI](https://doi.org/10.5465/amr.1997.9711022105) |
+| Bryson, 2004 | 20 | Consultada | [DOI](https://doi.org/10.1080/14719030410001675722) |
+| Mittal e outros, 2023 | 20 | Consultada | [DOI](https://doi.org/10.1007/s11002-023-09671-w) |
+| Otto, Szymanski e Varadarajan, 2019 | 20 | Consultada | [DOI](https://doi.org/10.1007/s11747-019-00657-7) |
+| Morgan e Rego, 2006 | 20 | Citação confirmada | [DOI](https://doi.org/10.1287/mksc.1050.0180), não lido na íntegra |
+

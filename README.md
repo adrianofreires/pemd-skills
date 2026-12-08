@@ -23,3 +23,4 @@ Em construção. Ainda não há skills instaláveis.
 
 - [Regras das skills](references/regras-das-skills.md)
 - [Controle de referências](references/referencias.md)
+- [Divergências com outras fontes](references/divergencias.md)
