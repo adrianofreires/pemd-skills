@@ -115,7 +115,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 86 sites, SimilarWeb e Google Analytics andaram muito juntos em visitas (r = 0,95) e visitantes únicos (r = 0,97), e bem menos em rejeição (r = 0,46) e duração (r = 0,54) ([Jansen et al., 2022](https://doi.org/10.1371/journal.pone.0268212)).
 - **Força:** moderada. Artigo revisado por pares, 12 meses de dados (2019 e 2020), maioria de sites de conteúdo dos EUA, sem uma medida verdadeira de referência.
 - **Proposta:** ordenar as marcas só por visitas e visitantes estimados; mostrar rejeição e duração de concorrentes como pista fraca, sem concluir quem é melhor. O estudo apoia o autor no volume.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D16. Regra dos dois cliques (cap. 32)
 
@@ -123,7 +123,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** a [Nielsen Norman Group](https://www.nngroup.com/articles/3-click-rule/) afirma que limites de cliques não têm apoio em estudos publicados e cita um teste em que passar de três cliques não aumentou o abandono (original não lido). Já um experimento mostrou que estruturas mais fundas pioram a busca ([Larson e Czerwinski, 1998](https://doi.org/10.1145/274644.274649)).
 - **Força:** limitada a moderada.
 - **Proposta:** usar os dois cliques como alerta para investigar, não como reprovação; o que decide é a pessoa achar o que procura.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D17. No máximo oito itens no menu (cap. 32)
 
@@ -131,7 +131,28 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** com 512 páginas, três níveis de 8 opções foram mais lentos (58 s em média) que dois níveis de 16 e 32 (36 s) ou de 32 e 16 (46 s) ([Larson e Czerwinski, 1998](https://doi.org/10.1145/274644.274649)).
 - **Força:** moderada. Experimento com 19 usuários experientes, em 1998, em páginas de links no computador; não testa menus de celular.
 - **Proposta:** oito como referência para revisar, não como limite; com muitos itens, agrupar com nomes claros antes de criar mais um nível.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
+
+## D18. Ferramentas automáticas e acessibilidade (cap. 34)
+
+- **Metodologia:** as ferramentas automáticas detectam quase todos os problemas; a análise usa GTmetrix e os validadores de HTML e CSS.
+- **Outras fontes:** o W3C afirma que [nenhuma ferramenta sozinha determina](https://www.w3.org/WAI/test-evaluate/) se um site é acessível. Seis ferramentas cobriam no máximo 50% dos critérios da WCAG 2.0 e achavam de 14% a 38% das violações ([Vigo et al., 2013](https://doi.org/10.1145/2461121.2461124), lido só o resumo). As três do livro medem velocidade e código.
+- **Força:** alta para o ponto principal (orientação do W3C); o estudo é antigo.
+- **Proposta:** acrescentar um verificador de acessibilidade (WAVE, Lighthouse ou AccessMonitor) e um roteiro manual curto: só teclado, contraste, texto alternativo, zoom de 200%, rótulos de formulário, legendas e leitor de tela nas tarefas principais.
+- **Decisão:** pendente. A skill já não declara acessibilidade com base nas três ferramentas.
+
+## D19. Números sobre velocidade (cap. 34)
+
+- **Metodologia:** quem espera cinco segundos tende a não voltar; meio segundo a mais pode derrubar o tráfego em 20% (estudos do Google).
+- **Outras fontes:** os 20% vêm de uma comparação em que a página também passou de 10 para 30 resultados ([relato da palestra](https://blog.codinghorror.com/speed-still-matters/)). Num experimento controlado só com atraso, de 100 a 400 ms, as buscas caíram de 0,2% a 0,6% ([Google, 2009](https://research.google/blog/speed-matters/)). A regra dos cinco segundos não foi conferida.
+- **Força:** boa para o experimento (controlado, publicado pela própria empresa, sobre um buscador, em 2009).
+- **Decisão:** não depende de escolha. Pela regra 14, esses números não entram nas entregas. Velocidade continua importando.
+
+## D20. Métricas de desempenho atuais (cap. 34)
+
+- **Metodologia:** LCP, TBT e CLS como principais; o TTI viria de acessos reais.
+- **Outras fontes:** os [Core Web Vitals](https://web.dev/articles/vitals) hoje são LCP, INP e CLS, medidos em visitas reais; o TBT é medida de laboratório que aproxima o INP.
+- **Decisão:** atualização de fato, já aplicada (regra 4).
 
 ---
 

@@ -61,7 +61,9 @@ Métricas mínimas, mesmo em empresa pequena. Acrescente as que a empresa valori
 - Use **a mesma ferramenta para todas as marcas**, incluindo a própria. Não compare o seu analytics com a estimativa do concorrente.
 - Opções gratuitas ou com plano grátis: SimilarWeb (preferência do autor; pode não mostrar sites muito pequenos), Semrush, Ubersuggest, SpyFu, WooRank, Website Grader, Nibbler, Sitechecker. Paga: Comscore. Ferramentas mudam: confirme que existem e o que o plano mostra.
 - Google Trends não serve para comparar audiência (use na auditoria de SEO).
-- Todo número de concorrente é `Estimado`. As estimativas são imprecisas; o que vale é a posição relativa entre as marcas.
+- Todo número de concorrente é `Estimado`.
+- Ordene as marcas só por **visitas e visitantes** estimados: aí a posição relativa tende a se manter.
+- Rejeição e duração de concorrentes são pista fraca: se mostrar, não conclua quem é melhor. *Ajuste de fora do PEMD:* nessas duas, as estimativas acompanham bem menos o Google Analytics do próprio site ([Jansen et al., 2022](https://doi.org/10.1371/journal.pone.0268212)).
 - Compare com sites do mesmo tipo: loja virtual, portal de notícias e site institucional têm padrões diferentes.
 - Registre ferramenta, plano, país e período de cada coleta.
 

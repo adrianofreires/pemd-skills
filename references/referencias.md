@@ -358,3 +358,27 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Google Analytics, definição de rejeição no GA4 | 30 | Consultada | [Ajuda](https://support.google.com/analytics/answer/12195621) |
 | Google, fatores da busca local | 32 | Consultada | [Ajuda](https://support.google.com/business/answer/7091); tratar na auditoria de SEO |
 | Compete.com encerrado em 31/12/2016 | 30 | Consultada | [Wikipedia](https://en.wikipedia.org/wiki/Compete.com); o livro ainda cita |
+
+## Capítulos 33 e 34
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Carvalho, 2006, usabilidade | 33 | Pendente | |
+| Jakob Nielsen (NN/g), Steve Krug, Peep Laja (CXL) | 33 | Conhecida, não conferida | Leituras indicadas |
+| Estudo de carrossel da Universidade de Notre Dame, 2013 | 33 | Consultada | [Original](https://erikrunyon.com/2013/07/carousel-interaction-stats/), visto por trechos de busca; mede cliques, não conversão |
+| Nielsen Norman Group, carrossel automático | 33 | Conhecida, não conferida | |
+| London, 2016, cinco segundos | 34 | Não verificada | Ver D19 |
+| Banco Mundial, 2023, acesso à internet | 34 | Não verificada | Pesquisar dado atual antes de usar |
+| W3C, quatro princípios de acessibilidade | 34 | Conhecida, não conferida | |
+| GTmetrix e validadores do W3C | 34 | Conhecida, não conferida | |
+| Notas 90 a 93 | 33 e 34 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| W3C WAI, avaliação de acessibilidade | 34 | Consultada | [Página](https://www.w3.org/WAI/test-evaluate/); trechos de busca |
+| Vigo, Brown e Conway, 2013 | 34 | Citação confirmada | [DOI](https://doi.org/10.1145/2461121.2461124); só o resumo |
+| Lei 13.146/2015, art. 63; ABNT NBR 17225:2025 | 34 | Consultada | Trechos de busca; o MPF cobra regulamentação do artigo |
+| web.dev, Core Web Vitals | 34 | Consultada | [Artigo](https://web.dev/articles/vitals) |
+| Google, *Speed Matters*, 2009 | 34 | Consultada | [Publicação](https://research.google/blog/speed-matters/); trechos de busca |
