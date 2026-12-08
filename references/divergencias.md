@@ -40,8 +40,196 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 25 experimentos, tentar assumir o ponto de vista do outro não melhorou o acerto, e perguntar diretamente melhorou ([Eyal, Steffel e Epley, 2018](https://doi.org/10.1037/pspa0000115)). Com gestores de marketing, o exercício aumentou a projeção das próprias preferências ([Hattula e outros, 2015](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra).
 - **Força:** alta para o efeito geral (muitos experimentos); os participantes do primeiro estudo não eram profissionais prevendo clientes.
 - **Proposta:** o exercício serve para levantar hipóteses; antes de fechar a matriz, confirmar os atributos perguntando a clientes (conversas, enquete curta, motivos de perda no CRM).
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
+
+## D6. Avaliação indicada só pela cor (cap. 23)
+
+- **Metodologia:** no relatório, marcar o positivo em verde e o negativo em vermelho, tratados como um código universal.
+- **Outras fontes:** a diretriz de acessibilidade [WCAG, critério 1.4.1](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color) pede que a cor não seja o único meio visual de transmitir informação; quem não distingue as cores perde a avaliação.
+- **Força:** alta como padrão técnico (diretriz do W3C, não um estudo). Ela foi escrita para conteúdo web; aplicar a relatórios é uma extensão.
+- **Proposta:** manter as cores e acrescentar um símbolo ou palavra diferente para cada nível, inclusive o médio.
+- **Decisão:** adotada em 08/12/2026.
+
+## D7. Cenários extremos (cap. 25)
+
+- **Metodologia:** montar três cenários; o pessimista com as piores hipóteses imagináveis e o otimista como um mundo ideal.
+- **Outras fontes:** [Schoemaker, 1995](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf) trata os mundos "tudo bom" e "tudo ruim" como ponto de partida, pede coerência interna e plausibilidade e sugere sinais de alerta para cada cenário.
+- **Força:** moderada a baixa (artigo de método, com casos e experimentos pequenos com estudantes; não mede resultado nas empresas).
+- **Proposta:** manter os três cenários, cada um plausível, coerente e com sinais a acompanhar.
+- **Decisão:** adotada em 08/12/2026.
+
+## D8. Hype Cycle como medida de adoção (cap. 25)
+
+- **Metodologia:** usar o Hype Cycle do Gartner para ver o grau de adoção de tecnologias, como alerta contra modismos.
+- **Outras fontes:** [Dedehayir e Steinert, 2016](https://doi.org/10.1016/j.techfore.2016.04.005) (não lido na íntegra) acompanharam 46 tecnologias dos setores de energia e serviços públicos nos relatórios do Gartner e compararam três delas com dados do Google. Relatam incoerências e as ligam à construção do modelo: junta duas curvas diferentes, define mal o eixo "visibilidade" e supõe um padrão que dificilmente vale para todos os públicos.
+- **Força:** limitada para Marketing. Lemos a prévia (resumo, introdução e trechos), sem os resultados detalhados, e o setor estudado é distante.
+- **Proposta:** usar como termômetro de expectativas, não como medida de adoção nem previsão; decidir pela evidência de uso do público do cliente.
+- **Decisão:** adotada em 08/12/2026.
+
+## D9. Uso de dados com simples conhecimento do titular (Dica PEMD #10)
+
+- **Metodologia (texto de convidada):** não haveria impedimento ao uso dos dados se o titular souber como serão usados; o limite de R$ 50 milhões aparece ligado ao ressarcimento de danos.
+- **Outras fontes:** a LGPD só permite o tratamento nas hipóteses legais (art. 7º), e os R$ 50 milhões são o teto da [multa administrativa por infração](https://www.gov.br/participamaisbrasil/blob/baixar/5275) (art. 52).
+- **Força:** é o texto da lei.
+- **Decisão:** não depende de escolha. Vale a lei; a regra 12 já exige base legal.
+
+## D10. Troca de informações com concorrentes (cap. 27)
+
+- **Metodologia:** conversar com contatos do mercado, inclusive de concorrentes, sem revelar segredos, sobre temas como falta de mão de obra e expectativas para o ano seguinte.
+- **Outras fontes:** a troca de informações sensíveis pode ser infração concorrencial. Em 25/11/2026 a Superintendência-Geral do CADE [recomendou condenação](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-recomenda-a-condenacao-de-empresas-por-conduta-anticompetitiva-no-mercado-de-trabalho) por troca de dados de salários e benefícios (a decisão cabe ao Tribunal). Uma [minuta de guia](https://tozzinifreire.com.br/publicacoes/boletins/cade-amplia-investigacoes-sobre-troca-de-informacoes-entre-concorrentes/), segundo um escritório de advocacia, trata salários, benefícios e estratégias de tecnologia como presumidamente sensíveis.
+- **Força:** caso oficial em andamento e guia ainda em minuta.
+- **Decisão:** cuidado legal já incluído na skill `capacidades-internas`: só informação pública ou geral.
+
+## D11. Equipe sem saber do cliente oculto (cap. 28)
+
+- **Metodologia:** não avisar as equipes de atendimento sobre o teste, para não afetar o resultado.
+- **Outras fontes:** os códigos do setor pedem que a equipe própria saiba que o serviço pode ser avaliado por cliente oculto, sem dizer quando ([MRS, 2024](https://www.mrs.org.uk/pdf/2.%20MRS%20Guideline%20Conducting%20Mystery%20Shopping%202024.pdf); [MSPA](https://mspa-ea.org/files/documents/ethics&standards/MSPA%20Guidelines%20Full%20Global_Updated%20August%202011.pdf)).
+- **Força:** norma profissional, não estudo.
+- **Proposta:** aviso geral de que testes acontecem; data e contato continuam em segredo.
+- **Decisão:** não adotada em 08/12/2026. A skill segue o livro: as equipes não são avisadas.
+
+## D12. Qualidade sem olhar a solução (cap. 28)
+
+- **Metodologia:** o atendimento pode ser satisfatório sem o caso resolvido; não é preciso medir o desfecho.
+- **Outras fontes:** numa meta-análise de reclamações, o que o cliente recebe pesou mais na satisfação com aquele atendimento; o tratamento respeitoso pesou um pouco mais na satisfação acumulada ([Gelbrich e Roschk, 2010](https://doi.org/10.1177/1094670510387914)).
+- **Força:** boa (87 estudos), mas sobre reclamações, com muitos experimentos de cenário e sem isolar o tempo de resposta.
+- **Proposta:** manter a nota da primeira resposta e medir à parte se o caso foi resolvido (no histórico da própria marca).
+- **Decisão:** adotada em 08/12/2026.
+
+## D13. Canais de contato e prazos (cap. 28)
+
+- **Metodologia:** quem não consegue responder deve rever se mantém formas de contato; ANS e Anatel exigiriam resposta em até cinco dias úteis.
+- **Outras fontes:** loja virtual precisa de atendimento eletrônico, com resposta em até cinco dias ([Decreto 7.962/2013](https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm)); o SAC de serviços regulados responde em até sete dias corridos ([Decreto 11.034/2022](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Decreto/D11034.htm)); a Anatel fixa [sete dias corridos para reclamações](https://informacoes.anatel.gov.br/legislacao/resolucoes/2023/1900-resolucao-765) (texto alterado em parte em 2026) e a ANS tem prazos por tipo de pedido.
+- **Força:** texto das normas.
+- **Decisão:** não depende de escolha. Vale a lei, conferida na data do trabalho.
+
+## D14. Reclamações simuladas (cap. 28)
+
+- **Metodologia:** enviar cenários positivos, negativos e incomuns à marca e aos concorrentes, em canais abertos ou fechados.
+- **Outras fontes:** os códigos de cliente oculto pedem que o concorrente não sofra prejuízo ([MRS, 2024](https://www.mrs.org.uk/pdf/2.%20MRS%20Guideline%20Conducting%20Mystery%20Shopping%202024.pdf)); queixa falsa em público engana outros consumidores.
+- **Decisão:** limite já aplicado na skill: negativo e incomum só na própria marca e em canal privado; nos concorrentes, perguntas de interessado e dados reais de reclamação.
+
+## D15. Comparar rejeição e duração por estimativas (cap. 30)
+
+- **Metodologia:** os números das ferramentas são imprecisos, mas a posição relativa entre as marcas vale.
+- **Outras fontes:** em 86 sites, SimilarWeb e Google Analytics andaram muito juntos em visitas (r = 0,95) e visitantes únicos (r = 0,97), e bem menos em rejeição (r = 0,46) e duração (r = 0,54) ([Jansen et al., 2022](https://doi.org/10.1371/journal.pone.0268212)).
+- **Força:** moderada. Artigo revisado por pares, 12 meses de dados (2019 e 2020), maioria de sites de conteúdo dos EUA, sem uma medida verdadeira de referência.
+- **Proposta:** ordenar as marcas só por visitas e visitantes estimados; mostrar rejeição e duração de concorrentes como pista fraca, sem concluir quem é melhor. O estudo apoia o autor no volume.
+- **Decisão:** adotada em 08/12/2026.
+
+## D16. Regra dos dois cliques (cap. 32)
+
+- **Metodologia:** o usuário não dá mais de dois cliques; conteúdo importante além disso indica problema.
+- **Outras fontes:** a [Nielsen Norman Group](https://www.nngroup.com/articles/3-click-rule/) afirma que limites de cliques não têm apoio em estudos publicados e cita um teste em que passar de três cliques não aumentou o abandono (original não lido). Já um experimento mostrou que estruturas mais fundas pioram a busca ([Larson e Czerwinski, 1998](https://doi.org/10.1145/274644.274649)).
+- **Força:** limitada a moderada.
+- **Proposta:** usar os dois cliques como alerta para investigar, não como reprovação; o que decide é a pessoa achar o que procura.
+- **Decisão:** adotada em 08/12/2026.
+
+## D17. No máximo oito itens no menu (cap. 32)
+
+- **Metodologia:** até oito itens no menu principal e em cada seção (o estudo mencionado pelo autor não é identificado).
+- **Outras fontes:** com 512 páginas, três níveis de 8 opções foram mais lentos (58 s em média) que dois níveis de 16 e 32 (36 s) ou de 32 e 16 (46 s) ([Larson e Czerwinski, 1998](https://doi.org/10.1145/274644.274649)).
+- **Força:** moderada. Experimento com 19 usuários experientes, em 1998, em páginas de links no computador; não testa menus de celular.
+- **Proposta:** oito como referência para revisar, não como limite; com muitos itens, agrupar com nomes claros antes de criar mais um nível.
+- **Decisão:** adotada em 08/12/2026.
+
+## D18. Ferramentas automáticas e acessibilidade (cap. 34)
+
+- **Metodologia:** as ferramentas automáticas detectam quase todos os problemas; a análise usa GTmetrix e os validadores de HTML e CSS.
+- **Outras fontes:** o W3C afirma que [nenhuma ferramenta sozinha determina](https://www.w3.org/WAI/test-evaluate/) se um site é acessível. Seis ferramentas cobriam no máximo 50% dos critérios da WCAG 2.0 e achavam de 14% a 38% das violações ([Vigo et al., 2013](https://doi.org/10.1145/2461121.2461124), lido só o resumo). As três do livro medem velocidade e código.
+- **Força:** alta para o ponto principal (orientação do W3C); o estudo é antigo.
+- **Proposta:** acrescentar um verificador de acessibilidade (WAVE, Lighthouse ou AccessMonitor) e um roteiro manual curto: só teclado, contraste, texto alternativo, zoom de 200%, rótulos de formulário, legendas e leitor de tela nas tarefas principais.
+- **Decisão:** adotada em 08/12/2026.
+
+## D19. Números sobre velocidade (cap. 34)
+
+- **Metodologia:** quem espera cinco segundos tende a não voltar; meio segundo a mais pode derrubar o tráfego em 20% (estudos do Google).
+- **Outras fontes:** os 20% vêm de uma comparação em que a página também passou de 10 para 30 resultados ([relato da palestra](https://blog.codinghorror.com/speed-still-matters/)). Num experimento controlado só com atraso, de 100 a 400 ms, as buscas caíram de 0,2% a 0,6% ([Google, 2009](https://research.google/blog/speed-matters/)). A regra dos cinco segundos não foi conferida.
+- **Força:** boa para o experimento (controlado, publicado pela própria empresa, sobre um buscador, em 2009).
+- **Decisão:** não depende de escolha. Pela regra 14, esses números não entram nas entregas. Velocidade continua importando.
+
+## D20. Métricas de desempenho atuais (cap. 34)
+
+- **Metodologia:** LCP, TBT e CLS como principais; o TTI viria de acessos reais.
+- **Outras fontes:** os [Core Web Vitals](https://web.dev/articles/vitals) hoje são LCP, INP e CLS, medidos em visitas reais; o TBT é medida de laboratório que aproxima o INP.
+- **Decisão:** atualização de fato, já aplicada (regra 4).
+
+## D21. Tamanho de título e descrição (cap. 35)
+
+- **Metodologia:** título com 55 a 60 caracteres e descrição com 140 a 160, segundo a Semrush; o Google contrasta a descrição com o conteúdo.
+- **Outras fontes:** o Google diz que não há limite para o [título](https://developers.google.com/search/docs/appearance/title-link) nem para a [descrição](https://developers.google.com/search/docs/appearance/snippet): o texto é cortado conforme o aparelho, e o trecho exibido vem principalmente do conteúdo da página.
+- **Força:** alta (documentação do próprio buscador).
+- **Proposta:** manter os números só como referência para não ter o texto cortado, sem reprovar quem foge deles. O que decide é identificar a página e a marca logo no começo e ver o que o Google exibe.
+- **Decisão:** adotada em 08/12/2026.
+
+## D22. Respostas geradas por IA na busca (cap. 35)
+
+- **Metodologia:** não trata do tema (edição de 2023).
+- **Outras fontes:** num painel de 900 adultos dos EUA, o clique em resultado tradicional ocorreu em 8% das visitas com resumo de IA e em 15% sem ele ([Pew Research, março de 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)). O Search Console tem um [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en) (cliques, impressões e CTR em AI Overviews e AI Mode, sem as consultas).
+- **Força:** moderada para o efeito nos cliques (observacional, só EUA); alta para a existência do relatório.
+- **Proposta:** acrescentar à `site-seo` um passo: ler esse relatório para o próprio site e testar um conjunto fixo de perguntas sobre a marca e a categoria no Google e em assistentes de IA, anotando data, quem é citado, com qual fonte e se há erro. As respostas variam, então é amostra, não ranking.
+- **Decisão:** adotada em 08/12/2026.
+
+## D23. Leitura do Google Trends (cap. 35)
+
+- **Metodologia:** compara os termos como volume de buscas e, no exemplo, conclui que um nome antigo já não aparece.
+- **Outras fontes:** a escala é [relativa e baseada em amostra](https://support.google.com/trends/answer/4365533?hl=pt), e termo pouco buscado aparece como zero. As extrações variam de um dia para outro, sobretudo com pouco volume ([Cebrián e Domenech, 2022](https://doi.org/10.4995/carma2022.2022.15093), lido só o resumo). No gráfico do exemplo, o nome está grafado "acelor mitall", o que pode explicar a ausência.
+- **Decisão:** não depende de escolha (funcionamento da ferramenta); já aplicada.
+
+## D24. Comentário espontâneo como evidência (cap. 36)
+
+- **Metodologia:** todo comentário espontâneo deve ser levado em conta, sem necessidade de validação estatística.
+- **Outras fontes:** o sentimento muda conforme o lugar onde se escuta. Numa marca de software, a média simples dos comentários não acompanhou a pesquisa com clientes (correlação de -0,002), e uma medida ajustada por canal acompanhou melhor (0,60) ([Schweidel e Moe, 2014](https://doi.org/10.1509/jmr.12.0424); lida a [versão de trabalho de 2012](https://thearf-org-unified-admin.s3.amazonaws.com/MSI/2020/06/MSI_Report_12-100.pdf)).
+- **Força:** moderada (a comparação com pesquisa é de uma só marca).
+- **Proposta:** continuar lendo e respondendo cada comentário, mas não tratá-lo como opinião do público: relatar "o que apareceu", por canal, sem "X% do público pensa". Se uma decisão depender disso, confirmar com pesquisa.
+- **Decisão:** adotada em 08/12/2026.
+
+## D25. Análise de sentimento só com ferramenta paga (cap. 36)
+
+- **Metodologia:** a análise de sentimento exige ferramenta paga; não há opção gratuita de qualidade.
+- **Outras fontes:** modelos de linguagem GPT classificaram sentimento de tuítes de forma comparável a modelos especializados, medidos contra anotadores humanos ([Rathje et al., 2024](https://doi.org/10.1073/pnas.2308950121)). O estudo não testou português nem outros assistentes, e modelos ajustados mais recentes costumam ir melhor.
+- **Força:** boa para a tarefa nos idiomas testados; indireta para português do Brasil, com gíria e ironia.
+- **Proposta:** permitir que o assistente classifique comentários enviados pelo usuário, sem nomes, com uma amostra conferida por uma pessoa e a concordância informada na entrega. Ferramenta paga continua útil para volume e monitoramento contínuo.
+- **Decisão:** adotada em 08/12/2026.
+
+## D26. Ferramentas e métricas das redes (cap. 36)
+
+- **Metodologia:** Twitter Analytics gratuito, Social Bakers, Tweriod, curtidas e impressões no Facebook, "não gostei" nos vídeos.
+- **Outras fontes:** o Twitter virou X e o painel completo passou a exigir assinatura; a Socialbakers virou [Emplifi](https://emplifi.io/socialbakers-is-now-emplifi); no Facebook, visualizações substituíram [impressões](https://developers.facebook.com/blog/post/2025/08/15/page-insights-api-updates/) e seguidores substituíram curtidas da página; o "não gostei" do YouTube [não é público](https://blog.youtube/news-and-events/update-to-youtube/). Não confirmei se o Tweriod ainda funciona.
+- **Decisão:** atualização de fato, já aplicada (regra 4).
+
+## D27. NPS como principal indicador (cap. 37)
+
+- **Metodologia:** registra que muitos consideram a pergunta de recomendação (0 a 10) o principal indicador de satisfação e fidelidade.
+- **Outras fontes:** com 21 empresas e mais de 15.500 entrevistas, não se confirmou a superioridade do NPS sobre outras medidas ([Keiningham et al., 2007](https://doi.org/10.1509/jmkg.71.3.039), não lido na íntegra). Em 7 marcas de artigos esportivos dos EUA (2013 a 2017), o nível do NPS não previu crescimento de vendas; só a variação do NPS medido com todos os clientes potenciais previu o trimestre seguinte, empatada com a consideração de marca ([Baehre et al., 2021](https://doi.org/10.1007/s11747-021-00790-2)).
+- **Força:** boa contra a ideia de indicador único; o valor de previsão varia e foi testado em poucos setores.
+- **Proposta:** usar o NPS junto com dados de comportamento (retenção, recompra, reclamações), não tratar compartilhamento em rede social como NPS e, para antecipar vendas, acompanhar a variação e incluir quem ainda não é cliente.
+- **Decisão:** adotada em 08/12/2026.
+
+## D28. Quantidade e equilíbrio de itens na SWOT (cap. 38)
+
+- **Metodologia:** equilibrar a quantidade entre os quadrantes; cinco itens ou menos indicam SWOT errada ou incompleta.
+- **Outras fontes:** nas empresas estudadas, as SWOTs eram listas longas e genéricas, sem prioridade nem verificação, e não foram usadas depois ([Hill e Westbrook, 1997](https://doi.org/10.1016/s0024-6301%2896%2900095-7), não lido na íntegra). Não achei estudo sobre forçar equilíbrio.
+- **Força:** o estudo apoia exigir evidência e prioridade; contra as metas de quantidade há só raciocínio: elas podem criar item fraco ou esconder um real.
+- **Proposta:** usar quantidade e desequilíbrio só como alerta para rever o diagnóstico, nunca como meta; depois de agrupar, destacar os itens prioritários de cada quadrante.
+- **Decisão:** adotada em 08/12/2026.
+
+## D29. Abordar quem reclama do concorrente (cap. 37)
+
+- **Metodologia:** monitorar queixas contra concorrentes e abordar a pessoa com uma oferta.
+- **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) condiciona o uso de dado público à finalidade e à boa-fé.
+- **Força:** indireta.
+- **Proposta:** não abordar individualmente; usar as queixas, agregadas, em oferta e conteúdo; responder quando a pessoa pedir indicação ou citar a marca.
+- **Decisão:** adotada em 08/12/2026.
+
+## D30. Ameaça improvável e grave (cap. 38)
+
+- **Metodologia:** ameaça de impacto alto e probabilidade baixa é apenas monitorada.
+- **Outras fontes:** matrizes de risco distinguem mal os riscos e podem dar nota maior a um risco menor ([Cox, 2008](https://doi.org/10.1111/j.1539-6924.2008.01030.x), não lido na íntegra).
+- **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing.
+- **Proposta:** ameaça de impacto grave recebe um plano de contingência simples, mesmo sendo improvável.
+- **Decisão:** adotada em 08/12/2026.
 
 ---
 
-Cobertura: os artigos lidos chegaram como resumo automático do texto completo (o de Mitchell, até cerca de 93% da página), não como o texto em si. Confira um número no original antes de reutilizá-lo.
+Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog). Confira um número no original antes de reutilizá-lo.

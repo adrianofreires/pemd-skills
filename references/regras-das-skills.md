@@ -15,3 +15,4 @@
 13. **Objetivo, estratégia e tática.** São entregues separados: o que se quer alcançar, o caminho que diferencia e as ações concretas. Indicador e meta também ficam em campos separados.
 14. **Fonte original.** Frases atribuídas e modelos de terceiros são conferidos no original antes de entrar numa entrega. O que não puder ser conferido é sinalizado.
 15. **Divergências decididas.** Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto entra em [divergencias.md](divergencias.md) com a força da evidência. A skill só muda depois da decisão do dono do projeto.
+16. **Cliente se confirma perguntando.** O que a equipe imagina que o cliente pensa, quer ou valoriza é hipótese (`Estimado`) até ser confirmado com clientes ou com dados de comportamento deles.

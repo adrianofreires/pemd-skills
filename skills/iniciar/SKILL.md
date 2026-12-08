@@ -18,9 +18,17 @@ O PEMD responde a seis perguntas, nesta ordem: quem somos, o que nos propomos a 
 | Etapa | Pergunta | Skills disponíveis |
 | --- | --- | --- |
 | 0. Setup | O que será planejado? | `marca-alvo`, `stakeholders`, `competidores`, `portfolio-canais` |
-| 1. Diagnóstico | Onde estamos? | Ainda não criadas |
+| 1. Diagnóstico | Onde estamos? | `macro-peste`, `capacidades-internas`, `atendimento-relacionamento`, `site-trafego`, `site-experiencia`, `site-seo`, `auditoria-social`, `analise-sentimento`, `swot` |
 | 2. Direcionamento | Para onde vamos? | Ainda não criadas |
 | 3. Plano tático | Como chegaremos lá? | Ainda não criadas |
+
+### Ordem do Diagnóstico
+
+1. Macroambiente (`macro-peste`).
+2. Microambiente, em seis auditorias: capacidades internas; atendimento e relacionamento; tráfego do site; experiência do cliente no site; SEO; redes sociais (`auditoria-social` e `analise-sentimento`). Comece pelas capacidades internas (`capacidades-internas`); as outras podem mudar de ordem. Parta dos públicos, concorrentes e canais definidos na Etapa 0. Inclua outra auditoria quando for vital (mídia paga, por exemplo) e reduza o escopo em microempresas, registrando o motivo.
+3. SWOT, TOWS e matrizes de oportunidades e ameaças (`swot`), para fechar.
+
+Nos dados digitais, qualidade importa mais que volume.
 
 ## 3. Combine as condições do trabalho
 

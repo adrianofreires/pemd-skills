@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.1.0: a Etapa 0 (Setup) está pronta para teste. As etapas 1 a 3 ainda não têm skills.
+Versão 0.9.1: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
 
 ## Instalação
 
@@ -26,6 +26,15 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | `/pemd:stakeholders` | Listar, classificar e selecionar os públicos |
 | `/pemd:competidores` | Escolher concorrentes e benchmarks e comparar atributos |
 | `/pemd:portfolio-canais` | Mapear os canais e fechar o setup |
+| `/pemd:macro-peste` | Analisar o macroambiente, priorizar e montar cenários |
+| `/pemd:capacidades-internas` | Auditar estrutura, equipe, verba, processos e maturidade |
+| `/pemd:atendimento-relacionamento` | Testar e medir o atendimento digital da marca e dos concorrentes |
+| `/pemd:site-trafego` | Analisar o tráfego do site e comparar com concorrentes |
+| `/pemd:site-experiencia` | Analisar arquitetura, usabilidade, acessibilidade e velocidade do site |
+| `/pemd:site-seo` | Auditar o SEO e comparar com concorrentes |
+| `/pemd:auditoria-social` | Levantar métricas das redes sociais e comparar |
+| `/pemd:analise-sentimento` | Analisar conversas, sentimento e escolher monitoramento |
+| `/pemd:swot` | Fechar o diagnóstico com SWOT, TOWS e matrizes |
 
 Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta do cliente. **Não envie dados de clientes para este repositório.**
 
@@ -35,6 +44,7 @@ Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta 
 | --- | --- |
 | `skills/iniciar/` | Porta de entrada |
 | `etapa-0-setup/` | Skills do Setup |
+| `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Documentos

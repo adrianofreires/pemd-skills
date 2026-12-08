@@ -46,4 +46,4 @@ Mais os links, a data da coleta, o inventário interno e os alertas.
 
 Monte uma página "Objeto do PEMD" com: marca-alvo e escopo, públicos focais, concorrentes e benchmarks, e canais a estudar. Peça a aprovação do patrocinador antes da Etapa 1.
 
-**Próximo passo:** Etapa 1, Diagnóstico (skills ainda não criadas).
+**Próximo passo:** Etapa 1, Diagnóstico, começando por `macro-peste`.

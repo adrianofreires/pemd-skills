@@ -262,3 +262,184 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Eyal, Steffel e Epley, 2018 | 21 | Consultada | [DOI](https://doi.org/10.1037/pspa0000115) |
 | Hattula e outros, 2015 | 21 | Citação confirmada | [DOI](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra |
 
+## Capítulos 23 e 24
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gilligan, Wilson e Hines, 2019; McDonald e Wilson, 2016 | 23 | Conhecida, não conferida | Manuais de planejamento de marketing |
+| Beamish e Ashford, 2007 | 23 | Conhecida, não conferida | |
+| Schaefer, 2016 | 24 | Não verificada | Texto de 2016 não localizado; há um [estudo de caso do autor, de 2015](https://businessesgrow.com/2015/12/17/case-study-social-media-success-in-regulated-industries/), sobre setores regulados |
+| Lei 13.848/2019 (agências reguladoras), Dica PEMD #9 | 24 | Citação confirmada | Lista do livro desatualizada: a [ANPD virou agência em 2026](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional) |
+| Miniaula sobre macroambiente (Espaço aPEMDiz) | 24 | Pendente | Não localizada na busca |
+| Notas 56 a 62 | 23 e 24 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| WCAG, critério 1.4.1 (uso de cor) | 23 | Citação confirmada | [W3C](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color), lido por trechos de busca |
+
+## Capítulos 25 e 26
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Rezende, 2018; Maçães, 2019 | 25 | Conhecida, não conferida | Definições dos fatores |
+| Singh e Pereira, 2005; Singh, Park e Kalliny, 2012; Benmamoun e outros, 2016; Cowan, 2019; Shi e Xu, 2020 | 25 | Não verificada | Adaptação cultural de sites; conferir antes da skill de experiência no site |
+| Orgaz, 2022 | 25 | Não verificada | |
+| Suzuki e outros, 2020 | 25 | Não verificada | |
+| Gartner, Hype Cycle for Emerging Technologies, 2022 | 25 | Conhecida, não conferida | Figura datada |
+| Yanaze e outros, 2013 | 26 | Conhecida, não conferida | Qualidade acima de volume nos dados |
+| LGPD, Lei 13.709/2018, e Resolução CD/ANPD 2/2022 | 25 (Dica #10) | Citação confirmada | [Multa](https://www.gov.br/participamaisbrasil/blob/baixar/5275) e [agentes de pequeno porte](https://www.normasbrasil.com.br/norma/resolucao-2-2022_426801.html) |
+| Notas 63 a 72 | 25 | Pendente | Conteúdo não recebido; a 63 não apareceu nas telas |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Schoemaker, 1995 | 25 | Consultada | [Sloan Management Review](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf) |
+| Dedehayir e Steinert, 2016 | 25 | Citação confirmada | [DOI](https://doi.org/10.1016/j.techfore.2016.04.005), não lido na íntegra; prévia recebida do dono do projeto |
+
+## Capítulo 27
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Rezende, 2018 | 27 | Conhecida, não conferida | Normas que regem órgãos públicos |
+| Yanaze e outros, 2013 | 27 | Conhecida, não conferida | Equipes enxutas e percepções sobre a comunicação |
+| Fifer, 2012 | 27 | Não verificada | Investimento em marketing em fases boas e ruins |
+| Pesquisa do Content Marketing Institute | 27 | Não verificada | Estratégia documentada; sem ano no texto |
+| Notas 73 a 79 | 27 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Marinescu e outros, 2021 | 27 | Consultada | [DOI](https://doi.org/10.1037/xap0000342); lida a versão preliminar de [2018](https://repec.iza.org/dp11367.pdf) |
+| CADE, notícia de 25/11/2026 | 27 | Consultada | [Notícia](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-recomenda-a-condenacao-de-empresas-por-conduta-anticompetitiva-no-mercado-de-trabalho) |
+| TozziniFreire, boletim sobre o CADE | 27 | Consultada | Fonte secundária sobre a [minuta do guia](https://tozzinifreire.com.br/publicacoes/boletins/cade-amplia-investigacoes-sobre-troca-de-informacoes-entre-concorrentes/) |
+
+## Capítulos 28 a 30
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ghost Customer (cliente oculto) | 28 | Conhecida, não conferida | Método de varejo adaptado ao digital |
+| Socially Devoted, da Socialbakers | 28 | Não verificada | Não usar sem confirmar que existe |
+| Pesquisa da Nino Carvalho Consultoria com bancos públicos, 2013 | 28 | Pendente | Exemplo antigo; não serve de benchmark |
+| Notas 80 a 86 | 28 e 30 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gelbrich e Roschk, 2010 | 28 | Consultada | [DOI](https://doi.org/10.1177/1094670510387914); [cópia aberta](https://core.ac.uk/download/224752101.pdf) |
+| MRS e MSPA, diretrizes de cliente oculto | 28 | Consultada | Trechos de busca |
+| Decretos 7.962/2013 e 11.034/2022; Resolução Anatel 765/2023; RN ANS 623/2024 | 28 | Consultada | Trechos de busca; conferir o texto vigente |
+| Consumidor.gov.br, cálculo do índice de solução | 28 | Consultada | [Reportagem](https://consumidormoderno.com.br/consumidor-gov-reclamacoes-cinco-anos/) |
+
+## Capítulos 31 e 32
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Shostack, *Breaking free from product marketing*, 1977 | 31 | Citação confirmada | [DOI](https://doi.org/10.1177/002224297704100219); texto não lido |
+| Leonardo Viana, sobre UX | 31 | Não verificada | |
+| Percival White, década de 1920, cliente no centro | 31 | Não verificada | |
+| Information Architecture Institute, definição | 32 | Conhecida, não conferida | |
+| Steve Krug, "não me faça pensar" | 32 | Conhecida, não conferida | |
+| Carvalho e Duarte, 2017, nomes das salas de imprensa | 32 | Pendente | Retrato antigo; não usar como número atual |
+| "Regra dos Oito", estudo sem identificação | 32 | Não verificada | Ver D17 |
+| Notas 87 a 89 | 31 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Jansen, Jung e Salminen, 2022 | 30 | Consultada | [DOI](https://doi.org/10.1371/journal.pone.0268212); [texto aberto](https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287) |
+| Larson e Czerwinski, 1998 | 32 | Consultada | [DOI](https://doi.org/10.1145/274644.274649); [página da Microsoft Research](https://www.microsoft.com/en-us/research/?p=331895) |
+| Nielsen Norman Group, regra dos três cliques | 32 | Consultada | [Artigo](https://www.nngroup.com/articles/3-click-rule/) |
+| Google Analytics, definição de rejeição no GA4 | 30 | Consultada | [Ajuda](https://support.google.com/analytics/answer/12195621) |
+| Google, fatores da busca local | 32 | Consultada | [Ajuda](https://support.google.com/business/answer/7091); tratar na auditoria de SEO |
+| Compete.com encerrado em 31/12/2016 | 30 | Consultada | [Wikipedia](https://en.wikipedia.org/wiki/Compete.com); o livro ainda cita |
+
+## Capítulos 33 e 34
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Carvalho, 2006, usabilidade | 33 | Pendente | |
+| Jakob Nielsen (NN/g), Steve Krug, Peep Laja (CXL) | 33 | Conhecida, não conferida | Leituras indicadas |
+| Estudo de carrossel da Universidade de Notre Dame, 2013 | 33 | Consultada | [Original](https://erikrunyon.com/2013/07/carousel-interaction-stats/), visto por trechos de busca; mede cliques, não conversão |
+| Nielsen Norman Group, carrossel automático | 33 | Conhecida, não conferida | |
+| London, 2016, cinco segundos | 34 | Não verificada | Ver D19 |
+| Banco Mundial, 2023, acesso à internet | 34 | Não verificada | Pesquisar dado atual antes de usar |
+| W3C, quatro princípios de acessibilidade | 34 | Conhecida, não conferida | |
+| GTmetrix e validadores do W3C | 34 | Conhecida, não conferida | |
+| Notas 90 a 93 | 33 e 34 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| W3C WAI, avaliação de acessibilidade | 34 | Consultada | [Página](https://www.w3.org/WAI/test-evaluate/); trechos de busca |
+| Vigo, Brown e Conway, 2013 | 34 | Citação confirmada | [DOI](https://doi.org/10.1145/2461121.2461124); só o resumo |
+| Lei 13.146/2015, art. 63; ABNT NBR 17225:2025 | 34 | Consultada | Trechos de busca; o MPF cobra regulamentação do artigo |
+| web.dev, Core Web Vitals | 34 | Consultada | [Artigo](https://web.dev/articles/vitals) |
+| Google, *Speed Matters*, 2009 | 34 | Consultada | [Publicação](https://research.google/blog/speed-matters/); trechos de busca |
+
+## Capítulo 35
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| StatCounter, fevereiro de 2022 a fevereiro de 2023 | 35 | Consultada | Desatualizado; [consultar o dado atual](https://gs.statcounter.com/search-engine-market-share/all/brazil) |
+| Paulo Rodrigo Teixeira, on page e off page | 35 | Pendente | Sem obra citada nas páginas recebidas |
+| Semrush, tamanhos de título e descrição (nota 97) | 35 | Não verificada | Ver D21 |
+| Kaushik, 2010 | 35 | Conhecida, não conferida | |
+| Notas 94 a 97 | 35 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Google, links de título e trechos | 35 | Consultada | Trechos de busca |
+| Google, ajuda do Trends | 35 | Consultada | Trechos de busca |
+| Google, políticas de spam | 35 | Consultada | Trechos de busca |
+| Google, relatório de IA generativa no Search Console | 35 | Consultada | Resumo automático da página |
+| Pew Research Center, 2025 | 35 | Consultada | Resumo automático da página |
+| Cebrián e Domenech, 2022 | 35 | Citação confirmada | [DOI](https://doi.org/10.4995/carma2022.2022.15093); só o resumo |
+
+## Capítulo 36
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Zeithaml et al., 2017 | 36 | Conhecida, não conferida | Redes como fonte de conhecimento dos públicos |
+| Meta Business Suite, Fanpage Karma, Social Blade, vidIQ, TubeBuddy | 36 | Conhecida, não conferida | Limites das versões gratuitas mudam |
+| Social Bakers, Twitter Analytics, Tweriod | 36 | Consultada | Ver D26 |
+| Notas 98 a 100 | 36 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Rathje et al., 2024 | 36 | Consultada | [DOI](https://doi.org/10.1073/pnas.2308950121); texto integral no PubMed Central, lido nos trechos de método e resultados |
+| Schweidel e Moe, 2014 | 36 | Consultada | [DOI](https://doi.org/10.1509/jmr.12.0424); lida a versão de trabalho do MSI (2012), por resumo automático |
+| Meta, Emplifi, YouTube | 36 | Consultada | Trechos de busca |
+
+## Capítulos 37 e 38
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Sterne, 2010 | 37 | Conhecida, não conferida | Pontos qualitativos e cadeia do engajamento |
+| Net Promoter Score | 37 | Consultada | Ver D27 |
+| Beamish e Ashford, 2007 | 38 | Não verificada | SWOT como filtro do diagnóstico |
+| Gilligan, Wilson e Hines, 2019 | 38 | Conhecida, não conferida | Especificidade e matrizes de oportunidades e ameaças |
+| Notas 101 a 103 e Espaço aPEMDiz (SWOT) | 37, 38 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Baehre et al., 2021 | 37 | Consultada | [DOI](https://doi.org/10.1007/s11747-021-00790-2); texto aberto no repositório de Warwick, lido por resumo automático |
+| Keiningham et al., 2007 | 37 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.71.3.039); só o resumo |
+| Van Noort e Willemsen, 2012 | 37 | Citação confirmada | [DOI](https://doi.org/10.1016/j.intmar.2011.07.001); resumo e relato de terceiros |
+| LGPD, art. 7º, § 3º | 37 | Consultada | Texto no Planalto, por trecho de busca |
+| Weihrich, 1982 | 38 | Citação confirmada | [DOI](https://doi.org/10.1016/0024-6301%2882%2990120-0); origem usual da TOWS, não lido |
+| Hill e Westbrook, 1997 | 38 | Citação confirmada | [DOI](https://doi.org/10.1016/s0024-6301%2896%2900095-7); só o resumo |
+| Mullen, Johnson e Salas, 1991 | 38 | Citação confirmada | [DOI](https://doi.org/10.1207/s15324834basp1201_1); não lido |
+| Cox, 2008 | 38 | Citação confirmada | [DOI](https://doi.org/10.1111/j.1539-6924.2008.01030.x); só o resumo |

@@ -19,7 +19,7 @@ Repita por linha incluída no escopo.
 | Produto, necessidade atendida, faixa de preço e onde é vendido | Identificar concorrentes | Sim |
 | Concorrentes que o cliente já cita | Ponto de partida | Sim |
 | Por que o cliente compra daqui e não de outro | Hipóteses de atributos | Sim |
-| O que clientes disseram: motivos de ganho e perda, conversas de venda, avaliações, enquetes | Confirmar atributos | Recomendado |
+| O que clientes disseram: motivos de ganho e perda, conversas de venda, avaliações, enquetes | Confirmar atributos | Sim, para fechar a matriz |
 | Pontos em que a marca quer ser excelente | Escolher benchmarks | Recomendado |
 | Tempo e verba para o estudo | Definir quantas marcas | Sim |
 
@@ -34,9 +34,10 @@ Se o cliente usa CRM, sugira um campo de motivo de ganho e perda nos leads.
 5. **Benchmarks:** referências de excelência num ponto específico, mesmo de outro setor.
 6. **Quantidade:** pelo menos três marcas além da própria, com um benchmark para cada dois ou três concorrentes. O mínimo é dois concorrentes e um benchmark. Com recursos muito limitados, compare com o principal concorrente e registre a limitação.
 7. **Organizações públicas e sem fins lucrativos** também disputam tempo, atenção ou doações. Se de fato não houver concorrente, use só benchmarks.
-8. **Atributos:** de 5 a 10 fatores que pesam na decisão de comprar, cadastrar, ler ou recomendar, dentro ou fora da internet. É a parte mais importante da matriz. Atributo que veio só da equipe, sem confirmação de clientes, fica marcado como `Estimado`.
-9. **Matriz preliminar:** avalie cada marca em cada atributo, com o critério usado, a evidência e a data. Sem informação, escreva "não informado". Tráfego de site de concorrente é sempre estimativa de ferramenta externa.
-10. **Posição competitiva no digital**, por linha:
+8. **Atributos:** de 5 a 10 fatores que pesam na decisão de comprar, cadastrar, ler ou recomendar, dentro ou fora da internet. É a parte mais importante da matriz. A equipe pode se imaginar no lugar do cliente, deixando de lado as próprias preferências, mas o resultado é só hipótese, marcada como `Estimado`.
+9. **Confirme perguntando a quem decide.** Use conversas com clientes e prospects, uma enquete curta, motivos de ganho e perda no CRM ou avaliações públicas. Pergunte o que pesou na escolha e quais outras opções foram consideradas, sem sugerir as respostas. Inclua, se possível, quem não comprou. Ajuste atributos e concorrentes pelo que ouvir. *Complemento de fora do PEMD.*
+10. **Matriz preliminar:** avalie cada marca em cada atributo, com o critério usado, a evidência e a data. Sem informação, escreva "não informado". Tráfego de site de concorrente é sempre estimativa de ferramenta externa.
+11. **Posição competitiva no digital**, por linha:
 
 | Posição | Significado |
 | --- | --- |
@@ -51,7 +52,8 @@ Se o cliente usa CRM, sugira um campo de motivo de ganho e perda nos leads.
 Use o modelo de entrega, com:
 
 - Lista de marcas: linha, tipo (direto, indireto, benchmark), motivo da escolha.
-- Matriz: atributo, a marca e cada comparada.
+- Matriz: atributo, origem (equipe ou cliente), a marca e cada comparada.
+- Como os atributos foram confirmados: método, quantas pessoas e período.
 - Posição competitiva por linha, marcada como preliminar.
 
 A Etapa 1 aprofunda a análise. Toda análise futura aplica o mesmo método à marca e às comparadas.
@@ -59,7 +61,7 @@ A Etapa 1 aprofunda a análise. Toda análise futura aplica o mesmo método à m
 ## 4. Pronto para avançar quando
 
 - Cada linha do escopo tem suas marcas comparadas.
-- Os atributos estão do ponto de vista de quem decide, com a marca de origem.
+- Os atributos foram confirmados por clientes. Se não foi possível (negócio novo, sem acesso), a matriz segue marcada como **provisória**, com quem vai confirmar, como e até quando.
 - Nenhuma célula da matriz foi preenchida sem evidência ou premissa.
 
 **Próximo passo:** `portfolio-canais`.
