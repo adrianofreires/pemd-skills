@@ -248,3 +248,17 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Otto, Szymanski e Varadarajan, 2019 | 20 | Consultada | [DOI](https://doi.org/10.1007/s11747-019-00657-7) |
 | Morgan e Rego, 2006 | 20 | Citação confirmada | [DOI](https://doi.org/10.1287/mksc.1050.0180), não lido na íntegra |
 
+## Capítulos 21 e 22
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Miceli e Salvador, 2017 (planilha de priorização de canais) | 22 | Pendente | Lógica confirmada em [apresentação pública](https://www.slideshare.net/InstitutoBrasPetroleo/ibp-planejamentomarketingdigital) (critérios, pontuação, ranking); planilha original e livro não obtidos |
+| Notas 49 a 55 | 21 e 22 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Eyal, Steffel e Epley, 2018 | 21 | Consultada | [DOI](https://doi.org/10.1037/pspa0000115) |
+| Hattula e outros, 2015 | 21 | Citação confirmada | [DOI](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra |
+

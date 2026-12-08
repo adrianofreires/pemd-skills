@@ -34,6 +34,14 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** a lista inicial inclui os afetados sem poder (ex.: titulares de dados); a priorização continua igual.
 - **Decisão:** não adotada em 08/12/2026. As skills seguem a definição da metodologia; o ponto fica registrado como alerta.
 
+## D5. Imaginar o ponto de vista do cliente (cap. 21)
+
+- **Metodologia:** na dúvida sobre quem concorre e o que pesa na escolha, colocar-se no lugar do cliente e raciocinar como ele.
+- **Outras fontes:** em 25 experimentos, tentar assumir o ponto de vista do outro não melhorou o acerto, e perguntar diretamente melhorou ([Eyal, Steffel e Epley, 2018](https://doi.org/10.1037/pspa0000115)). Com gestores de marketing, o exercício aumentou a projeção das próprias preferências ([Hattula e outros, 2015](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra).
+- **Força:** alta para o efeito geral (muitos experimentos); os participantes do primeiro estudo não eram profissionais prevendo clientes.
+- **Proposta:** o exercício serve para levantar hipóteses; antes de fechar a matriz, confirmar os atributos perguntando a clientes (conversas, enquete curta, motivos de perda no CRM).
+- **Decisão:** pendente.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático do texto completo (o de Mitchell, até cerca de 93% da página), não como o texto em si. Confira um número no original antes de reutilizá-lo.

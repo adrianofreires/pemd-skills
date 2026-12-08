@@ -1,0 +1,16 @@
+{
+  "name": "pemd-skills",
+  "owner": {
+    "name": "adrianofreires"
+  },
+  "metadata": {
+    "description": "Skills para o Planejamento Estratégico de Marketing na Era Digital (PEMD)"
+  },
+  "plugins": [
+    {
+      "name": "pemd",
+      "source": "./",
+      "description": "PEMD: roteiros por etapa, com pedido de dados antes de qualquer entrega"
+    }
+  ]
+}

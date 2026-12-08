@@ -6,21 +6,40 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Em construção. Ainda não há skills instaláveis.
+Versão 0.1.0: a Etapa 0 (Setup) está pronta para teste. As etapas 1 a 3 ainda não têm skills.
 
-## Estrutura planejada (provisória)
+## Instalação
 
-| Pasta | Etapa |
+No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e instale o plugin **pemd**. No Claude Code:
+
+```
+/plugin marketplace add adrianofreires/pemd-skills
+/plugin install pemd@pemd-skills
+```
+
+## Skills
+
+| Comando | Para quê |
 | --- | --- |
-| `etapa-0-setup/` | Setup |
-| `etapa-1-diagnostico/` | Onde estamos? |
-| `etapa-2-direcionamento/` | Para onde vamos? |
-| `etapa-3-plano-tatico/` | Como chegaremos lá? |
-| `commands/` | Comando `/pemd`, que indica a etapa |
-| `references/` | Regras comuns e controle de referências |
+| `/pemd:iniciar` | Começar ou retomar um projeto e saber o próximo passo |
+| `/pemd:marca-alvo` | Delimitar o objeto e o escopo |
+| `/pemd:stakeholders` | Listar, classificar e selecionar os públicos |
+| `/pemd:competidores` | Escolher concorrentes e benchmarks e comparar atributos |
+| `/pemd:portfolio-canais` | Mapear os canais e fechar o setup |
+
+Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta do cliente. **Não envie dados de clientes para este repositório.**
+
+## Estrutura
+
+| Pasta | Conteúdo |
+| --- | --- |
+| `skills/iniciar/` | Porta de entrada |
+| `etapa-0-setup/` | Skills do Setup |
+| `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Documentos
 
 - [Regras das skills](references/regras-das-skills.md)
+- [Modelo de entrega](references/modelo-de-entrega.md)
 - [Controle de referências](references/referencias.md)
 - [Divergências com outras fontes](references/divergencias.md)
