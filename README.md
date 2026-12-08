@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.9.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
+Versão 0.9.1: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
 
 ## Instalação
 

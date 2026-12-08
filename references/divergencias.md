@@ -204,7 +204,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** com 21 empresas e mais de 15.500 entrevistas, não se confirmou a superioridade do NPS sobre outras medidas ([Keiningham et al., 2007](https://doi.org/10.1509/jmkg.71.3.039), não lido na íntegra). Em 7 marcas de artigos esportivos dos EUA (2013 a 2017), o nível do NPS não previu crescimento de vendas; só a variação do NPS medido com todos os clientes potenciais previu o trimestre seguinte, empatada com a consideração de marca ([Baehre et al., 2021](https://doi.org/10.1007/s11747-021-00790-2)).
 - **Força:** boa contra a ideia de indicador único; o valor de previsão varia e foi testado em poucos setores.
 - **Proposta:** usar o NPS junto com dados de comportamento (retenção, recompra, reclamações), não tratar compartilhamento em rede social como NPS e, para antecipar vendas, acompanhar a variação e incluir quem ainda não é cliente.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D28. Quantidade e equilíbrio de itens na SWOT (cap. 38)
 
@@ -212,7 +212,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** nas empresas estudadas, as SWOTs eram listas longas e genéricas, sem prioridade nem verificação, e não foram usadas depois ([Hill e Westbrook, 1997](https://doi.org/10.1016/s0024-6301%2896%2900095-7), não lido na íntegra). Não achei estudo sobre forçar equilíbrio.
 - **Força:** o estudo apoia exigir evidência e prioridade; contra as metas de quantidade há só raciocínio: elas podem criar item fraco ou esconder um real.
 - **Proposta:** usar quantidade e desequilíbrio só como alerta para rever o diagnóstico, nunca como meta; depois de agrupar, destacar os itens prioritários de cada quadrante.
-- **Decisão:** pendente. A skill apresenta a orientação do livro e exige evidência.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D29. Abordar quem reclama do concorrente (cap. 37)
 
@@ -220,7 +220,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) condiciona o uso de dado público à finalidade e à boa-fé.
 - **Força:** indireta.
 - **Proposta:** não abordar individualmente; usar as queixas, agregadas, em oferta e conteúdo; responder quando a pessoa pedir indicação ou citar a marca.
-- **Decisão:** pendente. A skill já impede mensagem sem permissão (regra 12).
+- **Decisão:** adotada em 08/12/2026.
 
 ## D30. Ameaça improvável e grave (cap. 38)
 
@@ -228,7 +228,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** matrizes de risco distinguem mal os riscos e podem dar nota maior a um risco menor ([Cox, 2008](https://doi.org/10.1111/j.1539-6924.2008.01030.x), não lido na íntegra).
 - **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing.
 - **Proposta:** ameaça de impacto grave recebe um plano de contingência simples, mesmo sendo improvável.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ---
 

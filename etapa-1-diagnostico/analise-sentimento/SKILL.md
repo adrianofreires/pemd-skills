@@ -36,7 +36,8 @@ O livro parte de Jim Sterne:
 - **Momento do relacionamento.** Situe o conteúdo na cadeia do engajamento: visto, gravado, classificado, repetido, comentado, clicado, interagido, comprado, recomendado. É um mapa do relacionamento, não um placar (a ordem difere da usada para as interações do Facebook).
 - **Elogios.** Acompanhe a variação percentual ao longo do tempo, não o número de um dia. Se a tendência mudar muito, reveja as interações.
 - **Críticas.** Mostram falhas de comunicação e de processo. Leve a sério.
-- **Recomendações.** Cultive. O Net Promoter Score pergunta, de 0 a 10, a chance de recomendar a marca (nota = % de 9 e 10 menos % de 0 a 6). O livro registra que muitos o veem como o principal indicador de satisfação e fidelidade (ponto em discussão: D27).
+- **Recomendações.** Cultive. O Net Promoter Score pergunta, de 0 a 10, a chance de recomendar a marca (nota = % de 9 e 10 menos % de 0 a 6).
+  *Ajuste de fora do PEMD:* o NPS **não é indicador único**. Leia-o junto com retenção, recompra e reclamações; compartilhamento em rede social não é NPS; para antecipar vendas, acompanhe a variação no tempo e inclua quem ainda não é cliente ([Baehre et al., 2021](https://doi.org/10.1007/s11747-021-00790-2)).
 - **Ações de comunicação.** Acompanhe a reação às campanhas, inclusive às feitas fora da internet.
 - **Concorrentes.** Registre os movimentos deles.
 
@@ -65,7 +66,7 @@ A [evidência](https://doi.org/10.1073/pnas.2308950121) de bom desempenho não i
 
 ## 6. Quem reclama do concorrente
 
-O livro cita a chance de abordar quem se queixa de outra marca com uma oferta. Registre a dor como oportunidade e use-a, de forma agregada, em oferta e conteúdo. Não monte lista de reclamantes nem envie mensagem sem permissão (regra 12). Resposta pública não solicitada está em discussão (D29).
+O livro cita a chance de abordar quem se queixa de outra marca com uma oferta. *Ajuste de fora do PEMD:* **não aborde a pessoa**, nem em público nem por mensagem. Registre a dor como oportunidade e use-a, agregada, em oferta e conteúdo. Responda quando ela pedir indicação ou citar a sua marca, e não monte lista de reclamantes. Resposta não solicitada [tende a ser pior recebida](https://doi.org/10.1016/j.intmar.2011.07.001) (não lido na íntegra).
 
 ## 7. Escolher ferramenta de monitoramento
 

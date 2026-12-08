@@ -27,14 +27,15 @@ Liste as entregas que faltam. Se o usuário quiser seguir assim, marque a SWOT c
 | Ambiente interno: equipe, verba, marca, produtos, parceiros, site, canais, atendimento, conteúdo, campanhas | Forças e Fraquezas |
 | Ambiente externo: PESTE, concorrentes, mercado | Oportunidades e Ameaças |
 
-- Escreva tudo o que for relevante antes de cortar. Para o livro, cinco itens ou menos num quadrante indicam SWOT rasa ou incompleta (D28 em discussão).
+- Escreva tudo o que for relevante antes de cortar.
+- *Ajuste de fora do PEMD:* não há meta de quantidade. Quadrante com poucos itens (o livro alerta para cinco ou menos) é sinal para rever o diagnóstico, não para completar.
 - Cada item é **específico**, compreensível para quem não é da área e tem evidência (entrega, dado, data). "Internet" ou "globalização" não dizem nada.
 - *Complemento:* plano ou intenção não é força.
 - Se aparecer algo que não está no diagnóstico, volte ao diagnóstico.
 
 ## 3. Reduza o viés
 
-- Quem está animado com a empresa tende a ver forças; quem está frustrado, fraquezas. Busque equilíbrio entre os quadrantes, sem criar item sem evidência.
+- Quem está animado com a empresa tende a ver forças; quem está frustrado, fraquezas. *Ajuste de fora do PEMD:* não force equilíbrio. Desequilíbrio grande pede conferir o viés e o diagnóstico; nenhum item é criado ou cortado para igualar.
 - Faça o primeiro esboço com 5 a 10 pessoas de áreas e níveis diferentes, que conheçam o diagnóstico. Você facilita e fecha a versão final.
 - *Complemento:* cada pessoa lista sozinha antes da conversa. Grupos que geram ideias falando juntos tendem a produzir menos que as mesmas pessoas separadas ([Mullen et al., 1991](https://doi.org/10.1207/s15324834basp1201_1), não lido na íntegra).
 
@@ -44,7 +45,7 @@ Sem uma força para aproveitá-la no período, não há oportunidade concreta; s
 
 ## 5. Feche a SWOT
 
-Agrupe, filtre e priorize. Numere os itens (F1, Fr1, O1, A1).
+Agrupe, filtre e priorize. Numere os itens (F1, Fr1, O1, A1), destaque os prioritários de cada quadrante e diga o critério. Listas longas, genéricas e sem prioridade [costumam não ser usadas depois](https://doi.org/10.1016/s0024-6301%2896%2900095-7) (não lido na íntegra).
 
 | Quadrante | O que mostra |
 | --- | --- |
@@ -81,19 +82,22 @@ Classifique **cada** ameaça por probabilidade de ocorrer e tamanho do impacto.
 
 | | Probabilidade alta | Probabilidade baixa |
 | --- | --- | --- |
-| **Impacto alto** | Acompanhar de perto e ter plano de contingência | Monitorar (D30 em discussão) |
+| **Impacto alto** | Acompanhar de perto e ter plano de contingência | Monitorar e ter contingência simples |
 | **Impacto baixo** | Monitorar | Em geral, ignorar |
+
+*Ajuste de fora do PEMD:* ameaça de impacto alto tem plano de contingência **mesmo sendo improvável**: o que dispara, quem decide e os primeiros passos. A matriz é só uma triagem, e [matrizes de risco podem classificar mal](https://doi.org/10.1111/j.1539-6924.2008.01030.x) (não lido na íntegra).
 
 Nas duas matrizes: *complemento*, combine antes o que é "alto" e "baixo" e registre o motivo, quem avaliou e a data. Não use só cor.
 
 ## 9. Entrega
 
-Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), a TOWS, as duas matrizes e, em anexo, a lista longa. Escreva para quem vai aprovar: sócios, direção e equipe.
+Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), a TOWS, as duas matrizes, as contingências e, em anexo, a lista longa. Escreva para quem vai aprovar: sócios, direção e equipe.
 
 ## 10. Pronto para avançar quando
 
 - Todo item aponta para uma evidência do diagnóstico.
 - Toda oportunidade e toda ameaça está numa matriz.
+- Cada quadrante tem prioridades marcadas, e toda ameaça de impacto alto tem contingência.
 - A TOWS tem ações nos quatro cruzamentos, ou o motivo de não ter.
 - *Complemento:* o patrocinador executivo leu e validou.
 
