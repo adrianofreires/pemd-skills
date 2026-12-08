@@ -126,7 +126,7 @@ Site acessível atende bem pessoas com deficiência e também quem usa outros ap
 | [Validador HTML do W3C](https://validator.w3.org) | Erros e alertas no HTML |
 | [Validador CSS do W3C](https://jigsaw.w3.org/css-validator) | Erros e alertas no CSS |
 
-**Estas três não dizem se o site é acessível.** Medem velocidade e código. Não declare um site acessível com base nelas: [nenhuma ferramenta sozinha determina isso](https://www.w3.org/WAI/test-evaluate/), é preciso avaliação humana. Na entrega, escreva que a conformidade de acessibilidade não foi avaliada, a menos que tenha sido.
+**Estas três não dizem se o site é acessível.** Medem velocidade e código. Para acessibilidade, siga o item 5.4.
 
 Teste a página inicial e as páginas-chave, com as mesmas configurações para marca, concorrentes e benchmark. Anote data, ferramenta, aparelho e local do servidor de teste.
 
@@ -142,9 +142,29 @@ Teste a página inicial e as páginas-chave, com as mesmas configurações para 
 
 Erros vão para a equipe corrigir; alertas pedem avaliação caso a caso. *Complemento:* valide o HTML que o navegador recebe, não o arquivo PHP; página atrás de login pode ser colada no validador, sem dados de clientes.
 
-### 5.4 Resumo
+### 5.4 Acessibilidade
 
-Tabela por ferramenta e por marca, com pontos positivos e negativos, para a gestão ver a posição da marca no mercado.
+*Complemento de fora do PEMD:* [nenhuma ferramenta sozinha determina](https://www.w3.org/WAI/test-evaluate/) se um site é acessível. Faça as duas partes.
+
+**Verificador automático**, nas mesmas páginas para todas as marcas. Use ao menos um: [WAVE](https://wave.webaim.org), Lighthouse (nas ferramentas de desenvolvedor do Chrome) ou [AccessMonitor](https://accessmonitor.acessibilidade.gov.pt). Nota alta não prova acessibilidade.
+
+**Roteiro manual**, nas páginas-chave e nas tarefas principais:
+
+| Teste | Passa quando |
+| --- | --- |
+| Só teclado (Tab, Shift+Tab, Enter, Espaço, Esc) | Tudo é alcançável, o foco é visível e não prende |
+| Contraste | Texto com ao menos 4,5:1; texto grande, 3:1 |
+| Texto alternativo | Imagem com função tem descrição; imagem decorativa fica vazia |
+| Zoom de 200% | Nada some nem se sobrepõe |
+| Formulários | Todo campo tem rótulo e o erro é explicado em texto |
+| Vídeo e áudio | Há legenda e transcrição |
+| Leitor de tela (NVDA, VoiceOver ou TalkBack) | As tarefas principais são concluídas |
+
+Marque cada teste como passou, falhou ou não testado. Isso é uma triagem: não declare conformidade, que pede avaliação especializada e, de preferência, pessoas com deficiência.
+
+### 5.5 Resumo
+
+Tabela por ferramenta, teste e marca, com pontos positivos e negativos, para a gestão ver a posição da marca no mercado.
 
 ## 6. Como apresentar
 
@@ -173,6 +193,6 @@ Use o modelo de entrega, com:
 - Marca, concorrentes e benchmark foram vistos com os mesmos itens.
 - Cada tarefa importante tem o caminho descrito.
 - Desempenho e código foram testados nas mesmas páginas para todas as marcas.
-- Está escrito o que foi e o que não foi avaliado em acessibilidade.
+- O verificador e o roteiro manual foram aplicados, e está escrito o que não foi testado.
 
-**Próximo passo:** auditoria de SEO (ainda não criada).
+**Próximo passo:** `site-seo`.

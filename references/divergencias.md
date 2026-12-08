@@ -139,7 +139,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** o W3C afirma que [nenhuma ferramenta sozinha determina](https://www.w3.org/WAI/test-evaluate/) se um site é acessível. Seis ferramentas cobriam no máximo 50% dos critérios da WCAG 2.0 e achavam de 14% a 38% das violações ([Vigo et al., 2013](https://doi.org/10.1145/2461121.2461124), lido só o resumo). As três do livro medem velocidade e código.
 - **Força:** alta para o ponto principal (orientação do W3C); o estudo é antigo.
 - **Proposta:** acrescentar um verificador de acessibilidade (WAVE, Lighthouse ou AccessMonitor) e um roteiro manual curto: só teclado, contraste, texto alternativo, zoom de 200%, rótulos de formulário, legendas e leitor de tela nas tarefas principais.
-- **Decisão:** pendente. A skill já não declara acessibilidade com base nas três ferramentas.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D19. Números sobre velocidade (cap. 34)
 
@@ -153,6 +153,28 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Metodologia:** LCP, TBT e CLS como principais; o TTI viria de acessos reais.
 - **Outras fontes:** os [Core Web Vitals](https://web.dev/articles/vitals) hoje são LCP, INP e CLS, medidos em visitas reais; o TBT é medida de laboratório que aproxima o INP.
 - **Decisão:** atualização de fato, já aplicada (regra 4).
+
+## D21. Tamanho de título e descrição (cap. 35)
+
+- **Metodologia:** título com 55 a 60 caracteres e descrição com 140 a 160, segundo a Semrush; o Google contrasta a descrição com o conteúdo.
+- **Outras fontes:** o Google diz que não há limite para o [título](https://developers.google.com/search/docs/appearance/title-link) nem para a [descrição](https://developers.google.com/search/docs/appearance/snippet): o texto é cortado conforme o aparelho, e o trecho exibido vem principalmente do conteúdo da página.
+- **Força:** alta (documentação do próprio buscador).
+- **Proposta:** manter os números só como referência para não ter o texto cortado, sem reprovar quem foge deles. O que decide é identificar a página e a marca logo no começo e ver o que o Google exibe.
+- **Decisão:** pendente. A skill apresenta os números como referência.
+
+## D22. Respostas geradas por IA na busca (cap. 35)
+
+- **Metodologia:** não trata do tema (edição de 2023).
+- **Outras fontes:** num painel de 900 adultos dos EUA, o clique em resultado tradicional ocorreu em 8% das visitas com resumo de IA e em 15% sem ele ([Pew Research, março de 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)). O Search Console tem um [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en) (cliques, impressões e CTR em AI Overviews e AI Mode, sem as consultas).
+- **Força:** moderada para o efeito nos cliques (observacional, só EUA); alta para a existência do relatório.
+- **Proposta:** acrescentar à `site-seo` um passo: ler esse relatório para o próprio site e testar um conjunto fixo de perguntas sobre a marca e a categoria no Google e em assistentes de IA, anotando data, quem é citado, com qual fonte e se há erro. As respostas variam, então é amostra, não ranking.
+- **Decisão:** pendente. A skill avisa que não cobre o tema.
+
+## D23. Leitura do Google Trends (cap. 35)
+
+- **Metodologia:** compara os termos como volume de buscas e, no exemplo, conclui que um nome antigo já não aparece.
+- **Outras fontes:** a escala é [relativa e baseada em amostra](https://support.google.com/trends/answer/4365533?hl=pt), e termo pouco buscado aparece como zero. As extrações variam de um dia para outro, sobretudo com pouco volume ([Cebrián e Domenech, 2022](https://doi.org/10.4995/carma2022.2022.15093), lido só o resumo). No gráfico do exemplo, o nome está grafado "acelor mitall", o que pode explicar a ausência.
+- **Decisão:** não depende de escolha (funcionamento da ferramenta); já aplicada.
 
 ---
 

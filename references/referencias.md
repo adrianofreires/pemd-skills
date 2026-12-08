@@ -382,3 +382,24 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Lei 13.146/2015, art. 63; ABNT NBR 17225:2025 | 34 | Consultada | Trechos de busca; o MPF cobra regulamentação do artigo |
 | web.dev, Core Web Vitals | 34 | Consultada | [Artigo](https://web.dev/articles/vitals) |
 | Google, *Speed Matters*, 2009 | 34 | Consultada | [Publicação](https://research.google/blog/speed-matters/); trechos de busca |
+
+## Capítulo 35
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| StatCounter, fevereiro de 2022 a fevereiro de 2023 | 35 | Consultada | Desatualizado; [consultar o dado atual](https://gs.statcounter.com/search-engine-market-share/all/brazil) |
+| Paulo Rodrigo Teixeira, on page e off page | 35 | Pendente | Sem obra citada nas páginas recebidas |
+| Semrush, tamanhos de título e descrição (nota 97) | 35 | Não verificada | Ver D21 |
+| Kaushik, 2010 | 35 | Conhecida, não conferida | |
+| Notas 94 a 97 | 35 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Google, links de título e trechos | 35 | Consultada | Trechos de busca |
+| Google, ajuda do Trends | 35 | Consultada | Trechos de busca |
+| Google, políticas de spam | 35 | Consultada | Trechos de busca |
+| Google, relatório de IA generativa no Search Console | 35 | Consultada | Resumo automático da página |
+| Pew Research Center, 2025 | 35 | Consultada | Resumo automático da página |
+| Cebrián e Domenech, 2022 | 35 | Citação confirmada | [DOI](https://doi.org/10.4995/carma2022.2022.15093); só o resumo |
