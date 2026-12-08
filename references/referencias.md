@@ -16,7 +16,7 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Lecinski, 2011 (ZMOT) | 1 | Consultada | [PDF no Think with Google](https://thinkwithgoogle.com/_qs/documents/673/2011-winning-zmot-ebook_research-studies.pdf), lidos os primeiros dois terços |
 | Borden, 1953 / 1964 | 3 | Consultada | [Artigo "The concept of the marketing mix"](https://www.impactplus.com/hubfs/Borden-1984_The-concept-of-marketing-mix.pdf) |
-| Culliton, 1948 | 3 | Citação confirmada | Via Borden. No texto do capítulo aparece "Cullington"; a grafia correta é Culliton |
+| Culliton, 1948 | 3 | Citação confirmada | Via Borden |
 | Booms e Bitner, 1981 | 3 | Citação confirmada | Capítulo em *Marketing of Services* (American Marketing Association) |
 | Ritson, 2018 | 3 | Pendente | Não aparece na lista de referências enviada e a busca não identificou o texto |
 | Rezende, 2018 | 3 | Não verificada | |
@@ -53,3 +53,45 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Hunt, 2014 | 3 | Não verificada | Leitura sugerida |
 | Kotler et al., 2006 | 3 | Não verificada | Leitura sugerida |
 | Homburg et al., 2015 | 3 | Não verificada | Leitura sugerida |
+
+## Capítulos 4 a 6
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ingenhoff e Koelling, 2009 | 4 | Consultada | [Artigo](https://doc.rero.ch/record/278441/files/2009_Ingenhoff_Koelling_Potential_Web_sites_relationship_building_tool.pdf). Estudo com sites de organizações suíças que captam doações; mostra correlações, não causa |
+| Arnstein, 1969 | 6 | Consultada | Lidos trechos. *Journal of the American Institute of Planners*, 35(4), 216-224 |
+| Smith, W., 1956 | 6 | Citação confirmada | *Journal of Marketing*, 21(1), 3-8 |
+| Kannan e Li, 2017 | 5 | Citação confirmada | *International Journal of Research in Marketing*, 34(1), 22-45 |
+| Bruning et al., 2007 | 4 | Pendente | Não localizada na busca nem na lista de referências enviada |
+| White, 1923 | 4, 6 | Não verificada | Não aparece na lista de referências enviada |
+| Fill e Turnbull, 2019 | 4 | Conhecida, não conferida | Modelo DRIP |
+| Krug, 2014 | 4 | Conhecida, não conferida | |
+| Aaker, 2020 | 4 | Conhecida, não conferida | |
+| Zeithaml, Bitner e Gremler, 2017 | Dica 2, 4 | Conhecida, não conferida | |
+| Zeithaml et al., 1990 | 4 | Conhecida, não conferida | |
+| Grönroos, 2009 | 4 | Conhecida, não conferida | |
+| Chaffey e Ellis-Chadwick, 2019 | 5 | Conhecida, não conferida | |
+| Kim e Mauborgne, 2019 | 6 | Conhecida, não conferida | *A Estratégia do Oceano Azul* |
+| Kotler e Keller, 2019 | 5, 6 | Conhecida, não conferida | |
+| Rez, 2018 | 4 | Não verificada | |
+| Kent e Theunissen, 2021 | 4 | Não verificada | |
+| Caprioti et al., 2021 | 4 | Não verificada | |
+| Khoa, 2020 | 4 | Não verificada | |
+| Almeida et al., 2011 | 4 | Não verificada | |
+| Berry e Parasuraman, 1998 | 4 | Não verificada | |
+| Grönroos e Gummerus, 2014 | 4 | Não verificada | |
+| Sheth et al., 2001 | 5 | Não verificada | |
+| Kotler e Lee, 2008 | 5 | Não verificada | |
+| Solomon, 2020 | 5, 6 | Não verificada | |
+| HubSpot (Flywheel) | 5 | Não verificada | |
+| Statista | 5 | Não verificada | Números datados; não usar nas skills |
+| Fullerton, 2012 | 6 | Não verificada | |
+| McDonald e Dunbar, 2012 | 6 | Não verificada | |
+| Littler, 1995 | 6 | Não verificada | |
+| McCarthy e Perreault, 1997 | 6 | Não verificada | |
+| Bispo Júnior e Morais, 2020 | 6 | Não verificada | |
+| Roxas et al., 2020 | 6 | Não verificada | |
+| Balog-Way et al., 2020 | 6 | Não verificada | |
+| Hernandez et al., 2020 | 6 | Não verificada | |
+| Gibbs et al., 2020 | 6 | Não verificada | |
+| Benítez-Martínez et al., 2021 | 6 | Não verificada | |
