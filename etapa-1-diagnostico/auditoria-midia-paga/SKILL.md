@@ -1,0 +1,129 @@
+---
+name: auditoria-midia-paga
+description: Etapa 1 do PEMD, auditoria de mídia paga (Ads). Use quando o usuário pedir auditoria ou diagnóstico de Ads, anúncios, tráfego pago, Google Ads, Meta Ads (Facebook e Instagram), TikTok Ads ou LinkedIn Ads, conferir ROAS, CAC ou CPA, rastreamento de conversões, verba desperdiçada, ou o que os concorrentes estão anunciando.
+---
+
+# Auditoria de mídia paga (Etapa 1)
+
+Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
+
+O PEMD permite incluir uma auditoria além das previstas quando ela é vital para o negócio, como a de mídia paga. *Complemento de fora do PEMD:* o roteiro desta auditoria não vem do livro. Parte da estrutura de avaliação de anúncios (retorno, oferta, público e verba) do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), reescrita aqui, sem depender daquele plugin.
+
+**Quando fazer:**
+
+- O cliente anuncia hoje ou anunciou nos últimos 12 meses: auditoria completa.
+- Nunca anunciou, mas pretende: só a medição (seção 2) e os concorrentes (seção 4).
+- Não anuncia nem pretende: registre o motivo e siga para a próxima.
+
+**Esta auditoria só lê.** Não altere campanhas, verbas, lances nem públicos. Não peça senhas: peça exportações ou que o usuário conceda acesso de leitura pela própria plataforma. É diagnóstico: montar e otimizar campanhas fica para o Plano Tático.
+
+## 1. Peça os dados
+
+| Dado | Para quê | Obrigatório |
+| --- | --- | --- |
+| Plataformas usadas e para que serve a mídia paga (venda, lead, mensagem, visita à loja, alcance) | Julgar pelo objetivo certo | Sim |
+| Valor e margem do que se vende, e quanto vale a pena pagar por cliente ou lead | Julgar o retorno | Sim |
+| Exportações por campanha, conjunto ou grupo e anúncio: gasto, impressões, alcance, frequência, cliques, conversões e valor | Base da análise | Sim |
+| Vendas ou leads do CRM, loja virtual ou sistema (por exemplo, o Perfex), com data, origem e identificador | Conferir o que a plataforma diz | Sim |
+| Lista dos eventos de conversão, janela de atribuição de cada plataforma e uma conversão de teste | Conferir a medição | Sim |
+| Anúncios veiculados e páginas de destino | Mensagem e conformidade | Sim |
+| Notas fiscais da mídia e valor pago por gestão e criação | Custo real | Recomendado |
+| Relatórios de termos de pesquisa e de posicionamentos (onde o anúncio apareceu) | Desperdício e segurança da marca | Recomendado |
+| Histórico de alterações e de quem é a conta, o pixel e o pagamento | Operação e posse | Recomendado |
+| Entregas de públicos, concorrentes, tráfego e experiência no site | Cruzar | Recomendado |
+
+Use dois recortes, como nas outras auditorias: **últimos 3 meses** e **12 meses**. Peça dados sem nome, telefone ou e-mail de clientes: o identificador da venda ou do lead basta. Sem a base de vendas ou leads, o retorno fica como `Lacuna`.
+
+## 2. Confira a medição antes de olhar o retorno
+
+1. A conversão de teste aparece com o nome, o valor e a origem certos?
+2. As UTMs são padronizadas e batem com o que o Analytics registra?
+3. Some as conversões que cada plataforma atribui a si e compare com o CRM ou a loja. Soma maior que o real indica a mesma venda contada mais de uma vez.
+4. Compare no mesmo período, moeda e janela de atribuição, e só depois de passado o tempo que o cliente leva para comprar.
+5. Anote mudanças de regra no período. Em março de 2026, a Meta passou a contar como [conversão por clique](https://searchengineland.com/meta-introduces-click-and-engage-through-attribution-updates-470629) em site e loja física apenas a que vem de clique em link: não compare antes e depois sem avisar. Confira as definições atuais de cada plataforma no dia da auditoria.
+
+Se a medição falhar, diga que o retorno não pode ser julgado. Essa é a primeira correção.
+
+## 3. Auditoria em quatro blocos
+
+Marque cada item: `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado`. Falta de dado não é reprovação. Não crie nota única.
+
+### 3.1 Retorno
+
+| Item | O que verificar |
+| --- | --- |
+| Custo real | Mídia, impostos, gestão e criação. Use o valor da nota fiscal, não só o do painel |
+| Custo por resultado | Pelas vendas ou leads do CRM, ao lado do número da plataforma |
+| Retorno mínimo | ROAS de empate = 1 ÷ margem de contribuição. Margem de 40% exige 2,5 só para empatar, já com todos os custos de mídia na conta |
+| Qualidade do lead | Quantos viraram conversa, proposta e venda |
+| Marca × não marca | Separe os anúncios em buscas pelo nome da marca dos demais |
+| Novos × atuais | Separe quem ainda não era cliente |
+
+- Impostos na Meta: desde janeiro de 2026, o PIS/Cofins (9,25%) e o ISS (2,9%) são [repassados ao anunciante](https://www.reformatributaria.com/wp-content/uploads/2025/09/Comunicado-oficial-Meta.pdf) e o gasto mostrado no Gerenciador de Anúncios não os inclui. Alíquotas e regras podem mudar com a reforma tributária: confira.
+- **O ROAS do painel não prova que o anúncio causou a venda.** *Complemento:* em experimentos no eBay, anúncios na busca pelo próprio nome não mostraram ganho de curto prazo, e o retorno do restante ficou muito abaixo do que as contas sem experimento indicavam ([Blake, Nosko e Tadelis, 2015](https://doi.org/10.3982/ECTA12423)). Os autores avisam que isso pode não valer para empresas pequenas ou pouco conhecidas. Não mande cortar a campanha de marca: proponha testar.
+- Comparando com experimentos no Facebook, métodos estatísticos aplicados a dados sem sorteio de público não reproduziram com segurança o efeito das campanhas ([Gordon, Moakler e Zettelmeyer, 2023](https://doi.org/10.1287/mksc.2022.1413)). Sem teste com grupo de controle (por público ou região), o ganho que a mídia trouxe a mais é `Estimado` ou `Lacuna`.
+
+### 3.2 Oferta e mensagem
+
+- Promessas têm prova? Preço, prazo, condições e avisos obrigatórios estão claros?
+- O anúncio e a página de destino dizem a mesma coisa? Cruze com a auditoria de experiência no site.
+- Segue as regras da plataforma, do setor e do conselho profissional (saúde, direito, crédito e outros) e o código do CONAR? Confira as normas vigentes.
+- Há variedade de criativos e formatos adequados a cada lugar? Há sinal de cansaço (frequência subindo e cliques ou conversões caindo)?
+
+### 3.3 Público e estrutura
+
+- A segmentação corresponde aos públicos definidos no Setup?
+- Há termos de pesquisa sem relação com o negócio e palavras negativas em dia?
+- Quem já é cliente é excluído quando o objetivo é conquistar novos?
+- O anúncio aparece em lugares que prejudicam a marca?
+- Campanhas disputam o mesmo público ou os mesmos termos entre si, ou com o resultado orgânico?
+- Listas de clientes enviadas à plataforma têm origem, base legal (LGPD) e respeitam o descadastro?
+- Há anúncio dirigido a menores de 18 anos por perfil? A [Lei nº 15.211/2025, art. 22](https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15211.htm), proíbe usar perfilamento para direcionar publicidade comercial a crianças e adolescentes.
+
+### 3.4 Verba e operação
+
+- O gasto segue o planejado? Como se divide por objetivo, plataforma e campanha?
+- Mudanças de lance, verba e público são registradas, com motivo? Há mexidas em excesso?
+- Conta, pixel, públicos e pagamento estão em nome do cliente? Quem tem acesso?
+- Quem opera, com que frequência revisa e o que reporta?
+
+### Bloqueios: corrigir antes de gastar mais
+
+- Medição comprovadamente quebrada.
+- A mesma venda contada em dobro a ponto de enganar a decisão.
+- Promessa falsa, sem prova, ou sem aviso obrigatório.
+- Violação de lei, regra de conselho ou política da plataforma.
+- Anúncio em lugar que prejudica a marca, comprovado no relatório.
+
+Bloqueio só com evidência. Suspeita vai para as lacunas.
+
+## 4. Concorrentes e benchmark
+
+Veja os anúncios deles na [Biblioteca de Anúncios da Meta](https://www.facebook.com/ads/library/) e na [Central de Transparência de Anúncios do Google](https://adstransparency.google.com/): ofertas, mensagens, formatos, destinos e frequência de troca. Registre a data. Para anúncios comerciais, não presuma quanto gastam nem se dá resultado: anúncio no ar há muito tempo é só um indício (`Estimado`).
+
+## 5. Análise
+
+- Forças e fraquezas: o que está sob controle da marca (conta, medição, criativos, equipe, verba).
+- Oportunidades e ameaças: o que vem de fora (concorrentes, custo, regras e plataformas).
+- Dependência: quanto das vendas ou leads para se a mídia parar?
+- Correções urgentes separadas. Ideias de campanha vão para uma lista à parte, para o Plano Tático.
+
+## 6. Entrega
+
+Siga o modelo de entrega. Inclua:
+
+- Quadro da medição, item por item.
+- Comparação plataforma × CRM ou loja, com período e janela.
+- Custo real e custo por resultado, ou a lacuna que impede o cálculo.
+- Quadro dos quatro blocos e os bloqueios.
+- Anúncios dos concorrentes, com data.
+- Forças, fraquezas, oportunidades e ameaças com evidência para a SWOT.
+
+## 7. Pronto para avançar quando
+
+- A medição foi testada, ou está escrito que não foi.
+- Cada número diz se veio da plataforma ou da base da empresa.
+- Nenhum ganho é apresentado como causado pela mídia sem teste que sustente.
+- Cada bloqueio tem evidência e responsável.
+
+**Próximo passo:** `auditoria-social`.

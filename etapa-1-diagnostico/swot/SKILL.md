@@ -13,7 +13,7 @@ A SWOT organiza e prioriza o que o diagnóstico encontrou. **Não é o começo d
 
 | Dado | Para quê | Obrigatório |
 | --- | --- | --- |
-| Entregas do diagnóstico (macroambiente, capacidades internas, atendimento, site, redes e sentimento) | Origem de cada item | Sim |
+| Entregas do diagnóstico (macroambiente, capacidades internas, atendimento, site, redes e sentimento, mais mídia paga quando houver) | Origem de cada item | Sim |
 | Concorrentes e benchmark da Etapa 0 | Comparar | Sim |
 | Período que o plano cobre | Avaliar as matrizes | Sim |
 | Quem vai participar do rascunho | Reduzir o viés de uma só pessoa | Recomendado |
