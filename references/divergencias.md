@@ -42,6 +42,14 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** o exercício serve para levantar hipóteses; antes de fechar a matriz, confirmar os atributos perguntando a clientes (conversas, enquete curta, motivos de perda no CRM).
 - **Decisão:** adotada em 08/12/2026.
 
+## D6. Avaliação indicada só pela cor (cap. 23)
+
+- **Metodologia:** no relatório, marcar o positivo em verde e o negativo em vermelho, tratados como um código universal.
+- **Outras fontes:** a diretriz de acessibilidade [WCAG, critério 1.4.1](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color) pede que a cor não seja o único meio visual de transmitir informação; quem não distingue as cores perde a avaliação.
+- **Força:** alta como padrão técnico (diretriz do W3C, não um estudo). Ela foi escrita para conteúdo web; aplicar a relatórios é uma extensão.
+- **Proposta:** manter as cores e acrescentar um símbolo ou palavra diferente para cada nível, inclusive o médio.
+- **Decisão:** pendente.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático do texto completo (o de Mitchell, até cerca de 93% da página), não como o texto em si. Confira um número no original antes de reutilizá-lo.

@@ -6,6 +6,10 @@ Toda skill entrega neste formato. Escreva em linguagem simples, curta e visual, 
 
 Cliente, objeto do PEMD, etapa, data, versão e quem preparou.
 
+## Resumo
+
+Comece pelos principais achados, antes dos detalhes. Muitos leitores param aqui.
+
 ## 1. O que foi feito
 
 Uma ou duas frases.
@@ -16,7 +20,11 @@ Fontes consultadas, ferramentas e período coberto.
 
 ## 3. Dados
 
-Tabelas e listas. Cada informação leva uma marca:
+Tabelas, listas, gráficos e capturas de tela, ainda sem interpretar. Toda figura ou tabela leva fonte e data.
+
+Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. Use verde para positivo, vermelho para negativo e laranja ou cinza para neutro, sempre com legenda.
+
+ Cada informação leva uma marca:
 
 - `Informado`: veio do usuário ou do cliente.
 - `Pesquisado`: com fonte e data.
@@ -26,7 +34,11 @@ O que não foi obtido aparece como `Lacuna`. Nunca preencha uma lacuna com supos
 
 ## 4. Análise
 
-Problemas, pontos fortes, comparação com concorrentes ou benchmarks e caminhos possíveis.
+Problemas, pontos fortes, comparação com concorrentes ou benchmarks e caminhos possíveis. Ideias de ação podem aparecer como sementes; o plano tático vem na Etapa 3. Explicação de causa sem dado que a sustente é hipótese (`Estimado`).
+
+## Conclusão da etapa
+
+Ao terminar o conjunto de análises, consolide os principais achados e os rumos possíveis num resumo único.
 
 ## Fechamento
 

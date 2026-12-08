@@ -262,3 +262,20 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Eyal, Steffel e Epley, 2018 | 21 | Consultada | [DOI](https://doi.org/10.1037/pspa0000115) |
 | Hattula e outros, 2015 | 21 | Citação confirmada | [DOI](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra |
 
+## Capítulos 23 e 24
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gilligan, Wilson e Hines, 2019; McDonald e Wilson, 2016 | 23 | Conhecida, não conferida | Manuais de planejamento de marketing |
+| Beamish e Ashford, 2007 | 23 | Conhecida, não conferida | |
+| Schaefer, 2016 | 24 | Não verificada | Texto de 2016 não localizado; há um [estudo de caso do autor, de 2015](https://businessesgrow.com/2015/12/17/case-study-social-media-success-in-regulated-industries/), sobre setores regulados |
+| Lei 13.848/2019 (agências reguladoras), Dica PEMD #9 | 24 | Citação confirmada | Lista do livro desatualizada: a [ANPD virou agência em 2026](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional) |
+| Miniaula sobre macroambiente (Espaço aPEMDiz) | 24 | Pendente | Não localizada na busca |
+| Notas 56 a 62 | 23 e 24 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| WCAG, critério 1.4.1 (uso de cor) | 23 | Citação confirmada | [W3C](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color), lido por trechos de busca |
+
