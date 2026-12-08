@@ -22,15 +22,15 @@ Fontes consultadas, ferramentas e período coberto.
 
 Tabelas, listas, gráficos e capturas de tela, ainda sem interpretar. Toda figura ou tabela leva fonte e data.
 
-Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. Use verde para positivo, vermelho para negativo e laranja ou cinza para neutro, sempre com legenda.
-
- Cada informação leva uma marca:
+Cada informação leva uma marca:
 
 - `Informado`: veio do usuário ou do cliente.
 - `Pesquisado`: com fonte e data.
 - `Estimado`: com a premissa usada.
 
 O que não foi obtido aparece como `Lacuna`. Nunca preencha uma lacuna com suposição sem marca.
+
+Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. Use verde para positivo, vermelho para negativo e laranja ou cinza para neutro, sempre com legenda.
 
 ## 4. Análise
 
