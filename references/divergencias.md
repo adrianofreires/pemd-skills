@@ -182,7 +182,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** o sentimento muda conforme o lugar onde se escuta. Numa marca de software, a média simples dos comentários não acompanhou a pesquisa com clientes (correlação de -0,002), e uma medida ajustada por canal acompanhou melhor (0,60) ([Schweidel e Moe, 2014](https://doi.org/10.1509/jmr.12.0424); lida a [versão de trabalho de 2012](https://thearf-org-unified-admin.s3.amazonaws.com/MSI/2020/06/MSI_Report_12-100.pdf)).
 - **Força:** moderada (a comparação com pesquisa é de uma só marca).
 - **Proposta:** continuar lendo e respondendo cada comentário, mas não tratá-lo como opinião do público: relatar "o que apareceu", por canal, sem "X% do público pensa". Se uma decisão depender disso, confirmar com pesquisa.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D25. Análise de sentimento só com ferramenta paga (cap. 36)
 
@@ -190,13 +190,45 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** modelos de linguagem GPT classificaram sentimento de tuítes de forma comparável a modelos especializados, medidos contra anotadores humanos ([Rathje et al., 2024](https://doi.org/10.1073/pnas.2308950121)). O estudo não testou português nem outros assistentes, e modelos ajustados mais recentes costumam ir melhor.
 - **Força:** boa para a tarefa nos idiomas testados; indireta para português do Brasil, com gíria e ironia.
 - **Proposta:** permitir que o assistente classifique comentários enviados pelo usuário, sem nomes, com uma amostra conferida por uma pessoa e a concordância informada na entrega. Ferramenta paga continua útil para volume e monitoramento contínuo.
-- **Decisão:** pendente. O capítulo 37 pode trazer mais sobre o tema.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D26. Ferramentas e métricas das redes (cap. 36)
 
 - **Metodologia:** Twitter Analytics gratuito, Social Bakers, Tweriod, curtidas e impressões no Facebook, "não gostei" nos vídeos.
 - **Outras fontes:** o Twitter virou X e o painel completo passou a exigir assinatura; a Socialbakers virou [Emplifi](https://emplifi.io/socialbakers-is-now-emplifi); no Facebook, visualizações substituíram [impressões](https://developers.facebook.com/blog/post/2025/08/15/page-insights-api-updates/) e seguidores substituíram curtidas da página; o "não gostei" do YouTube [não é público](https://blog.youtube/news-and-events/update-to-youtube/). Não confirmei se o Tweriod ainda funciona.
 - **Decisão:** atualização de fato, já aplicada (regra 4).
+
+## D27. NPS como principal indicador (cap. 37)
+
+- **Metodologia:** registra que muitos consideram a pergunta de recomendação (0 a 10) o principal indicador de satisfação e fidelidade.
+- **Outras fontes:** com 21 empresas e mais de 15.500 entrevistas, não se confirmou a superioridade do NPS sobre outras medidas ([Keiningham et al., 2007](https://doi.org/10.1509/jmkg.71.3.039), não lido na íntegra). Em 7 marcas de artigos esportivos dos EUA (2013 a 2017), o nível do NPS não previu crescimento de vendas; só a variação do NPS medido com todos os clientes potenciais previu o trimestre seguinte, empatada com a consideração de marca ([Baehre et al., 2021](https://doi.org/10.1007/s11747-021-00790-2)).
+- **Força:** boa contra a ideia de indicador único; o valor de previsão varia e foi testado em poucos setores.
+- **Proposta:** usar o NPS junto com dados de comportamento (retenção, recompra, reclamações), não tratar compartilhamento em rede social como NPS e, para antecipar vendas, acompanhar a variação e incluir quem ainda não é cliente.
+- **Decisão:** pendente.
+
+## D28. Quantidade e equilíbrio de itens na SWOT (cap. 38)
+
+- **Metodologia:** equilibrar a quantidade entre os quadrantes; cinco itens ou menos indicam SWOT errada ou incompleta.
+- **Outras fontes:** nas empresas estudadas, as SWOTs eram listas longas e genéricas, sem prioridade nem verificação, e não foram usadas depois ([Hill e Westbrook, 1997](https://doi.org/10.1016/s0024-6301%2896%2900095-7), não lido na íntegra). Não achei estudo sobre forçar equilíbrio.
+- **Força:** o estudo apoia exigir evidência e prioridade; contra as metas de quantidade há só raciocínio: elas podem criar item fraco ou esconder um real.
+- **Proposta:** usar quantidade e desequilíbrio só como alerta para rever o diagnóstico, nunca como meta; depois de agrupar, destacar os itens prioritários de cada quadrante.
+- **Decisão:** pendente. A skill apresenta a orientação do livro e exige evidência.
+
+## D29. Abordar quem reclama do concorrente (cap. 37)
+
+- **Metodologia:** monitorar queixas contra concorrentes e abordar a pessoa com uma oferta.
+- **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) condiciona o uso de dado público à finalidade e à boa-fé.
+- **Força:** indireta.
+- **Proposta:** não abordar individualmente; usar as queixas, agregadas, em oferta e conteúdo; responder quando a pessoa pedir indicação ou citar a marca.
+- **Decisão:** pendente. A skill já impede mensagem sem permissão (regra 12).
+
+## D30. Ameaça improvável e grave (cap. 38)
+
+- **Metodologia:** ameaça de impacto alto e probabilidade baixa é apenas monitorada.
+- **Outras fontes:** matrizes de risco distinguem mal os riscos e podem dar nota maior a um risco menor ([Cox, 2008](https://doi.org/10.1111/j.1539-6924.2008.01030.x), não lido na íntegra).
+- **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing.
+- **Proposta:** ameaça de impacto grave recebe um plano de contingência simples, mesmo sendo improvável.
+- **Decisão:** pendente.
 
 ---
 

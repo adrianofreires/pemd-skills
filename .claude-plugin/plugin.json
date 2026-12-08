@@ -1,7 +1,7 @@
 {
   "name": "pemd",
-  "version": "0.8.0",
-  "description": "Roteiros para conduzir um Planejamento Estratégico de Marketing na Era Digital (PEMD). Projeto independente e não oficial. Esta versão cobre a Etapa 0 (Setup) e, na Etapa 1, o macroambiente, as capacidades internas, o atendimento e o tráfego, a experiência e o SEO do site e parte das redes sociais.",
+  "version": "0.9.0",
+  "description": "Roteiros para conduzir um Planejamento Estratégico de Marketing na Era Digital (PEMD). Projeto independente e não oficial. Esta versão cobre a Etapa 0 (Setup) e a Etapa 1 (Diagnóstico), até a SWOT.",
   "author": {
     "name": "adrianofreires"
   },

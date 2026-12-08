@@ -420,3 +420,26 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Rathje et al., 2024 | 36 | Consultada | [DOI](https://doi.org/10.1073/pnas.2308950121); texto integral no PubMed Central, lido nos trechos de método e resultados |
 | Schweidel e Moe, 2014 | 36 | Consultada | [DOI](https://doi.org/10.1509/jmr.12.0424); lida a versão de trabalho do MSI (2012), por resumo automático |
 | Meta, Emplifi, YouTube | 36 | Consultada | Trechos de busca |
+
+## Capítulos 37 e 38
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Sterne, 2010 | 37 | Conhecida, não conferida | Pontos qualitativos e cadeia do engajamento |
+| Net Promoter Score | 37 | Consultada | Ver D27 |
+| Beamish e Ashford, 2007 | 38 | Não verificada | SWOT como filtro do diagnóstico |
+| Gilligan, Wilson e Hines, 2019 | 38 | Conhecida, não conferida | Especificidade e matrizes de oportunidades e ameaças |
+| Notas 101 a 103 e Espaço aPEMDiz (SWOT) | 37, 38 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Baehre et al., 2021 | 37 | Consultada | [DOI](https://doi.org/10.1007/s11747-021-00790-2); texto aberto no repositório de Warwick, lido por resumo automático |
+| Keiningham et al., 2007 | 37 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.71.3.039); só o resumo |
+| Van Noort e Willemsen, 2012 | 37 | Citação confirmada | [DOI](https://doi.org/10.1016/j.intmar.2011.07.001); resumo e relato de terceiros |
+| LGPD, art. 7º, § 3º | 37 | Consultada | Texto no Planalto, por trecho de busca |
+| Weihrich, 1982 | 38 | Citação confirmada | [DOI](https://doi.org/10.1016/0024-6301%2882%2990120-0); origem usual da TOWS, não lido |
+| Hill e Westbrook, 1997 | 38 | Citação confirmada | [DOI](https://doi.org/10.1016/s0024-6301%2896%2900095-7); só o resumo |
+| Mullen, Johnson e Salas, 1991 | 38 | Citação confirmada | [DOI](https://doi.org/10.1207/s15324834basp1201_1); não lido |
+| Cox, 2008 | 38 | Citação confirmada | [DOI](https://doi.org/10.1111/j.1539-6924.2008.01030.x); só o resumo |

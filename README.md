@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.8.0: a Etapa 0 (Setup) e, na Etapa 1, o macroambiente, as capacidades internas, o atendimento e as três auditorias do site (tráfego, experiência e SEO) estão prontos para teste. A auditoria social está parcial (métricas). O restante ainda não tem skills.
+Versão 0.9.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
 
 ## Instalação
 
@@ -32,7 +32,9 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | `/pemd:site-trafego` | Analisar o tráfego do site e comparar com concorrentes |
 | `/pemd:site-experiencia` | Analisar arquitetura, usabilidade, acessibilidade e velocidade do site |
 | `/pemd:site-seo` | Auditar o SEO e comparar com concorrentes |
-| `/pemd:auditoria-social` | Levantar métricas das redes sociais e comparar (conversas e sentimento ainda não) |
+| `/pemd:auditoria-social` | Levantar métricas das redes sociais e comparar |
+| `/pemd:analise-sentimento` | Analisar conversas, sentimento e escolher monitoramento |
+| `/pemd:swot` | Fechar o diagnóstico com SWOT, TOWS e matrizes |
 
 Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta do cliente. **Não envie dados de clientes para este repositório.**
 

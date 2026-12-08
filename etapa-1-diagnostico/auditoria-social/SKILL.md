@@ -9,7 +9,7 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 
 Entenda como a marca e os concorrentes usam as redes, como interagem com os públicos e o que as pessoas comentam. No mínimo: **quem fala, o que diz e onde**.
 
-**Esta versão cobre o levantamento quantitativo e a leitura por rede.** A análise qualitativa das conversas e a de sentimento ainda não foram incluídas: diga isso e não improvise um roteiro como se fosse PEMD.
+Esta skill cobre os números e a leitura por rede. O que as pessoas dizem, e em que tom, é feito em `analise-sentimento`.
 
 ## 1. Peça os dados
 
@@ -125,7 +125,7 @@ Siga o modelo de entrega. Inclua:
 - Redes prioritárias, assuntos com mais chance e perfis que defendem ou criticam a marca (só os públicos e relevantes).
 - Forças e fraquezas com evidência para a SWOT.
 - Ideias separadas, para o Plano Tático.
-- Aviso de que conversas e sentimento não foram analisados.
+- Se a análise de conversas e sentimento não for feita, o aviso disso.
 
 ## 10. Pronto para avançar quando
 
@@ -133,4 +133,4 @@ Siga o modelo de entrega. Inclua:
 - Marca, concorrentes e benchmark foram medidos no mesmo período e com a mesma fórmula.
 - Cada número tem fonte, data e marcação de dado.
 
-**Próximo passo:** análise das conversas e de sentimento (ainda não incluída) e SWOT (ainda não criada).
+**Próximo passo:** `analise-sentimento`.
