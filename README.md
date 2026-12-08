@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.1.0: a Etapa 0 (Setup) está pronta para teste. As etapas 1 a 3 ainda não têm skills.
+Versão 0.1.1: a Etapa 0 (Setup) está pronta para teste. As etapas 1 a 3 ainda não têm skills.
 
 ## Instalação
 

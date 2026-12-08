@@ -40,7 +40,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 25 experimentos, tentar assumir o ponto de vista do outro não melhorou o acerto, e perguntar diretamente melhorou ([Eyal, Steffel e Epley, 2018](https://doi.org/10.1037/pspa0000115)). Com gestores de marketing, o exercício aumentou a projeção das próprias preferências ([Hattula e outros, 2015](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra).
 - **Força:** alta para o efeito geral (muitos experimentos); os participantes do primeiro estudo não eram profissionais prevendo clientes.
 - **Proposta:** o exercício serve para levantar hipóteses; antes de fechar a matriz, confirmar os atributos perguntando a clientes (conversas, enquete curta, motivos de perda no CRM).
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ---
 
