@@ -403,3 +403,20 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Google, relatório de IA generativa no Search Console | 35 | Consultada | Resumo automático da página |
 | Pew Research Center, 2025 | 35 | Consultada | Resumo automático da página |
 | Cebrián e Domenech, 2022 | 35 | Citação confirmada | [DOI](https://doi.org/10.4995/carma2022.2022.15093); só o resumo |
+
+## Capítulo 36
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Zeithaml et al., 2017 | 36 | Conhecida, não conferida | Redes como fonte de conhecimento dos públicos |
+| Meta Business Suite, Fanpage Karma, Social Blade, vidIQ, TubeBuddy | 36 | Conhecida, não conferida | Limites das versões gratuitas mudam |
+| Social Bakers, Twitter Analytics, Tweriod | 36 | Consultada | Ver D26 |
+| Notas 98 a 100 | 36 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Rathje et al., 2024 | 36 | Consultada | [DOI](https://doi.org/10.1073/pnas.2308950121); texto integral no PubMed Central, lido nos trechos de método e resultados |
+| Schweidel e Moe, 2014 | 36 | Citação confirmada | [DOI](https://doi.org/10.1509/jmr.12.0424); só resumos de terceiros |
+| Meta, Emplifi, YouTube | 36 | Consultada | Trechos de busca |

@@ -160,7 +160,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** o Google diz que não há limite para o [título](https://developers.google.com/search/docs/appearance/title-link) nem para a [descrição](https://developers.google.com/search/docs/appearance/snippet): o texto é cortado conforme o aparelho, e o trecho exibido vem principalmente do conteúdo da página.
 - **Força:** alta (documentação do próprio buscador).
 - **Proposta:** manter os números só como referência para não ter o texto cortado, sem reprovar quem foge deles. O que decide é identificar a página e a marca logo no começo e ver o que o Google exibe.
-- **Decisão:** pendente. A skill apresenta os números como referência.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D22. Respostas geradas por IA na busca (cap. 35)
 
@@ -168,13 +168,35 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** num painel de 900 adultos dos EUA, o clique em resultado tradicional ocorreu em 8% das visitas com resumo de IA e em 15% sem ele ([Pew Research, março de 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)). O Search Console tem um [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en) (cliques, impressões e CTR em AI Overviews e AI Mode, sem as consultas).
 - **Força:** moderada para o efeito nos cliques (observacional, só EUA); alta para a existência do relatório.
 - **Proposta:** acrescentar à `site-seo` um passo: ler esse relatório para o próprio site e testar um conjunto fixo de perguntas sobre a marca e a categoria no Google e em assistentes de IA, anotando data, quem é citado, com qual fonte e se há erro. As respostas variam, então é amostra, não ranking.
-- **Decisão:** pendente. A skill avisa que não cobre o tema.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D23. Leitura do Google Trends (cap. 35)
 
 - **Metodologia:** compara os termos como volume de buscas e, no exemplo, conclui que um nome antigo já não aparece.
 - **Outras fontes:** a escala é [relativa e baseada em amostra](https://support.google.com/trends/answer/4365533?hl=pt), e termo pouco buscado aparece como zero. As extrações variam de um dia para outro, sobretudo com pouco volume ([Cebrián e Domenech, 2022](https://doi.org/10.4995/carma2022.2022.15093), lido só o resumo). No gráfico do exemplo, o nome está grafado "acelor mitall", o que pode explicar a ausência.
 - **Decisão:** não depende de escolha (funcionamento da ferramenta); já aplicada.
+
+## D24. Comentário espontâneo como evidência (cap. 36)
+
+- **Metodologia:** todo comentário espontâneo deve ser levado em conta, sem necessidade de validação estatística.
+- **Outras fontes:** o sentimento medido muda conforme o lugar onde se escuta, e olhar um só canal ou somar tudo pode enganar ([Schweidel e Moe, 2014](https://doi.org/10.1509/jmr.12.0424), lido só por resumos).
+- **Força:** moderada (estudo revisado por pares, com poucas marcas).
+- **Proposta:** continuar lendo e respondendo cada comentário, mas não tratá-lo como opinião do público: relatar "o que apareceu", por canal, sem "X% do público pensa". Se uma decisão depender disso, confirmar com pesquisa.
+- **Decisão:** pendente.
+
+## D25. Análise de sentimento só com ferramenta paga (cap. 36)
+
+- **Metodologia:** a análise de sentimento exige ferramenta paga; não há opção gratuita de qualidade.
+- **Outras fontes:** modelos de linguagem GPT classificaram sentimento de tuítes de forma comparável a modelos especializados, medidos contra anotadores humanos ([Rathje et al., 2024](https://doi.org/10.1073/pnas.2308950121)). O estudo não testou português nem outros assistentes, e modelos ajustados mais recentes costumam ir melhor.
+- **Força:** boa para a tarefa nos idiomas testados; indireta para português do Brasil, com gíria e ironia.
+- **Proposta:** permitir que o assistente classifique comentários enviados pelo usuário, sem nomes, com uma amostra conferida por uma pessoa e a concordância informada na entrega. Ferramenta paga continua útil para volume e monitoramento contínuo.
+- **Decisão:** pendente. O capítulo 37 pode trazer mais sobre o tema.
+
+## D26. Ferramentas e métricas das redes (cap. 36)
+
+- **Metodologia:** Twitter Analytics gratuito, Social Bakers, Tweriod, curtidas e impressões no Facebook, "não gostei" nos vídeos.
+- **Outras fontes:** o Twitter virou X e o painel completo passou a exigir assinatura; a Socialbakers virou [Emplifi](https://emplifi.io/socialbakers-is-now-emplifi); no Facebook, visualizações substituíram [impressões](https://developers.facebook.com/blog/post/2025/08/15/page-insights-api-updates/) e seguidores substituíram curtidas da página; o "não gostei" do YouTube [não é público](https://blog.youtube/news-and-events/update-to-youtube/). Não confirmei se o Tweriod ainda funciona.
+- **Decisão:** atualização de fato, já aplicada (regra 4).
 
 ---
 

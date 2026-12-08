@@ -1,6 +1,6 @@
 ---
 name: site-seo
-description: Etapa 1 do PEMD, auditoria de SEO do site. Use quando o usuário pedir análise ou auditoria de SEO no diagnóstico, palavras-chave, termos buscados pela marca, como o site aparece no Google, título e meta descrição, backlinks, Google Trends, Search Console, ou comparar o SEO com o dos concorrentes.
+description: Etapa 1 do PEMD, auditoria de SEO do site. Use quando o usuário pedir análise ou auditoria de SEO no diagnóstico, palavras-chave, termos buscados pela marca, como o site aparece no Google, título e meta descrição, backlinks, Google Trends, Search Console, presença em respostas de IA (AI Overviews, AI Mode, assistentes), ou comparar o SEO com o dos concorrentes.
 ---
 
 # SEO do site (Etapa 1)
@@ -64,8 +64,10 @@ Busque a marca e as páginas importantes no Google e anote **o que de fato apare
 
 | Item | Bom sinal | Problema comum |
 | --- | --- | --- |
-| Título | Diz a página e a organização, do específico ao geral (página, seção, marca). Referência: 55 a 60 caracteres | "Home", título que não identifica a marca ou a página |
-| Descrição | Diz o que a organização faz e para quem; cita cidade e estado quando fazem diferença. Referência: 140 a 160 caracteres | Só endereço, lista de itens de menu, "etc.", frase genérica, texto cortado |
+| Título | Diz a página e a organização, do específico ao geral (página, seção, marca). Cerca de 55 a 60 caracteres | "Home", título que não identifica a marca ou a página |
+| Descrição | Diz o que a organização faz e para quem; cita cidade e estado quando fazem diferença. Cerca de 140 a 160 caracteres | Só endereço, lista de itens de menu, "etc.", frase genérica, texto cortado |
+
+Os números de caracteres são referência para o texto não ser cortado, **não regra**: não reprove quem foge deles. O que decide é identificar a página e a marca logo no começo e o que o Google de fato exibe. *Ajuste de fora do PEMD:* o Google não impõe limite ao [título](https://developers.google.com/search/docs/appearance/title-link) nem à [descrição](https://developers.google.com/search/docs/appearance/snippet).
 
 ### 3.4 Off page
 
@@ -77,11 +79,21 @@ Busque a marca e as páginas importantes no Google e anote **o que de fato apare
 
 Quais palavras trazem tráfego orgânico para cada site? As que trazem para o concorrente e não para a marca são candidatas a oportunidade, se fizerem sentido para o público dela.
 
+### 3.6 Respostas geradas por IA
+
+*Complemento de fora do PEMD.* A resposta pronta no topo da busca muda quem recebe o clique.
+
+1. **Próprio site:** no Search Console, leia o [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en): cliques, impressões e CTR em AI Overviews e AI Mode. Ele não mostra as consultas e não aparece quando há poucas impressões.
+2. **Perguntas fixas:** monte com o usuário de 10 a 15 perguntas, sobre a marca, a categoria, comparações e problemas que o produto resolve.
+3. **Teste:** o usuário (ou você, só com ferramenta de navegação) faz as mesmas perguntas no Google e nos assistentes que o público usa. Não simule a resposta de outro assistente.
+4. **Registre** data, ferramenta, pergunta, quem é citado, com que fonte e se há informação errada sobre a marca.
+5. **Leia como amostra:** as respostas variam entre pessoas e dias. Não apresente como ranking.
+
 ## 4. Análise
 
 - Aponte pontos fortes, fracos, de atenção e oportunidades.
 - Não proponha a solução agora. Ideias vão para uma lista à parte, para o Plano Tático.
-- Este roteiro não cobre como a marca aparece em respostas geradas por IA. Diga isso na entrega.
+- Informação errada sobre a marca numa resposta de IA vai para as correções urgentes.
 
 ## 5. Entrega
 
@@ -91,6 +103,7 @@ Siga o modelo de entrega. Inclua:
 - Gráficos do Trends com período, país e termos usados.
 - Tabela de título e descrição por marca, com positivos e negativos.
 - Links e termos orgânicos comparados, marcados como `Estimado`.
+- Quadro das respostas de IA: pergunta, ferramenta, data, quem foi citado e erros.
 - Forças e fraquezas com evidência para a SWOT.
 - Correções urgentes separadas das ideias para o Plano Tático.
 
@@ -100,5 +113,6 @@ Siga o modelo de entrega. Inclua:
 - Há os dois períodos.
 - Cada número tem fonte, data e marcação de dado.
 - Os achados principais foram conferidos no Google.
+- As perguntas fixas foram testadas, ou está escrito que não foram.
 
-**Próximo passo:** auditoria de redes sociais (ainda não criada).
+**Próximo passo:** `auditoria-social`.
