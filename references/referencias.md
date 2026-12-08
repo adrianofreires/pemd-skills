@@ -443,3 +443,15 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Hill e Westbrook, 1997 | 38 | Citação confirmada | [DOI](https://doi.org/10.1016/s0024-6301%2896%2900095-7); só o resumo |
 | Mullen, Johnson e Salas, 1991 | 38 | Citação confirmada | [DOI](https://doi.org/10.1207/s15324834basp1201_1); não lido |
 | Cox, 2008 | 38 | Citação confirmada | [DOI](https://doi.org/10.1111/j.1539-6924.2008.01030.x); só o resumo |
+
+## Auditoria de mídia paga (complemento fora do livro)
+
+| Referência | Skill | Situação | Observação |
+| --- | --- | --- | --- |
+| aaron-marketing-skills, referência ROAS e auditor de conta | `auditoria-midia-paga` | Consultada | Apache 2.0; versão 20.2.0 instalada; estrutura adaptada com texto próprio |
+| Blake, Nosko e Tadelis, 2015 | `auditoria-midia-paga` | Consultada | [DOI](https://doi.org/10.3982/ECTA12423); lido o manuscrito dos autores (2014), por resumo automático |
+| Gordon, Moakler e Zettelmeyer, 2023 | `auditoria-midia-paga` | Consultada | [DOI](https://doi.org/10.1287/mksc.2022.1413); lida a versão do arXiv (2022), por resumo automático |
+| Comunicado da Meta sobre impostos (2025) | `auditoria-midia-paga` | Consultada | Cópia publicada em reformatributaria.com |
+| Meta, mudança na atribuição por clique (2026) | `auditoria-midia-paga` | Consultada | Imprensa especializada, não a Meta |
+| Lei nº 15.211/2025, art. 22 | `auditoria-midia-paga` | Consultada | Texto no Planalto |
+

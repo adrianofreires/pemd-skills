@@ -115,4 +115,4 @@ Siga o modelo de entrega. Inclua:
 - Os achados principais foram conferidos no Google.
 - As perguntas fixas foram testadas, ou está escrito que não foram.
 
-**Próximo passo:** `auditoria-social`.
+**Próximo passo:** `auditoria-midia-paga`, quando o cliente anuncia ou pretende anunciar; senão, `auditoria-social`.

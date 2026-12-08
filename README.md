@@ -6,7 +6,9 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.9.1: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
+Versão 0.10.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
+
+Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
 
 ## Instalação
 
@@ -32,6 +34,7 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | `/pemd:site-trafego` | Analisar o tráfego do site e comparar com concorrentes |
 | `/pemd:site-experiencia` | Analisar arquitetura, usabilidade, acessibilidade e velocidade do site |
 | `/pemd:site-seo` | Auditar o SEO e comparar com concorrentes |
+| `/pemd:auditoria-midia-paga` | Auditar a mídia paga (Ads): medição, retorno, mensagem, público e verba |
 | `/pemd:auditoria-social` | Levantar métricas das redes sociais e comparar |
 | `/pemd:analise-sentimento` | Analisar conversas, sentimento e escolher monitoramento |
 | `/pemd:swot` | Fechar o diagnóstico com SWOT, TOWS e matrizes |
@@ -46,6 +49,10 @@ Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta 
 | `etapa-0-setup/` | Skills do Setup |
 | `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `references/` | Regras, modelo de entrega, referências e divergências |
+
+## Créditos
+
+A auditoria de mídia paga não vem do livro. A divisão em retorno, oferta, público e verba e os bloqueios partem do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), de Aaron He Zhu, publicado sob licença Apache 2.0. O texto foi reescrito, simplificado e adaptado ao PEMD e ao Brasil.
 
 ## Documentos
 
