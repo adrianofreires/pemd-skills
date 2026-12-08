@@ -13,3 +13,4 @@
 11. **Pesquisa rastreável.** Dado vindo de entrevista ou enquete registra quem respondeu, quantos, quais perguntas, quem perguntou, o formato e o momento.
 12. **Contato com permissão.** Ações diretas registram a origem da base, a base legal (LGPD) e a forma de descadastro. Nenhuma skill propõe envio sem permissão, base de terceiros sem autorização ou truques contra filtros antispam.
 13. **Objetivo, estratégia e tática.** São entregues separados: o que se quer alcançar, o caminho que diferencia e as ações concretas. Indicador e meta também ficam em campos separados.
+14. **Fonte original.** Frases atribuídas e modelos de terceiros são conferidos no original antes de entrar numa entrega. O que não puder ser conferido é sinalizado.

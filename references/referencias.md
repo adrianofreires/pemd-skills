@@ -184,7 +184,7 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Drucker, 2021 | 13 | Não verificada | |
 | Strauss, El-Ansary e Frost, 2006 | 13 | Conhecida, não conferida | Plano de guardanapo |
 | Miceli e Salvador, 2017 | 14 | Não verificada | |
-| Gartner, 2021 | 16 | Citação confirmada | Base do Quadro 8; é um modelo de comércio digital |
+| Gartner, 2021 | 16 | Consultada | Base do Quadro 8; modelo de comércio digital. No original, T&L é testar e aprender |
 | Pesquisa MIT e Deloitte | 16 | Não verificada | |
 | FutureGov | 16 | Não verificada | |
 | Daniel, 1992 | 16 | Não verificada | |
@@ -207,3 +207,23 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Jackson e Foucault Welles (#myNYPD) | Dica 7 | Consultada | [Artigo](https://people.southwestern.edu/~bednarb/methods/articles/jackson-foucault-welles.pdf), lidos trechos |
 | WhatsApp, perguntas sobre privacidade | Dica 8 | Consultada | [Página](https://www.whatsapp.com/privacyquestions) |
 | Forbes Brasil, 2021 (ConectCar) | Dica 8 | Consultada | [Notícia](https://forbes.com.br/forbes-money/2021/06/ultrapar-vende-a-porto-seguro-participacao-na-conectcar-por-r-165-milhoes/) |
+
+## Capítulo 17 e nota 39
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Carvalho, 2019, estratégia e tática | 16 | Consultada | [Artigo](https://ninocarvalho.com/blog/qual-a-diferenca-entre-estrategia-e-tatica/) |
+| Dranove e Marciano, 2017 | 17 | Não verificada | |
+| Teixeira, 2019 | 17 | Não verificada | Gestão de crises |
+| Forni, 2019 | 17 | Não verificada | Gestão de crises |
+| Grönroos, 2016 | 17 | Não verificada | |
+| Schultz e Schultz, 2003 | 17 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Lawrence Freedman, sobre a frase de Sun Tzu | 16 | Consultada | [Texto](https://samf.substack.com/p/in-praise-of-tactics), lidos trechos |
+| The Strategy Bridge (Clausewitz) | 16 | Consultada | [Artigo](https://thestrategybridge.org/the-bridge/2016/12/18/tactical-and-strategic-interdependence), lidos trechos |
+| Inquirer, 2016 (MySpace) | 17 | Consultada | [Notícia](https://technology.inquirer.net/?p=46572) |
+| Meta, 2019 (termos do Facebook) | 17 | Consultada | [Comunicado](https://about.fb.com/news/2019/06/updating-our-terms/) |
