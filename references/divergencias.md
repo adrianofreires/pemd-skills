@@ -13,7 +13,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D2. Satisfação do cliente como previsão de desempenho (cap. 20)
 
 - **Metodologia:** satisfação indica o desempenho futuro de forma muito mais confiável que dados financeiros.
-- **Outras fontes:** correlação média com retenção de 0,60 e com boca a boca de 0,68, mas com lucro de 0,10 e com vendas de 0,15 ([Mittal e outros, 2023](https://doi.org/10.1007/s11002-023-09671-w)); média geral com desempenho de 0,10 ([Otto e outros, 2019](https://doi.org/10.1007/s11747-019-00657-7)). A satisfação ajuda a prever resultados ([Morgan e Rego, 2006](https://doi.org/10.1287/mksc.1050.0180), não lido na íntegra), mas nada do que foi lido testa a comparação com dados financeiros.
+- **Outras fontes:** correlação média com retenção de 0,60 e com boca a boca de 0,68; com resultados da empresa é bem menor, de 0,05 (participação de mercado, não significativa) a 0,29 (valor de mercado), com lucro em 0,10 e vendas em 0,15 ([Mittal e outros, 2023](https://doi.org/10.1007/s11002-023-09671-w)). A média geral com desempenho é 0,10, chegando a 0,35 nas condições mais favoráveis de medida e contexto ([Otto e outros, 2019](https://doi.org/10.1007/s11747-019-00657-7)). Há estudo em que a satisfação ajuda a prever resultados ([Morgan e Rego, 2006](https://doi.org/10.1287/mksc.1050.0180), não lido na íntegra), mas nada do que foi lido testa a comparação com dados financeiros.
 - **Força:** alta para o tamanho da relação (duas meta-análises); são correlações, não causa.
 - **Proposta:** as skills não repetem a frase. Satisfação é medida junto com retenção, recompra e indicadores financeiros.
 - **Decisão:** pendente.
@@ -33,3 +33,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Força:** diferença de definição; não há uma comprovadamente certa.
 - **Proposta:** a lista inicial inclui os afetados sem poder (ex.: titulares de dados); a priorização continua igual.
 - **Decisão:** pendente.
+
+---
+
+Cobertura: os artigos lidos chegaram como resumo automático do texto completo (o de Mitchell, até cerca de 93% da página), não como o texto em si. Confira um número no original antes de reutilizá-lo.
