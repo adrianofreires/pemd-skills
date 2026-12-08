@@ -56,15 +56,15 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** [Schoemaker, 1995](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf) trata os mundos "tudo bom" e "tudo ruim" como ponto de partida, pede coerência interna e plausibilidade e sugere sinais de alerta para cada cenário.
 - **Força:** moderada a baixa (artigo de método, com casos e experimentos pequenos com estudantes; não mede resultado nas empresas).
 - **Proposta:** manter os três cenários, cada um plausível, coerente e com sinais a acompanhar.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D8. Hype Cycle como medida de adoção (cap. 25)
 
 - **Metodologia:** usar o Hype Cycle do Gartner para ver o grau de adoção de tecnologias, como alerta contra modismos.
-- **Outras fontes:** uma revisão crítica encontrou incoerências entre o modelo e os próprios dados do Gartner ([Dedehayir e Steinert, 2016](https://doi.org/10.1016/j.techfore.2016.04.005), não lido na íntegra).
-- **Força:** limitada nesta checagem (só o resumo).
+- **Outras fontes:** [Dedehayir e Steinert, 2016](https://doi.org/10.1016/j.techfore.2016.04.005) (não lido na íntegra) acompanharam 46 tecnologias dos setores de energia e serviços públicos nos relatórios do Gartner e compararam três delas com dados do Google. Relatam incoerências e as ligam à construção do modelo: junta duas curvas diferentes, define mal o eixo "visibilidade" e supõe um padrão que dificilmente vale para todos os públicos.
+- **Força:** limitada para Marketing. Lemos a prévia (resumo, introdução e trechos), sem os resultados detalhados, e o setor estudado é distante.
 - **Proposta:** usar como termômetro de expectativas, não como medida de adoção nem previsão; decidir pela evidência de uso do público do cliente.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D9. Uso de dados com simples conhecimento do titular (Dica PEMD #10)
 
@@ -72,6 +72,13 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** a LGPD só permite o tratamento nas hipóteses legais (art. 7º), e os R$ 50 milhões são o teto da [multa administrativa por infração](https://www.gov.br/participamaisbrasil/blob/baixar/5275) (art. 52).
 - **Força:** é o texto da lei.
 - **Decisão:** não depende de escolha. Vale a lei; a regra 12 já exige base legal.
+
+## D10. Troca de informações com concorrentes (cap. 27)
+
+- **Metodologia:** conversar com contatos do mercado, inclusive de concorrentes, sem revelar segredos, sobre temas como falta de mão de obra e expectativas para o ano seguinte.
+- **Outras fontes:** a troca de informações sensíveis pode ser infração concorrencial. Em 25/11/2026 a Superintendência-Geral do CADE [recomendou condenação](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-recomenda-a-condenacao-de-empresas-por-conduta-anticompetitiva-no-mercado-de-trabalho) por troca de dados de salários e benefícios (a decisão cabe ao Tribunal). Uma [minuta de guia](https://tozzinifreire.com.br/publicacoes/boletins/cade-amplia-investigacoes-sobre-troca-de-informacoes-entre-concorrentes/), segundo um escritório de advocacia, trata salários, benefícios e estratégias de tecnologia como presumidamente sensíveis.
+- **Força:** caso oficial em andamento e guia ainda em minuta.
+- **Decisão:** cuidado legal já incluído na skill `capacidades-internas`: só informação pública ou geral.
 
 ---
 

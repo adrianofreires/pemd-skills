@@ -297,5 +297,23 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Referência | Cap. | Situação | Observação |
 | --- | --- | --- | --- |
 | Schoemaker, 1995 | 25 | Consultada | [Sloan Management Review](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf) |
-| Dedehayir e Steinert, 2016 | 25 | Citação confirmada | [DOI](https://doi.org/10.1016/j.techfore.2016.04.005), não lido na íntegra |
+| Dedehayir e Steinert, 2016 | 25 | Citação confirmada | [DOI](https://doi.org/10.1016/j.techfore.2016.04.005), não lido na íntegra; prévia recebida do dono do projeto |
+
+## Capítulo 27
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Rezende, 2018 | 27 | Conhecida, não conferida | Normas que regem órgãos públicos |
+| Yanaze e outros, 2013 | 27 | Conhecida, não conferida | Equipes enxutas e percepções sobre a comunicação |
+| Fifer, 2012 | 27 | Não verificada | Investimento em marketing em fases boas e ruins |
+| Pesquisa do Content Marketing Institute | 27 | Não verificada | Estratégia documentada; sem ano no texto |
+| Notas 73 a 79 | 27 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Marinescu e outros, 2021 | 27 | Consultada | [DOI](https://doi.org/10.1037/xap0000342); lida a versão preliminar de [2018](https://repec.iza.org/dp11367.pdf) |
+| CADE, notícia de 25/11/2026 | 27 | Consultada | [Notícia](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-recomenda-a-condenacao-de-empresas-por-conduta-anticompetitiva-no-mercado-de-trabalho) |
+| TozziniFreire, boletim sobre o CADE | 27 | Consultada | Fonte secundária sobre a [minuta do guia](https://tozzinifreire.com.br/publicacoes/boletins/cade-amplia-investigacoes-sobre-troca-de-informacoes-entre-concorrentes/) |
 
