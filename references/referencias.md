@@ -1,0 +1,264 @@
+# Controle de referências
+
+Referências citadas pelo autor, na ordem em que os capítulos são processados.
+
+| Situação | Significado |
+| --- | --- |
+| Consultada | A fonte foi aberta e lida (inteira ou em parte) |
+| Citação confirmada | A obra existe com esses dados, mas o texto não foi lido |
+| Conhecida, não conferida | Conhecimento prévio, sem verificação |
+| Não verificada | Ainda não houve busca |
+| Pendente | Precisa ser localizada pelo usuário |
+
+## Capítulos 1 a 3
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Lecinski, 2011 (ZMOT) | 1 | Consultada | [PDF no Think with Google](https://thinkwithgoogle.com/_qs/documents/673/2011-winning-zmot-ebook_research-studies.pdf), lidos os primeiros dois terços |
+| Borden, 1953 / 1964 | 3 | Consultada | [Artigo "The concept of the marketing mix"](https://www.impactplus.com/hubfs/Borden-1984_The-concept-of-marketing-mix.pdf) |
+| Culliton, 1948 | 3 | Citação confirmada | Via Borden |
+| Booms e Bitner, 1981 | 3 | Citação confirmada | Capítulo em *Marketing of Services* (American Marketing Association) |
+| Ritson, 2018 | 3 | Pendente | Não aparece na lista de referências enviada e a busca não identificou o texto |
+| Rezende, 2018 | 3 | Não verificada | |
+| Kotler, Kartajaya e Setiawan, 2021 | 1 | Conhecida, não conferida | *Marketing 5.0* |
+| Kotler e Keller, 2019 | 3 | Conhecida, não conferida | |
+| Levitt, 1969 | 3 | Conhecida, não conferida | |
+| McCarthy, 1960 | 3 | Conhecida, não conferida | |
+| McKenna, 1991 | 3 | Conhecida, não conferida | |
+| Shaw, 1912 | 3 | Conhecida, não conferida | |
+| Chaffey et al., 2019 | 1 | Conhecida, não conferida | |
+| Rust et al., 2001 | 1 | Não verificada | |
+| Internet Live Stats, 2023 | 1 | Não verificada | Números datados; não usar nas skills |
+| Iosifidis, 2014 | 1 | Não verificada | |
+| De Faria et al., 2012 | 1 | Não verificada | |
+| Berbeglia et al., 2021 | 1 | Não verificada | |
+| Dwivedi et al., 2021 | 1 | Não verificada | |
+| Lindgren et al., 2019 | 1 | Não verificada | |
+| Bartels, 1974 | 2, 3 | Não verificada | |
+| Brady e Davis, 1993 | 2, 3 | Não verificada | |
+| El-Ansary et al., 2018 | 2, 3 | Não verificada | |
+| Skinner, 2008 | 2 | Não verificada | |
+| Sheth e Parvatiyar, 1995 | 2 | Não verificada | |
+| Edwards et al., 2020 | 2 | Não verificada | |
+| Shaw, 1995 | 2 | Não verificada | |
+| Friedman, 1984 | 2 | Não verificada | |
+| Dixon, 1995 | 2 | Não verificada | |
+| Minowa e Witkowski, 2012 | 2 | Não verificada | |
+| Sá, 2009 | 2 | Não verificada | |
+| Grapentine, 1998 | 3 | Não verificada | Leitura sugerida |
+| Cornelissen, 2002 | 3 | Não verificada | Leitura sugerida |
+| Repsold e Hemais, 2018 | 3 | Não verificada | Leitura sugerida |
+| Nevett, 1995 | 3 | Não verificada | Leitura sugerida |
+| Lazer, 2000 | 3 | Não verificada | Leitura sugerida |
+| Hunt, 2014 | 3 | Não verificada | Leitura sugerida |
+| Kotler et al., 2006 | 3 | Não verificada | Leitura sugerida |
+| Homburg et al., 2015 | 3 | Não verificada | Leitura sugerida |
+
+## Dica PEMD #1
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Enciclopédia Britannica | Dica 1 | Não verificada | |
+| Shaw, J. E., 2002 | Dica 1 | Não verificada | |
+| Brown e Cassady, 1947 | Dica 1 | Não verificada | |
+| Smith, S. D., 2005 | Dica 1 | Não verificada | |
+
+## Capítulos 4 a 6
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ingenhoff e Koelling, 2009 | 4 | Consultada | [Artigo](https://doc.rero.ch/record/278441/files/2009_Ingenhoff_Koelling_Potential_Web_sites_relationship_building_tool.pdf). Estudo com sites de organizações suíças que captam doações; mostra correlações, não causa |
+| Arnstein, 1969 | 6 | Consultada | Lidos trechos. *Journal of the American Institute of Planners*, 35(4), 216-224 |
+| Smith, W., 1956 | 6 | Citação confirmada | *Journal of Marketing*, 21(1), 3-8 |
+| Kannan e Li, 2017 | 5 | Citação confirmada | *International Journal of Research in Marketing*, 34(1), 22-45 |
+| Bruning et al., 2007 | 4 | Pendente | Não localizada na busca nem na lista de referências enviada |
+| White, 1923 | 4, 6 | Não verificada | Não aparece na lista de referências enviada |
+| Fill e Turnbull, 2019 | 4 | Conhecida, não conferida | Modelo DRIP |
+| Krug, 2014 | 4 | Conhecida, não conferida | |
+| Aaker, 2020 | 4 | Conhecida, não conferida | |
+| Zeithaml, Bitner e Gremler, 2017 | Dica 2, 4 | Conhecida, não conferida | |
+| Zeithaml et al., 1990 | 4 | Conhecida, não conferida | |
+| Grönroos, 2009 | 4 | Conhecida, não conferida | |
+| Chaffey e Ellis-Chadwick, 2019 | 5 | Conhecida, não conferida | |
+| Kim e Mauborgne, 2019 | 6 | Conhecida, não conferida | *A Estratégia do Oceano Azul* |
+| Kotler e Keller, 2019 | 5, 6 | Conhecida, não conferida | |
+| Rez, 2018 | 4 | Não verificada | |
+| Kent e Theunissen, 2021 | 4 | Não verificada | |
+| Caprioti et al., 2021 | 4 | Não verificada | |
+| Khoa, 2020 | 4 | Não verificada | |
+| Almeida et al., 2011 | 4 | Não verificada | |
+| Berry e Parasuraman, 1998 | 4 | Não verificada | |
+| Grönroos e Gummerus, 2014 | 4 | Não verificada | |
+| Sheth et al., 2001 | 5 | Não verificada | |
+| Kotler e Lee, 2008 | 5 | Não verificada | |
+| Solomon, 2020 | 5, 6 | Não verificada | |
+| HubSpot (Flywheel) | 5 | Não verificada | |
+| Statista | 5 | Não verificada | Números datados; não usar nas skills |
+| Fullerton, 2012 | 6 | Não verificada | |
+| McDonald e Dunbar, 2012 | 6 | Não verificada | |
+| Littler, 1995 | 6 | Não verificada | |
+| McCarthy e Perreault, 1997 | 6 | Não verificada | |
+| Bispo Júnior e Morais, 2020 | 6 | Não verificada | |
+| Roxas et al., 2020 | 6 | Não verificada | |
+| Balog-Way et al., 2020 | 6 | Não verificada | |
+| Hernandez et al., 2020 | 6 | Não verificada | |
+| Gibbs et al., 2020 | 6 | Não verificada | |
+| Benítez-Martínez et al., 2021 | 6 | Não verificada | |
+
+## Capítulos 7 a 10 e Dicas PEMD #3 e #4
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Chapman e Milham, 2006 | 7 | Consultada | [Artigo](https://quantuxbook.com/papers/Chapman-Milham-Personas-HFES2006-0139-0330.pdf). Provável estudo dos autores da Microsoft; é mais cauteloso que o resumo do livro |
+| Klepek, 2019 | 7 | Citação confirmada | O texto do capítulo traz 2009 |
+| Cooper, 2020 (texto de 2003) | 7 | Consultada | [Ensaio no Medium](https://mralancooper.medium.com/in-1983-i-created-secret-weapons-for-interactive-design-d154eb8cfd58), enviado pelo usuário. Defende as personas de design |
+| Neil Patel (persona) | 7 | Não verificada | Nota 27 |
+| Cooper, 1999 | 7 | Conhecida, não conferida | |
+| Revella, 2015 | 7 | Conhecida, não conferida | |
+| Malhotra, 2019 | 7 | Conhecida, não conferida | |
+| Argenti, 2014 | 7 | Conhecida, não conferida | |
+| Braga, 2018 | 7 | Não verificada | |
+| Benetti, 2021 | 7 | Não verificada | |
+| Alves e Bandeira, 2014 | 7 | Não verificada | |
+| Maynard, 2016 (nota 30) | 8 | Consultada | [Texto no Medium](https://medium.com/ogilvy-on-digital-advertising/the-dove-effect-ogilvy-on-positioning-4a88f68c48bc) |
+| Business Insider, 2017 (nota 31) | 8 | Consultada | [Reportagem](https://www.businessinsider.com/doves-racist-ad-10-9-2017-10). Não menciona Índia nem problemas legais |
+| Ries e Trout, 2009 | 8 | Conhecida, não conferida | |
+| Chaffey e Smith, 2017 | 8 | Conhecida, não conferida | |
+| Miceli e Salvador, 2017 | 8 | Não verificada | |
+| Kotler e Pfoertsch, 2007 | 9 | Conhecida, não conferida | |
+| Strauss et al., 2006 | 9 | Não verificada | |
+| Scheiner e Menezes, 2019 | 9 | Não verificada | |
+| Sá et al., 2014 | 9 | Não verificada | |
+| Gummesson, 2009 | 10 | Conhecida, não conferida | |
+| Sterne, 2010 | 10 | Conhecida, não conferida | |
+| Berry, 1983 | 10 | Conhecida, não conferida | |
+| Marques, 2012 | 10 | Não verificada | |
+| Haythornthwaite, 2009 | 10 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Salminen et al., 2021 | 7 | Consultada | [Revisão sobre personas baseadas em dados](https://research.utu.fi/converis/portal/detail/Publication/56622282?lang=en_US), lido o resumo |
+| NPR, 2021 (contrato JEDI) | 9 | Consultada | [Reportagem](https://www.npr.org/2021/07/06/1013420036/pentagon-scraps-10-billion-contract-with-microsoft-bitterly-contested-by-amazon) |
+
+## Capítulos 11 e 12 e Dica PEMD #5
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Hopkins, 1923 | 11 | Conhecida, não conferida | *Scientific Advertising* |
+| ANA (nota 33) | 11 | Não verificada | |
+| Common Language Marketing Dictionary (nota 34) | 11 | Não verificada | |
+| Drucker, 2021 | 12 | Conhecida, não conferida | |
+| Porter, 1996 | 12 | Conhecida, não conferida | *What is strategy?* |
+| Gilligan, Wilson e Hines, 2019 | 12 | Conhecida, não conferida | Base do Quadro 5 |
+| Porter, 1980 | Dica 5 | Conhecida, não conferida | |
+| Rumelt, 1974 | Dica 5 | Conhecida, não conferida | |
+| Mintzberg, Ahlstrand e Lampel, 2010 | Dica 5 | Conhecida, não conferida | |
+| Ansoff, 1977 | Dica 5 | Não verificada | |
+| Drucker, 1975 e 1994 | Dica 5 | Não verificada | |
+| French, 2009 | Dica 5 | Não verificada | |
+| Barney, 2007 | Dica 5 | Não verificada | |
+| Rangnekar, 2018 | Dica 5 | Não verificada | |
+| Motta, 1995 | Dica 5 | Não verificada | |
+| Viljoen, 1994 | Dica 5 | Não verificada | |
+| Wright, Kroll e Parnell, 2000 | Dica 5 | Não verificada | |
+| Greenwald e Kahn, 2006 | Dica 5 | Não verificada | Não vi na lista de referências enviada |
+| Drska e Manzoni Jr., 2015 | Dica 5 | Não verificada | |
+| Singer, 2008 | Dica 5 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Migalhas (LGPD e marketing) | 11 | Consultada | [Artigo](https://www.migalhas.com.br/depeso/341746/a-lgpd-e-o-marketing), lidos trechos |
+| QSRweb, 2010 (KFC) | 12 | Consultada | [Notícia](https://www.qsrweb.com/news/kfc-presents-susan-g-komen-with-42-million-check) |
+| Consumerist, 2011 (KFC) | 12 | Consultada | [Notícia](https://consumerist.com/2011/06/20/utah-kfc-buy-humongous-sugary-drink-and-well-contribute-1-to-diabetes-research/) |
+| Senado Notícias, 2026 (streaming) | Dica 5 | Consultada | [Notícia](https://www12.senado.leg.br/noticias/materias/2026/01/29/projeto-que-regulamenta-e-tributa-servicos-de-streaming-retorna-ao-senado) |
+
+## Capítulos 13 a 16 e Dicas PEMD #6 a #8
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Carvalho e Salgado, 2015 | 13 | Não verificada | Obra do próprio autor |
+| Drucker, 2021 | 13 | Não verificada | |
+| Strauss, El-Ansary e Frost, 2006 | 13 | Conhecida, não conferida | Plano de guardanapo |
+| Miceli e Salvador, 2017 | 14 | Não verificada | |
+| Gartner, 2021 | 16 | Consultada | Base do Quadro 8; modelo de comércio digital. No original, T&L é testar e aprender |
+| Pesquisa MIT e Deloitte | 16 | Não verificada | |
+| FutureGov | 16 | Não verificada | |
+| Daniel, 1992 | 16 | Não verificada | |
+| LeCounte, 2020 | 16 | Não verificada | Conferir o ano na lista de referências |
+| Weston, 2020 | 16 | Não verificada | |
+| Bresciani e outros, 2021 | 16 | Não verificada | |
+| Levitt, 1960 | 16 | Conhecida, não conferida | |
+| Bylinsky e Moore, 1987 | 16 | Não verificada | |
+| Sharma e Sheth, 2004 | 16 | Não verificada | |
+| Fernandes e Oliveira, 2021 | 16 | Não verificada | |
+| Maçães, 2019 | 16 | Não verificada | |
+| Hawking, 2018 | Dica 8 | Não verificada | |
+| Data Center Frontier | Dica 8 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gartner, página do modelo | 16 | Consultada | [Página](https://www.gartner.co.uk/en/marketing/research/digital-commerce-marketing-maturity-framework), trecho de apresentação |
+| Jackson e Foucault Welles (#myNYPD) | Dica 7 | Consultada | [Artigo](https://people.southwestern.edu/~bednarb/methods/articles/jackson-foucault-welles.pdf), lidos trechos |
+| WhatsApp, perguntas sobre privacidade | Dica 8 | Consultada | [Página](https://www.whatsapp.com/privacyquestions) |
+| Forbes Brasil, 2021 (ConectCar) | Dica 8 | Consultada | [Notícia](https://forbes.com.br/forbes-money/2021/06/ultrapar-vende-a-porto-seguro-participacao-na-conectcar-por-r-165-milhoes/) |
+
+## Capítulo 17 e nota 39
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Carvalho, 2019, estratégia e tática | 16 | Consultada | [Artigo](https://ninocarvalho.com/blog/qual-a-diferenca-entre-estrategia-e-tatica/) |
+| Dranove e Marciano, 2017 | 17 | Não verificada | |
+| Teixeira, 2019 | 17 | Não verificada | Gestão de crises |
+| Forni, 2019 | 17 | Não verificada | Gestão de crises |
+| Grönroos, 2016 | 17 | Não verificada | |
+| Schultz e Schultz, 2003 | 17 | Não verificada | |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Lawrence Freedman, sobre a frase de Sun Tzu | 16 | Consultada | [Texto](https://samf.substack.com/p/in-praise-of-tactics), lidos trechos |
+| The Strategy Bridge (Clausewitz) | 16 | Consultada | [Artigo](https://thestrategybridge.org/the-bridge/2016/12/18/tactical-and-strategic-interdependence), lidos trechos |
+| Inquirer, 2016 (MySpace) | 17 | Consultada | [Notícia](https://technology.inquirer.net/?p=46572) |
+| Meta, 2019 (termos do Facebook) | 17 | Consultada | [Comunicado](https://about.fb.com/news/2019/06/updating-our-terms/) |
+
+## Capítulos 18 a 20
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Pinheiro e Gullo, 2014 | 20 | Não verificada | Definição de stakeholder |
+| Eden e Ackermann, 1998 | 20 | Não verificada | Grade conferida pela descrição de Bryson, 2004 |
+| Ackermann e Eden, 2011 | 20 | Não verificada | |
+| Kotler e Keller, 2019 | 20 | Não verificada | Ciclo colaborador, cliente e investidor |
+| Notas 47 e 48 | 20 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor neste trecho)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Mitchell, Agle e Wood, 1997 | 20 | Consultada | [DOI](https://doi.org/10.5465/amr.1997.9711022105) |
+| Bryson, 2004 | 20 | Consultada | [DOI](https://doi.org/10.1080/14719030410001675722) |
+| Mittal e outros, 2023 | 20 | Consultada | [DOI](https://doi.org/10.1007/s11002-023-09671-w) |
+| Otto, Szymanski e Varadarajan, 2019 | 20 | Consultada | [DOI](https://doi.org/10.1007/s11747-019-00657-7) |
+| Morgan e Rego, 2006 | 20 | Citação confirmada | [DOI](https://doi.org/10.1287/mksc.1050.0180), não lido na íntegra |
+
+## Capítulos 21 e 22
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Miceli e Salvador, 2017 (planilha de priorização de canais) | 22 | Pendente | Lógica confirmada em [apresentação pública](https://www.slideshare.net/InstitutoBrasPetroleo/ibp-planejamentomarketingdigital) (critérios, pontuação, ranking); planilha original e livro não obtidos |
+| Notas 49 a 55 | 21 e 22 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Eyal, Steffel e Epley, 2018 | 21 | Consultada | [DOI](https://doi.org/10.1037/pspa0000115) |
+| Hattula e outros, 2015 | 21 | Citação confirmada | [DOI](https://doi.org/10.1509/jmr.13.0296), não lido na íntegra |
+

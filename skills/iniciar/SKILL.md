@@ -1,0 +1,40 @@
+---
+name: iniciar
+description: Porta de entrada do PEMD (Planejamento Estratégico de Marketing na Era Digital). Use quando o usuário quiser começar ou retomar um PEMD, perguntar em que etapa está ou qual o próximo passo, ou pedir um planejamento estratégico de marketing para um cliente.
+---
+
+# Iniciar ou retomar um PEMD
+
+Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
+
+## 1. Descubra onde o projeto está
+
+Pergunte qual é o cliente e peça as entregas que já existem. Se a pasta do cliente estiver disponível, leia-as em vez de perguntar.
+
+## 2. Situe o usuário
+
+O PEMD responde a seis perguntas, nesta ordem: quem somos, o que nos propomos a fazer, onde estamos, qual o horizonte, o que fazer para chegar e como saber se chegamos.
+
+| Etapa | Pergunta | Skills disponíveis |
+| --- | --- | --- |
+| 0. Setup | O que será planejado? | `marca-alvo`, `stakeholders`, `competidores`, `portfolio-canais` |
+| 1. Diagnóstico | Onde estamos? | Ainda não criadas |
+| 2. Direcionamento | Para onde vamos? | Ainda não criadas |
+| 3. Plano tático | Como chegaremos lá? | Ainda não criadas |
+
+## 3. Combine as condições do trabalho
+
+- **Horizonte do plano:** 12 meses por padrão, no máximo 24, com revisões a cada 4 a 6 meses. Na revisão, ajuste primeiro as táticas; mudar a estratégia exige justificativa e aval da liderança.
+- **Patrocinador executivo:** obrigatório. Sem ele, registre o risco no topo de toda entrega.
+- **Adaptação:** ajuste a profundidade ao porte, à cultura, aos recursos e ao peso do digital na organização.
+- **Aperto de prazo:** não corte o diagnóstico; corte pouco o plano tático; busque tempo no direcionamento.
+
+## 4. Indique o próximo passo
+
+Siga a ordem das etapas. Se o usuário pedir algo adiantado (uma SWOT, um plano de ações), mostre o que falta antes. Se insistir, faça deixando claro que é um rascunho sem as etapas anteriores.
+
+Para as etapas sem skill, diga que ainda não foram criadas. Não improvise um roteiro apresentando-o como PEMD.
+
+## O que esta metodologia não cobre
+
+Implantação, gestão e controle da execução. O que for sugerido sobre isso é complemento de fora do PEMD e deve ser identificado.
