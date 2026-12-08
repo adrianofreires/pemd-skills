@@ -317,3 +317,21 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | CADE, notícia de 25/11/2026 | 27 | Consultada | [Notícia](https://www.gov.br/cade/pt-br/assuntos/noticias/cade-recomenda-a-condenacao-de-empresas-por-conduta-anticompetitiva-no-mercado-de-trabalho) |
 | TozziniFreire, boletim sobre o CADE | 27 | Consultada | Fonte secundária sobre a [minuta do guia](https://tozzinifreire.com.br/publicacoes/boletins/cade-amplia-investigacoes-sobre-troca-de-informacoes-entre-concorrentes/) |
 
+## Capítulos 28 a 30
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ghost Customer (cliente oculto) | 28 | Conhecida, não conferida | Método de varejo adaptado ao digital |
+| Socially Devoted, da Socialbakers | 28 | Não verificada | Não usar sem confirmar que existe |
+| Pesquisa da Nino Carvalho Consultoria com bancos públicos, 2013 | 28 | Pendente | Exemplo antigo; não serve de benchmark |
+| Notas 80 a 86 | 28 e 30 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gelbrich e Roschk, 2010 | 28 | Consultada | [DOI](https://doi.org/10.1177/1094670510387914); [cópia aberta](https://core.ac.uk/download/224752101.pdf) |
+| MRS e MSPA, diretrizes de cliente oculto | 28 | Consultada | Trechos de busca |
+| Decretos 7.962/2013 e 11.034/2022; Resolução Anatel 765/2023; RN ANS 623/2024 | 28 | Consultada | Trechos de busca; conferir o texto vigente |
+| Consumidor.gov.br, cálculo do índice de solução | 28 | Consultada | [Reportagem](https://consumidormoderno.com.br/consumidor-gov-reclamacoes-cinco-anos/) |
+

@@ -120,4 +120,4 @@ Use o modelo de entrega, com:
 - Cada força e fraqueza tem pelo menos uma evidência.
 - O patrocinador executivo viu os achados sensíveis antes de eles circularem.
 
-**Próximo passo:** `atendimento-relacionamento` (skill ainda não criada).
+**Próximo passo:** `atendimento-relacionamento`.

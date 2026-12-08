@@ -80,6 +80,35 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Força:** caso oficial em andamento e guia ainda em minuta.
 - **Decisão:** cuidado legal já incluído na skill `capacidades-internas`: só informação pública ou geral.
 
+## D11. Equipe sem saber do cliente oculto (cap. 28)
+
+- **Metodologia:** não avisar as equipes de atendimento sobre o teste, para não afetar o resultado.
+- **Outras fontes:** os códigos do setor pedem que a equipe própria saiba que o serviço pode ser avaliado por cliente oculto, sem dizer quando ([MRS, 2024](https://www.mrs.org.uk/pdf/2.%20MRS%20Guideline%20Conducting%20Mystery%20Shopping%202024.pdf); [MSPA](https://mspa-ea.org/files/documents/ethics&standards/MSPA%20Guidelines%20Full%20Global_Updated%20August%202011.pdf)).
+- **Força:** norma profissional, não estudo.
+- **Proposta:** aviso geral de que testes acontecem; data e contato continuam em segredo.
+- **Decisão:** pendente.
+
+## D12. Qualidade sem olhar a solução (cap. 28)
+
+- **Metodologia:** o atendimento pode ser satisfatório sem o caso resolvido; não é preciso medir o desfecho.
+- **Outras fontes:** numa meta-análise de reclamações, o que o cliente recebe pesou mais na satisfação com aquele atendimento; o tratamento respeitoso pesou um pouco mais na satisfação acumulada ([Gelbrich e Roschk, 2010](https://doi.org/10.1177/1094670510387914)).
+- **Força:** boa (87 estudos), mas sobre reclamações, com muitos experimentos de cenário e sem isolar o tempo de resposta.
+- **Proposta:** manter a nota da primeira resposta e medir à parte se o caso foi resolvido (no histórico da própria marca).
+- **Decisão:** pendente.
+
+## D13. Canais de contato e prazos (cap. 28)
+
+- **Metodologia:** quem não consegue responder deve rever se mantém formas de contato; ANS e Anatel exigiriam resposta em até cinco dias úteis.
+- **Outras fontes:** loja virtual precisa de atendimento eletrônico, com resposta em até cinco dias ([Decreto 7.962/2013](https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm)); o SAC de serviços regulados responde em até sete dias corridos ([Decreto 11.034/2022](https://planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Decreto/D11034.htm)); a Anatel fixa [sete dias corridos para reclamações](https://informacoes.anatel.gov.br/legislacao/resolucoes/2023/1900-resolucao-765) (texto alterado em parte em 2026) e a ANS tem prazos por tipo de pedido.
+- **Força:** texto das normas.
+- **Decisão:** não depende de escolha. Vale a lei, conferida na data do trabalho.
+
+## D14. Reclamações simuladas (cap. 28)
+
+- **Metodologia:** enviar cenários positivos, negativos e incomuns à marca e aos concorrentes, em canais abertos ou fechados.
+- **Outras fontes:** os códigos de cliente oculto pedem que o concorrente não sofra prejuízo ([MRS, 2024](https://www.mrs.org.uk/pdf/2.%20MRS%20Guideline%20Conducting%20Mystery%20Shopping%202024.pdf)); queixa falsa em público engana outros consumidores.
+- **Decisão:** limite já aplicado na skill: negativo e incomum só na própria marca e em canal privado; nos concorrentes, perguntas de interessado e dados reais de reclamação.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático do texto completo (o de Mitchell, até cerca de 93% da página), não como o texto em si. Confira um número no original antes de reutilizá-lo.
