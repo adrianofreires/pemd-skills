@@ -335,3 +335,26 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Decretos 7.962/2013 e 11.034/2022; Resolução Anatel 765/2023; RN ANS 623/2024 | 28 | Consultada | Trechos de busca; conferir o texto vigente |
 | Consumidor.gov.br, cálculo do índice de solução | 28 | Consultada | [Reportagem](https://consumidormoderno.com.br/consumidor-gov-reclamacoes-cinco-anos/) |
 
+## Capítulos 31 e 32
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Shostack, *Breaking free from product marketing*, 1977 | 31 | Citação confirmada | [DOI](https://doi.org/10.1177/002224297704100219); texto não lido |
+| Leonardo Viana, sobre UX | 31 | Não verificada | |
+| Percival White, década de 1920, cliente no centro | 31 | Não verificada | |
+| Information Architecture Institute, definição | 32 | Conhecida, não conferida | |
+| Steve Krug, "não me faça pensar" | 32 | Conhecida, não conferida | |
+| Carvalho e Duarte, 2017, nomes das salas de imprensa | 32 | Pendente | Retrato antigo; não usar como número atual |
+| "Regra dos Oito", estudo sem identificação | 32 | Não verificada | Ver D17 |
+| Notas 87 a 89 | 31 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto (não citadas pelo autor)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Jansen, Jung e Salminen, 2022 | 30 | Consultada | [DOI](https://doi.org/10.1371/journal.pone.0268212); [texto aberto](https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287) |
+| Larson e Czerwinski, 1998 | 32 | Consultada | [DOI](https://doi.org/10.1145/274644.274649); [página da Microsoft Research](https://www.microsoft.com/en-us/research/?p=331895) |
+| Nielsen Norman Group, regra dos três cliques | 32 | Consultada | [Artigo](https://www.nngroup.com/articles/3-click-rule/) |
+| Google Analytics, definição de rejeição no GA4 | 30 | Consultada | [Ajuda](https://support.google.com/analytics/answer/12195621) |
+| Google, fatores da busca local | 32 | Consultada | [Ajuda](https://support.google.com/business/answer/7091); tratar na auditoria de SEO |
+| Compete.com encerrado em 31/12/2016 | 30 | Consultada | [Wikipedia](https://en.wikipedia.org/wiki/Compete.com); o livro ainda cita |

@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.4.0: a Etapa 0 (Setup) e, na Etapa 1, o macroambiente, as capacidades internas e o atendimento estão prontos para teste. O restante ainda não tem skills.
+Versão 0.5.0: a Etapa 0 (Setup) e, na Etapa 1, o macroambiente, as capacidades internas, o atendimento e o tráfego do site estão prontos para teste. A experiência do cliente no site está parcial (arquitetura da informação). O restante ainda não tem skills.
 
 ## Instalação
 
@@ -29,6 +29,8 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | `/pemd:macro-peste` | Analisar o macroambiente, priorizar e montar cenários |
 | `/pemd:capacidades-internas` | Auditar estrutura, equipe, verba, processos e maturidade |
 | `/pemd:atendimento-relacionamento` | Testar e medir o atendimento digital da marca e dos concorrentes |
+| `/pemd:site-trafego` | Analisar o tráfego do site e comparar com concorrentes |
+| `/pemd:site-experiencia` | Analisar a experiência no site (por enquanto, arquitetura da informação) |
 
 Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta do cliente. **Não envie dados de clientes para este repositório.**
 

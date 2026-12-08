@@ -59,7 +59,7 @@ Limites que valem sempre (*complemento de fora do PEMD*):
 - Não feche pedido, não gere custo, não peça reembolso de verdade e não ocupe a equipe além do necessário.
 - Para comparar reclamações entre marcas, use dados reais (seção 4).
 
-A gestão aprova o roteiro e sabe do teste. Quem atende não sabe quando nem qual contato é.
+A gestão aprova o roteiro e sabe do teste. As equipes de atendimento não são avisadas, para não mudar o resultado.
 
 ### 3.3 Quem envia
 
@@ -80,6 +80,9 @@ Por marca e por canal:
 1. **Houve resposta?**
 2. **Em quanto tempo?** Comece com: mesmo dia, dia seguinte, até 3 dias, mais de 3 dias, sem resposta. Em mercados rápidos, use faixas de poucas horas.
 3. **Foi satisfatória?** Uma resposta que reconhece o pedido, mostra o que está sendo feito e mantém a conversa pode ser satisfatória mesmo sem o caso encerrado. Escreva o critério antes de ler as respostas.
+4. **O caso foi resolvido?** Meça à parte, sem mudar a nota do item 3, no histórico real da própria marca (seção 4). No cliente oculto e nos concorrentes, marque `não se aplica` quando não houver desfecho para observar.
+
+O item 4 é *complemento de fora do PEMD*: o que o cliente recebe também pesa na satisfação ([Gelbrich e Roschk, 2010](https://doi.org/10.1177/1094670510387914)).
 
 Observe o caminho inteiro: quem respondeu, por quais áreas passou, com que cuidado.
 
@@ -89,7 +92,7 @@ Relate por marca e canal, nunca por atendente, e não use o teste para punir nin
 
 Junção nossa de pontos de outros capítulos e complementos:
 
-- **Rotina real:** tempo de primeira resposta e casos reabertos no histórico de tickets.
+- **Rotina real:** no histórico de tickets, tempo de primeira resposta, parcela de casos resolvidos, tempo até resolver e casos reabertos.
 - **CRM:** como está o uso operacional (registro), analítico (aprendizado) e colaborativo (áreas juntas).
 - **Relacionamento:** recompra, cancelamento, limpeza da base e como são atendidos os pedidos sobre dados pessoais.
 - **Reclamações públicas:** Consumidor.gov.br e sites de reputação. No Consumidor.gov.br, o índice de solução também conta reclamações não avaliadas; leia o método antes de comparar.
@@ -99,7 +102,7 @@ Junção nossa de pontos de outros capítulos e complementos:
 Use o modelo de entrega, com:
 
 - Inventário de canais e responsáveis.
-- Gráficos de resposta, tempo e qualidade, cada um com uma leitura curta. Marca primeiro, concorrentes depois, benchmark destacado.
+- Gráficos de resposta, tempo e qualidade, cada um com uma leitura curta, e a taxa de solução da própria marca em separado. Marca primeiro, concorrentes depois, benchmark destacado.
 - Exemplos de boas e más respostas, sem nomes de pessoas.
 - Forças e fraquezas com evidência (vão para a SWOT).
 - Correções urgentes (canal sem dono, formulário sem destino) separadas das ideias para o plano tático.
@@ -111,4 +114,4 @@ Use o modelo de entrega, com:
 - Prazo e critério de qualidade foram definidos antes do envio.
 - Gestão viu os achados que exigem ação imediata.
 
-**Próximo passo:** auditorias do site, começando pelo tráfego (skill ainda não criada).
+**Próximo passo:** auditorias do site, começando por `site-trafego`.

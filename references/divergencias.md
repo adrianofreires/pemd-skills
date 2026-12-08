@@ -86,7 +86,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** os códigos do setor pedem que a equipe própria saiba que o serviço pode ser avaliado por cliente oculto, sem dizer quando ([MRS, 2024](https://www.mrs.org.uk/pdf/2.%20MRS%20Guideline%20Conducting%20Mystery%20Shopping%202024.pdf); [MSPA](https://mspa-ea.org/files/documents/ethics&standards/MSPA%20Guidelines%20Full%20Global_Updated%20August%202011.pdf)).
 - **Força:** norma profissional, não estudo.
 - **Proposta:** aviso geral de que testes acontecem; data e contato continuam em segredo.
-- **Decisão:** pendente.
+- **Decisão:** não adotada em 08/12/2026. A skill segue o livro: as equipes não são avisadas.
 
 ## D12. Qualidade sem olhar a solução (cap. 28)
 
@@ -94,7 +94,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** numa meta-análise de reclamações, o que o cliente recebe pesou mais na satisfação com aquele atendimento; o tratamento respeitoso pesou um pouco mais na satisfação acumulada ([Gelbrich e Roschk, 2010](https://doi.org/10.1177/1094670510387914)).
 - **Força:** boa (87 estudos), mas sobre reclamações, com muitos experimentos de cenário e sem isolar o tempo de resposta.
 - **Proposta:** manter a nota da primeira resposta e medir à parte se o caso foi resolvido (no histórico da própria marca).
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D13. Canais de contato e prazos (cap. 28)
 
@@ -109,6 +109,30 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** os códigos de cliente oculto pedem que o concorrente não sofra prejuízo ([MRS, 2024](https://www.mrs.org.uk/pdf/2.%20MRS%20Guideline%20Conducting%20Mystery%20Shopping%202024.pdf)); queixa falsa em público engana outros consumidores.
 - **Decisão:** limite já aplicado na skill: negativo e incomum só na própria marca e em canal privado; nos concorrentes, perguntas de interessado e dados reais de reclamação.
 
+## D15. Comparar rejeição e duração por estimativas (cap. 30)
+
+- **Metodologia:** os números das ferramentas são imprecisos, mas a posição relativa entre as marcas vale.
+- **Outras fontes:** em 86 sites, SimilarWeb e Google Analytics andaram muito juntos em visitas (r = 0,95) e visitantes únicos (r = 0,97), e bem menos em rejeição (r = 0,46) e duração (r = 0,54) ([Jansen et al., 2022](https://doi.org/10.1371/journal.pone.0268212)).
+- **Força:** moderada. Artigo revisado por pares, 12 meses de dados (2019 e 2020), maioria de sites de conteúdo dos EUA, sem uma medida verdadeira de referência.
+- **Proposta:** ordenar as marcas só por visitas e visitantes estimados; mostrar rejeição e duração de concorrentes como pista fraca, sem concluir quem é melhor. O estudo apoia o autor no volume.
+- **Decisão:** pendente.
+
+## D16. Regra dos dois cliques (cap. 32)
+
+- **Metodologia:** o usuário não dá mais de dois cliques; conteúdo importante além disso indica problema.
+- **Outras fontes:** a [Nielsen Norman Group](https://www.nngroup.com/articles/3-click-rule/) afirma que limites de cliques não têm apoio em estudos publicados e cita um teste em que passar de três cliques não aumentou o abandono (original não lido). Já um experimento mostrou que estruturas mais fundas pioram a busca ([Larson e Czerwinski, 1998](https://doi.org/10.1145/274644.274649)).
+- **Força:** limitada a moderada.
+- **Proposta:** usar os dois cliques como alerta para investigar, não como reprovação; o que decide é a pessoa achar o que procura.
+- **Decisão:** pendente.
+
+## D17. No máximo oito itens no menu (cap. 32)
+
+- **Metodologia:** até oito itens no menu principal e em cada seção (o estudo mencionado pelo autor não é identificado).
+- **Outras fontes:** com 512 páginas, três níveis de 8 opções foram mais lentos (58 s em média) que dois níveis de 16 e 32 (36 s) ou de 32 e 16 (46 s) ([Larson e Czerwinski, 1998](https://doi.org/10.1145/274644.274649)).
+- **Força:** moderada. Experimento com 19 usuários experientes, em 1998, em páginas de links no computador; não testa menus de celular.
+- **Proposta:** oito como referência para revisar, não como limite; com muitos itens, agrupar com nomes claros antes de criar mais um nível.
+- **Decisão:** pendente.
+
 ---
 
-Cobertura: os artigos lidos chegaram como resumo automático do texto completo (o de Mitchell, até cerca de 93% da página), não como o texto em si. Confira um número no original antes de reutilizá-lo.
+Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog). Confira um número no original antes de reutilizá-lo.

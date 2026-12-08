@@ -18,7 +18,7 @@ O PEMD responde a seis perguntas, nesta ordem: quem somos, o que nos propomos a 
 | Etapa | Pergunta | Skills disponíveis |
 | --- | --- | --- |
 | 0. Setup | O que será planejado? | `marca-alvo`, `stakeholders`, `competidores`, `portfolio-canais` |
-| 1. Diagnóstico | Onde estamos? | `macro-peste`, `capacidades-internas`, `atendimento-relacionamento`; as demais ainda não criadas |
+| 1. Diagnóstico | Onde estamos? | `macro-peste`, `capacidades-internas`, `atendimento-relacionamento`, `site-trafego`, `site-experiencia` (parcial); as demais ainda não criadas |
 | 2. Direcionamento | Para onde vamos? | Ainda não criadas |
 | 3. Plano tático | Como chegaremos lá? | Ainda não criadas |
 
