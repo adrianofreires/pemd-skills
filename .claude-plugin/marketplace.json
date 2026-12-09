@@ -1,16 +1,18 @@
 {
   "name": "pemd-skills",
   "owner": {
-    "name": "adrianofreires"
+    "name": "Adriano Freires",
+    "url": "https://github.com/adrianofreires"
   },
   "metadata": {
-    "description": "Skills para o Planejamento Estratégico de Marketing na Era Digital (PEMD)"
+    "description": "PEMD: Planejamento Estratégico de Marketing na Era Digital"
   },
   "plugins": [
     {
       "name": "pemd",
+      "displayName": "PEMD",
       "source": "./",
-      "description": "PEMD: roteiros por etapa, com pedido de dados antes de qualquer entrega"
+      "description": "Planejamento Estratégico de Marketing na Era Digital (PEMD), etapa por etapa: setup, diagnóstico, direcionamento, plano tático, viabilidade e acompanhamento. Cada skill pede os dados antes de entregar, marca o que é estimado e segue a LGPD e o Código de Defesa do Consumidor. Projeto independente e não oficial."
     }
   ]
 }

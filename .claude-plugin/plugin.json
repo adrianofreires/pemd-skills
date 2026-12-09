@@ -1,16 +1,29 @@
 {
   "name": "pemd",
-  "version": "0.32.0",
-  "description": "Roteiros para conduzir um Planejamento Estratégico de Marketing na Era Digital (PEMD). Projeto independente e não oficial. Cobre as Etapas 0 (Setup), 1 (Diagnóstico), 2 (Direcionamento) e 3 (Plano Tático), com viabilidade e acompanhamento.",
+  "displayName": "PEMD",
+  "version": "0.33.0",
+  "description": "Planejamento Estratégico de Marketing na Era Digital (PEMD), etapa por etapa: setup, diagnóstico, direcionamento, plano tático, viabilidade e acompanhamento. Cada skill pede os dados antes de entregar, marca o que é estimado e segue a LGPD e o Código de Defesa do Consumidor. Projeto independente e não oficial.",
   "author": {
-    "name": "adrianofreires"
+    "name": "Adriano Freires",
+    "url": "https://github.com/adrianofreires"
   },
+  "homepage": "https://github.com/adrianofreires/pemd-skills#readme",
   "repository": "https://github.com/adrianofreires/pemd-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "marketing",
+    "planejamento estratégico",
+    "marketing digital",
+    "PEMD",
+    "diagnóstico",
+    "plano de marketing",
+    "LGPD",
+    "pt-BR"
+  ],
   "skills": [
     "./etapa-0-setup/",
     "./etapa-1-diagnostico/",
     "./etapa-2-direcionamento/",
     "./etapa-3-plano-tatico/"
-  ],
-  "license": "Apache-2.0"
+  ]
 }
