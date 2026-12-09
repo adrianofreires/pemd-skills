@@ -334,6 +334,22 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** usar o órgão atual e conferir a regra vigente antes de cada promoção.
 - **Decisão:** não depende de escolha; já aplicada.
 
+## D44. Como escolher influenciadores (Dica PEMD #15)
+
+- **Metodologia:** o que define a influência é o engajamento, não o número de seguidores.
+- **Outras fontes:** em 802 campanhas no Instagram, o engajamento com o conteúdo patrocinado subiu e depois caiu conforme os seguidores cresciam, com virada acima de 1 milhão ([Wies, Bleier e Edeling, 2023](https://doi.org/10.1177/00222429221125131)); vendas não foram medidas. Em vendas diretas ao consumidor, perfis menores renderam mais por seguidor e por valor investido ([Beichert e outros, 2024](https://doi.org/10.1177/00222429231217471), não lido na íntegra).
+- **Força:** estudos revisados por pares, sobre publicações pagas no Instagram, não sobre eventos.
+- **Proposta:** o número de seguidores também informa. Escolher pelo objetivo: aderência ao público primeiro; para alcance, olhar seguidores e engajamento juntos; para venda, testar com cupom ou link e comparar o custo por venda.
+- **Decisão:** pendente.
+
+## D45. O fim do press release (cap. 48)
+
+- **Metodologia:** apoiada em David Meerman Scott, jornalistas e outros produtores de conteúdo rejeitam cada vez mais o release tradicional e migram para formatos ligados a ferramentas como Google News e Twitter.
+- **Outras fontes:** em 2026, 66% de cerca de 1.900 jornalistas disseram usar material de relações públicas, como releases, sugestões de pauta e kits, para ter ideias; 72% disseram que menos de um quarto das sugestões é relevante ([Cision, 2026](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/)).
+- **Força:** pesquisa de mercado internacional, de empresa que vende distribuição de releases; não é específica do Brasil.
+- **Proposta:** manter o release como material-base na sala de imprensa e enviar a quem cobre o assunto, com mensagem própria.
+- **Decisão:** pendente.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

@@ -595,3 +595,25 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Política de mensagens do WhatsApp Business | 47 | Consultada | Só trechos exibidos na busca |
 | Ministério da Fazenda, promoção comercial | 47 | Consultada | Só trechos exibidos na busca; exceção cultural vista em fontes secundárias |
 | Código de Defesa do Consumidor, art. 36 | Dica #14 | Conhecida, não conferida | Identificação da publicidade |
+
+## Capítulo 48 e Dica PEMD #15
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Solomon, 2020 | 48 | Conhecida, não conferida | Consumidores envolvidos como fonte de percepções |
+| Scott, The New Rules of Marketing and PR | 48 | Conhecida, não conferida | Releases e busca (ver D45) |
+| Oliva, 2007 e 2008 | 48 | Não verificada | Salas de imprensa no Brasil |
+| Carvalho e Duarte, 2017 | 48 | Não verificada | Salas de imprensa nas 500 maiores da América Latina |
+| Jakob Nielsen, estudos sobre imprensa e sites | 48 | Conhecida, não conferida | Motivos de visita de jornalistas |
+| Nota 122 | 48 | Pendente | Lei de Acesso à Informação |
+| Jenkins, Cultura da Convergência | 48 | Conhecida, não conferida | Citado em relato de evento |
+| Bravo, Dica #15 | Dica #15 | Não verificada | Texto de opinião, sem fontes nas páginas |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Wies, Bleier e Edeling, 2023 | Dica #15 | Consultada | Cópia da KU Leuven |
+| Beichert e outros, 2024 | Dica #15 | Citação confirmada | Só resumos; texto não aberto |
+| Cision, State of the Media, 2026 | 48 | Consultada | Só trechos exibidos na busca |
+| Guia do CONAR para influenciadores, 2026 | 48, Dica #15 | Não verificada | O site recusou o acesso ao PDF; usados resumos de terceiros, como [este](https://smabr.com/conar-emite-novo-guia-para-influenciadores-digitais/) |

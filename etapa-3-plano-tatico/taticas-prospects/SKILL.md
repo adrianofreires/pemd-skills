@@ -80,4 +80,4 @@ Siga o modelo de entrega, com o critério de prospect, as ações por prazo, as 
 - Promoções e contatos diretos têm a parte legal resolvida.
 - Quem decide aprovou.
 
-**Próximo passo:** táticas para imprensa e influenciadores (skill ainda não criada).
+**Próximo passo:** `taticas-imprensa-influenciadores`.

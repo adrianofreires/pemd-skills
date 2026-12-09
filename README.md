@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.19.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) começou, com o ponto de partida do plano e as táticas para clientes e potenciais clientes.
+Versão 0.20.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) começou, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores.
 
 Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
 
@@ -61,6 +61,7 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 | `/pemd:plano-tatico` | Abrir o plano tático: foco, Matriz de Canal x Público e ações |
 | `/pemd:taticas-cliente` | Planejar ações para clientes atuais: área exclusiva e e-mail |
 | `/pemd:taticas-prospects` | Atrair e converter potenciais clientes |
+| `/pemd:taticas-imprensa-influenciadores` | Planejar imprensa, influenciadores e eventos |
 
 Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente. **Não envie dados de clientes para este repositório.**
 
