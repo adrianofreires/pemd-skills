@@ -455,3 +455,17 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Meta, mudança na atribuição por clique (2026) | `auditoria-midia-paga` | Consultada | Imprensa especializada, não a Meta |
 | Lei nº 15.211/2025, art. 22 | `auditoria-midia-paga` | Consultada | Texto no Planalto |
 
+## Capítulo 39
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Baker, 2003 | 39 | Conhecida, não conferida | Origem indicada pelo livro para a Matriz de Foco Competitivo |
+| Org DNA Profiler (Strategy&, PwC) | 39 | Consultada | Página da PwC por resumo automático; há versão nova de 2026. O questionário não foi respondido nem validado por nós |
+| Nota 104 | 39 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Kirca, Jayachandran e Bearden, 2005 | 39 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.69.2.24.60761); só o resumo |
+

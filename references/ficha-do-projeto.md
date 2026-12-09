@@ -46,6 +46,7 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | auditoria-social | não iniciada | | |
 | analise-sentimento | não iniciada | | |
 | swot | não iniciada | | |
+| dna-organizacional | não iniciada | | |
 
 ## Decisões
 

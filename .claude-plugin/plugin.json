@@ -1,10 +1,10 @@
 {
   "name": "pemd",
-  "version": "0.12.0",
-  "description": "Roteiros para conduzir um Planejamento Estratégico de Marketing na Era Digital (PEMD). Projeto independente e não oficial. Esta versão cobre a Etapa 0 (Setup) e a Etapa 1 (Diagnóstico), até a SWOT.",
+  "version": "0.13.0",
+  "description": "Roteiros para conduzir um Planejamento Estratégico de Marketing na Era Digital (PEMD). Projeto independente e não oficial. Esta versão cobre a Etapa 0 (Setup), a Etapa 1 (Diagnóstico) e o começo da Etapa 2 (Direcionamento).",
   "author": {
     "name": "adrianofreires"
   },
   "repository": "https://github.com/adrianofreires/pemd-skills",
-  "skills": ["./etapa-0-setup/", "./etapa-1-diagnostico/"]
+  "skills": ["./etapa-0-setup/", "./etapa-1-diagnostico/", "./etapa-2-direcionamento/"]
 }
