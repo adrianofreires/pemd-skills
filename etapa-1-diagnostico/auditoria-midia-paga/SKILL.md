@@ -44,6 +44,22 @@ Use dois recortes, como nas outras auditorias: **últimos 3 meses** e **12 meses
 
 Se a medição falhar, diga que o retorno não pode ser julgado. Essa é a primeira correção.
 
+## Calcular CAC e ROAS
+
+Serve para qualquer CRM, sistema de vendas ou planilha. A pessoa não precisa rodar nada: quem roda é você, com o script `scripts/cac_roas.py` desta pasta da skill.
+
+1. Peça duas exportações, em CSV ou Excel: o gasto das plataformas e a lista de leads ou vendas. Quem não tem CRM pode preencher as planilhas-modelo `modelos/midia.csv` e `modelos/vendas.csv`: entregue-as e explique cada coluna.
+2. Veja as colunas de cada arquivo com `python3 scripts/cac_roas.py --listar ARQUIVO` (use `--linha-cabecalho N` se houver linhas de título).
+3. Monte a configuração a partir de `modelos/config-exemplo.json` e **confirme com a pessoa**:
+   - quais status contam como venda;
+   - quais origens são de anúncio e de qual plataforma. "Google" sozinho pode ser busca orgânica: não presuma;
+   - margem de contribuição, custos de gestão e criação do período e impostos cobrados por fora (confira na nota fiscal);
+   - o período.
+4. Rode `python3 scripts/cac_roas.py config.json`. Leia com a pessoa os avisos e as origens que ficaram fora, corrija o mapeamento e rode de novo.
+5. Leve o quadro para a entrega, em linguagem simples. Sem coluna de cliente novo, fale em custo por venda, não em CAC.
+
+A configuração e os dados ficam em `dados/`, na pasta do cliente, nunca na pasta do plugin. Se você não puder executar código, diga isso e não estime somas de planilhas: peça os totais já fechados ou que a pessoa ative a execução de código.
+
 ## 3. Auditoria em quatro blocos
 
 Marque cada item: `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado`. Falta de dado não é reprovação. Não crie nota única.

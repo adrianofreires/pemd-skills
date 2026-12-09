@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.10.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
+Versão 0.12.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
 
 Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
 
@@ -18,6 +18,21 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 /plugin marketplace add adrianofreires/pemd-skills
 /plugin install pemd@pemd-skills
 ```
+
+## Como começar
+
+1. Instale o plugin (acima) e deixe ligada a execução de código nas configurações do Claude.
+2. Digite `/pemd:iniciar`. Ele pergunta onde guardar o projeto e explica o resto.
+
+| Onde guardar | Como ligar | Requisito |
+| --- | --- | --- |
+| Computador (inclusive pasta sincronizada do Drive, OneDrive ou Dropbox) | Crie uma pasta `PEMD` e conecte-a pelo botão **+**, em **Add folder** | Aplicativo para computador e plano pago |
+| Google Drive | Botão **+**, em **Connectors**, ative o Google Drive | Conta Google; em conta de empresa, pode precisar de liberação |
+| Nenhum dos dois | O Claude entrega os arquivos; anexe a ficha na conversa seguinte | Nenhum |
+
+Em qualquer caso, cada cliente tem sua pasta, com uma ficha do projeto e os arquivos em nomes padronizados.
+
+Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CRM ou planilha. Há [planilhas-modelo](etapa-1-diagnostico/auditoria-midia-paga/modelos/).
 
 ## Skills
 
@@ -39,7 +54,7 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | `/pemd:analise-sentimento` | Analisar conversas, sentimento e escolher monitoramento |
 | `/pemd:swot` | Fechar o diagnóstico com SWOT, TOWS e matrizes |
 
-Cada skill começa pedindo os dados de que precisa. Guarde as entregas na pasta do cliente. **Não envie dados de clientes para este repositório.**
+Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente. **Não envie dados de clientes para este repositório.**
 
 ## Estrutura
 
@@ -58,5 +73,6 @@ A auditoria de mídia paga não vem do livro. A divisão em retorno, oferta, pú
 
 - [Regras das skills](references/regras-das-skills.md)
 - [Modelo de entrega](references/modelo-de-entrega.md)
+- [Modelo da ficha do projeto](references/ficha-do-projeto.md)
 - [Controle de referências](references/referencias.md)
 - [Divergências com outras fontes](references/divergencias.md)

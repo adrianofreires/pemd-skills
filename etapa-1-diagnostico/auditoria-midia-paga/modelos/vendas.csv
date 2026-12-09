@@ -1,0 +1,6 @@
+id;data;origem;status;valor;novo_cliente
+L001;07/11/2026;facebook ads;ganho;900,00;sim
+L002;08/11/2026;facebook ads;perdido;;
+L003;09/11/2026;instagram ads;ganho;600,00;nao
+L004;10/11/2026;google ads;ganho;1500,00;sim
+L005;11/11/2026;indicacao;ganho;700,00;sim

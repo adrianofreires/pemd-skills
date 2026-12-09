@@ -48,4 +48,69 @@ Ao terminar o conjunto de análises, consolide os principais achados e os rumos 
 
 ## Onde guardar
 
-Peça ao usuário que guarde cada entrega numa pasta do cliente, fora deste repositório, por exemplo `pemd-cliente/0-setup/01-marca-alvo.md`. A skill seguinte pede essa entrega como entrada.
+Quem usa pode nunca ter ligado uma pasta ou um serviço de nuvem ao Claude. Explique em linguagem simples, só o que vale para o caso.
+
+**Pergunte uma vez, no começo do projeto:** guardar no computador ou no Google Drive? Anote a resposta na ficha e não pergunte de novo. Para achar um projeto que já existe, procure na pasta conectada, nos anexos e no Google Drive (se estiver ligado); se não achar, pergunte onde ficou.
+
+### Estrutura e nomes
+
+Use sempre estes nomes. O número é fixo, mesmo que uma entrega seja pulada ou feita fora de ordem. A pasta do cliente usa minúsculas, sem acentos, com hífens.
+
+```
+PEMD/
+└── nome-do-cliente/
+    ├── ficha-do-projeto
+    ├── 0-setup/
+    │   ├── 01-marca-alvo
+    │   ├── 02-stakeholders
+    │   ├── 03-competidores
+    │   └── 04-portfolio-canais
+    ├── 1-diagnostico/
+    │   ├── 01-macro-peste
+    │   ├── 02-capacidades-internas
+    │   ├── 03-atendimento-relacionamento
+    │   ├── 04-site-trafego
+    │   ├── 05-site-experiencia
+    │   ├── 06-site-seo
+    │   ├── 07-auditoria-midia-paga
+    │   ├── 08-auditoria-social
+    │   ├── 09-analise-sentimento
+    │   └── 10-swot
+    └── dados/          (exportações e planilhas recebidas)
+```
+
+No computador, as entregas e a ficha são arquivos `.md`. No Google Drive, são Documentos Google.
+
+### Versões
+
+- Rascunho em andamento é atualizado no mesmo arquivo.
+- Para refazer uma entrega concluída ou validada, crie outra com `-v2`, `-v3` e assim por diante. Não apague nem escreva por cima da anterior.
+- A ficha aponta sempre para a versão mais nova.
+
+### No computador
+
+A pasta pode estar dentro do Google Drive, OneDrive ou Dropbox sincronizado: funciona do mesmo jeito.
+
+- **Há uma pasta conectada:** crie você mesmo o que faltar e grave os arquivos. Diga onde ficaram.
+- **Não há:** com plano pago e o aplicativo Claude para computador, peça que a pessoa crie uma pasta `PEMD` (uma só serve para todos os clientes), clique em **+** na conversa, escolha **Add folder** (adicionar pasta) e selecione-a. Para não expor um cliente na conversa de outro, ela pode conectar só a pasta do cliente. Se numa conversa nova a pasta não aparecer para você, peça para conectar de novo.
+
+### No Google Drive, pelo conector
+
+Se você não tiver as ferramentas do Drive, peça que a pessoa clique em **+**, depois em **Connectors**, ative o Google Drive (e o Google Docs, se aparecer) e entre com a conta Google. Em conta de empresa, o responsável pode precisar liberar antes.
+
+- Antes de criar a pasta `PEMD` ou a do cliente, procure se já existe, para não duplicar.
+- **Trabalhe só dentro da pasta `PEMD`.** O conector enxerga mais que isso: não busque nem abra outros arquivos sem a pessoa pedir.
+- Crie documentos com títulos e tabelas formatados e confira, depois de criar, se ficaram legíveis.
+- Atualize o próprio documento se tiver uma ferramenta que edite o conteúdo. Se não tiver, crie uma nova versão (inclusive da ficha, valendo a de número maior) e avise a pessoa.
+- Não compartilhe arquivos, não mude permissões e não mova nada para a lixeira sem a pessoa pedir.
+- Para calcular CAC e ROAS, baixe o arquivo inteiro de `dados/` para executar o script. Se só conseguir ler um trecho, peça que a pessoa anexe o arquivo.
+
+### Sem pasta e sem Drive
+
+Entregue a ficha e cada entrega como arquivos para baixar. Se não puder criar arquivos, entregue o texto para copiar. Peça que a pessoa guarde os arquivos numa pasta por cliente e, na próxima conversa, anexe a ficha mais nova e as entregas que a skill pedir.
+
+### Sempre
+
+- Só diga que salvou o que de fato gravou.
+- Para enviar ao cliente, ofereça a entrega em Word ou PDF.
+- Dados de clientes nunca vão para o repositório do plugin.

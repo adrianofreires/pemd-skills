@@ -1,0 +1,64 @@
+# Modelo da ficha do projeto
+
+Uma ficha por cliente, com o nome `ficha-do-projeto` (arquivo `.md` no computador, Documento no Google Drive). É o que permite retomar o trabalho em outra conversa sem repetir perguntas. Copie o modelo abaixo e preencha só o que se sabe; o resto fica como `Lacuna`.
+
+Não registre senhas, nem nome, telefone, e-mail ou documento de clientes do cliente.
+
+---
+
+```markdown
+# Ficha do projeto: [nome do cliente]
+
+Atualizada em: [data] por [quem]
+
+## Projeto
+
+| Campo | Informação |
+| --- | --- |
+| Objeto do PEMD (marca, produto, unidade) | |
+| Horizonte do plano | |
+| Patrocinador executivo | |
+| Quem conduz | |
+| Onde o projeto fica (computador, Google Drive ou arquivos baixados) | |
+
+## Onde estamos
+
+- **Etapa atual:**
+- **Próximo passo:**
+
+## Entregas
+
+Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
+
+| Skill | Situação | Data | Arquivo |
+| --- | --- | --- | --- |
+| marca-alvo | não iniciada | | |
+| stakeholders | não iniciada | | |
+| competidores | não iniciada | | |
+| portfolio-canais | não iniciada | | |
+| macro-peste | não iniciada | | |
+| capacidades-internas | não iniciada | | |
+| atendimento-relacionamento | não iniciada | | |
+| site-trafego | não iniciada | | |
+| site-experiencia | não iniciada | | |
+| site-seo | não iniciada | | |
+| auditoria-midia-paga | não iniciada | | |
+| auditoria-social | não iniciada | | |
+| analise-sentimento | não iniciada | | |
+| swot | não iniciada | | |
+
+## Decisões
+
+| Data | Decisão | Quem decidiu | Motivo |
+| --- | --- | --- | --- |
+
+## Lacunas e pendências
+
+| O que falta | Quem pode fornecer | Afeta qual entrega |
+| --- | --- | --- |
+
+## Dados recebidos
+
+| Arquivo | O que é | Período | Recebido em |
+| --- | --- | --- | --- |
+```
