@@ -716,6 +716,8 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [Hennink e Kaiser, 2022](https://doi.org/10.1016/j.socscimed.2021.114523) | D63 | Consultada | Só o resumo |
 | [AAPOR, margem de erro de amostragem](https://aapor.org/wp-content/uploads/2023/01/Margin-of-Sampling-Error-508.pdf) e [declaração sobre intervalo de credibilidade, 2012](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/) | D64 | Consultada | Trechos por resultados de busca |
 | [Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x) | D65 | Consultada | Só o resumo |
+| [Schmidt e Eisend, 2015](https://doi.org/10.1080/00913367.2015.1018460) | D65 | Consultada | Só o resumo, reconstruído de índice |
+| [Tellis, 1997](https://doi.org/10.1080/00218499.1997.12466688) | D65 | Consultada | Só o resumo, reconstruído de índice |
 | [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467) | D65 | Não lida | Só o registro |
 | Anatel, Acórdão nº 201/2025 (0303 facultativo); [MP nº 1.396/2026](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175932); [Não Me Perturbe](https://www.naomeperturbe.com.br) | D66 | Citação por fontes secundárias | Notícias, recomendação do MPF e páginas de operadoras; MP em votação até 11/12/2026 |
 | [Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm), arts. 1º e 5º, I | D68 | Consultada | Resumo automático do texto no Planalto |

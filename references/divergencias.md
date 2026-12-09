@@ -511,10 +511,10 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D65. Frequência mínima de três exposições (Yanaze, cap. 18)
 
 - **Metodologia:** frequência média abaixo de três seria insuficiente; de três a dez, eficaz; acima de 14, negativa (síntese de manuais de mídia).
-- **Outras fontes:** com dados de compra e exposição das mesmas famílias, em marcas de quatro categorias de bens de consumo, a primeira exposição costumou trazer o maior efeito e as seguintes, menos, embora o padrão não tenha sido universal ([Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x), não lido na íntegra; na mesma linha, [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467), não lido).
-- **Força:** razoável para bens de consumo de compra frequente; não testada em B2B ou compra rara.
-- **Proposta:** não fixar mínimo de três exposições. Em `taticas-midia-paga`, priorizar alcance no público certo com presença contínua e subir a frequência só quando um teste mostrar ganho (por exemplo, num lançamento).
-- **Decisão:** adotada em 09/12/2026.
+- **Outras fontes:** com dados de compra e exposição das mesmas famílias, em marcas de quatro categorias de bens de consumo, a primeira exposição costumou trazer o maior efeito sobre as vendas, embora o padrão não tenha sido universal ([Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x), não lido na íntegra; na mesma linha, [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467), não lido). Uma meta-análise de experimentos encontrou atitude em relação à marca no máximo por volta de dez exposições e lembrança ainda subindo na oitava, com mais efeito quando as exposições são espaçadas ([Schmidt e Eisend, 2015](https://doi.org/10.1080/00913367.2015.1018460), não lido na íntegra). A frequência eficaz depende da familiaridade com a marca, da complexidade da mensagem e da novidade ([Tellis, 1997](https://doi.org/10.1080/00218499.1997.12466688), não lido na íntegra).
+- **Força:** mista. Contra um número fixo, boa; sobre qual frequência usar, os estudos de vendas (bens de consumo) e os de laboratório (atitude e lembrança) apontam em direções diferentes, e nenhum cobre bem B2B.
+- **Proposta:** não fixar número mínimo. Marca conhecida, mensagem simples e compra frequente: priorizar alcance e presença contínua. Marca ou produto novo, mensagem complexa ou decisão longa: planejar mais exposições, espaçadas. Em todos os casos, ler os sinais de cansaço e, quando a verba permitir, testar duas frequências entre regiões ou públicos.
+- **Decisão:** adotada em 09/12/2026; revista no mesmo dia para a versão acima.
 
 ## D66. Ligações de venda (Yanaze, cap. 18)
 

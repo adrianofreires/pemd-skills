@@ -54,7 +54,7 @@ Ele mostra quantos parceiros compraram, quantos fazem 80% das compras, os maiore
 | **Compra muito** | Manter com eficiência | Gerir de perto, com contato nomeado |
 | **Compra pouco** | Atender pelo padrão (portal, materiais) | Desenvolver: treinar, apoiar, acompanhar |
 
-**Onde falta presença.** Liste regiões e tipos de loja onde o cliente final procura e não encontra. *Complemento de fora do PEMD:* em bens de consumo maduros, a amplitude da distribuição teve efeito sobre as vendas cerca de cinco vezes maior que o da propaganda ([Ataman, van Heerde e Mela, 2010](https://doi.org/10.1509/jmkr.47.5.866), não lido na íntegra), e, entre marcas, cada ponto de distribuição a mais acompanhou mais participação nas maiores ([Reibstein e Farris, 1995](https://doi.org/10.1287/mksc.14.3.g190), não lido na íntegra; os autores lembram que a presença é causa e também efeito da venda). Estar à venda e em estoque costuma vir antes de anunciar.
+**Onde falta presença.** Liste regiões e tipos de loja onde o cliente final procura e não encontra. *Complemento de fora do PEMD:* em bens de consumo maduros, a amplitude da distribuição teve efeito sobre as vendas cerca de cinco vezes maior que o da propaganda ([Ataman, van Heerde e Mela, 2010](https://doi.org/10.1509/jmkr.47.5.866), não lido na íntegra), e, entre marcas, cada ponto de distribuição a mais acompanhou mais participação nas maiores ([Reibstein e Farris, 1995](https://doi.org/10.1287/mksc.14.3.g190), não lido na íntegra; os autores lembram que a presença é causa e também efeito da venda). Os dois estudos são de bens de consumo; em venda técnica ou B2B, confira com os dados do cliente se a falta de presença é o gargalo antes de priorizar anúncios.
 
 ## 3. Defina objetivo e indicadores
 
