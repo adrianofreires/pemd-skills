@@ -94,4 +94,4 @@ Siga o modelo de entrega. Inclua:
 - Cada ênfase tem evidência ou está marcada como indefinida, com o que falta.
 - Cada iniciativa atual está ligada a um objetivo ou sinalizada.
 
-**Próximo passo:** definir os objetivos do plano (skill ainda não criada).
+**Próximo passo:** definir os objetivos do plano com a skill `objetivos`.

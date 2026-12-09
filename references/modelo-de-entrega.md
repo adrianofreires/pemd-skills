@@ -77,7 +77,8 @@ PEMD/
     │   ├── 09-analise-sentimento
     │   └── 10-swot
     ├── 2-direcionamento/
-    │   └── 01-dna-organizacional
+    │   ├── 01-dna-organizacional
+    │   └── 02-objetivos
     └── dados/          (exportações e planilhas recebidas)
 ```
 

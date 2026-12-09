@@ -461,7 +461,7 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Baker, 2003 | 39 | Conhecida, não conferida | Origem indicada pelo livro para a Matriz de Foco Competitivo |
 | Org DNA Profiler (Strategy&, PwC) | 39 | Consultada | Página da PwC por resumo automático; há versão nova de 2026. O questionário não foi respondido nem validado por nós |
-| Nota 104 | 39 | Pendente | Conteúdo não recebido |
+| Nota 104 | 39 | Consultada | O link do livro está quebrado. A [página da Strategy& Brasil](https://www.strategyand.pwc.com/br/pt/no-que-pensamos/ferramentas-interativas-gestao.html) lista duas ferramentas: Strategy Profiler (strategyandcoherence.com, que não abrimos porque o site recusa acesso automático) e DNA Organizacional (orgdna.com, quebrado; usamos a página global do Org DNA Profiler) |
 
 ### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
 
@@ -469,3 +469,23 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Kirca, Jayachandran e Bearden, 2005 | 39 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.69.2.24.60761); só o resumo |
 
+## Capítulo 40
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| McDonald e Wilson, 2016 | 40 | Conhecida, não conferida | Base da relação entre resultado e planejamento |
+| Fifer, 2012 | 40 | Conhecida, não conferida | Três níveis de prioridade |
+| Sterne, 2010 | 40 | Conhecida, não conferida | Receita, custo e satisfação |
+| Miceli e Salvador, 2017 | 40 | Não verificada | Desdobramento dos objetivos financeiros |
+| Drucker, 1954 | 40 | Conhecida, não conferida | Gestão por objetivos |
+| Doran, 1981 (SMART) | 40 | Conhecida, não conferida | Original não lido. Fontes secundárias o atribuem a Doran sozinho (o livro cita três autores) e dão ao A o sentido de "atribuível" |
+| Nota 105 (Helen Edwards, 2015) | 40 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Srinivasan, Vanhuele e Pauwels, 2010 | 40 | Consultada | [DOI](https://doi.org/10.1509/jmkr.47.4.672); por resumo automático |
+| Seijts e Latham, 2005 | 40 | Consultada | [DOI](https://doi.org/10.5465/ame.2005.15841964); por resumo automático |
+| Binet e Field (IPA) | 40 | Não verificada | Conhecidos por imprensa especializada; relatório original não lido |
+| Lei nº 5.764/1971, art. 3º | 40 | Consultada | Texto no Planalto |

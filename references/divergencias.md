@@ -230,6 +230,22 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** ameaça de impacto grave recebe um plano de contingência simples, mesmo sendo improvável.
 - **Decisão:** adotada em 08/12/2026.
 
+## D31. Resultado direto primeiro e a marca no fim da fila (cap. 40)
+
+- **Metodologia:** em empresa privada, os objetivos partem de finanças e crescimento; o esforço vai primeiro ao que traz receita ou reduz custo diretamente, e só depois ao restante. Critica o foco excessivo do digital em marca. Admite objetivos de reputação.
+- **Outras fontes:** em 62 marcas de quatro categorias de consumo na França (1999 a 2006), lembrança de propaganda, consideração e gosto pela marca, próprios e dos concorrentes, explicaram 16,3% da variação das vendas, além do que o composto de marketing explicava, e levaram cerca de dois meses até o efeito máximo ([Srinivasan, Vanhuele e Pauwels, 2010](https://doi.org/10.1509/jmkr.47.4.672)). Binet e Field, com casos inscritos em premiações da IPA, defendem investir em marca e em venda ao mesmo tempo; essa base é criticada por não representar o mercado.
+- **Força:** razoável para dizer que medidas de marca ajudam a prever vendas (consumo massivo, um país, sem testar a divisão de verba); fraca para qualquer proporção fixa, como 60/40.
+- **Proposta:** quando a marca pesar na escolha de compra, manter pelo menos um objetivo de marca (ser conhecida, considerada ou preferida por um público definido), com prazo mais longo, ao lado dos de receita e custo. Seguidores e curtidas continuam fora. Sem percentual de verba.
+- **Decisão:** pendente.
+
+## D32. Todo objetivo com número fechado (cap. 40)
+
+- **Metodologia:** os objetivos precisam ser SMART, com resultado mensurável e prazo.
+- **Outras fontes:** metas específicas e difíceis funcionam bem quando se sabe fazer a tarefa. Quando é preciso aprender (tarefa nova, estratégia que parou de funcionar), uma meta de aprendizado se saiu melhor: numa simulação de negócios, quem recebeu a meta de achar e aplicar estratégias alcançou quase o dobro da participação de mercado de quem recebeu um número, e este não superou o "faça o seu melhor" ([Seijts e Latham, 2005](https://doi.org/10.5465/ame.2005.15841964)).
+- **Força:** experimentos com indivíduos e simulações; sem teste em planos de marketing.
+- **Proposta:** sem linha de base ou em canal novo, aceitar no primeiro ciclo um objetivo de aprendizado, específico e com prazo (exemplo: até março, saber quanto custa uma venda pelo digital e quais ofertas vendem), convertido em meta numérica depois. Nos demais casos, SMART como no livro.
+- **Decisão:** pendente.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog). Confira um número no original antes de reutilizá-lo.
