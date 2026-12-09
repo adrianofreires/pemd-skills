@@ -2,6 +2,10 @@
 
 Estudo das respostas das pessoas a estímulos de marketing com instrumentos da neurociência, como rastreamento do olhar, eletroencefalograma e ressonância. Complementa perguntar e observar. Não existe "botão de comprar" no cérebro.
 
+## Decisões conscientes e inconscientes
+
+*Ajuste de fora do PEMD:* não apresente "a maioria das decisões de compra é inconsciente" como fato nem como argumento de venda. É um debate em aberto: uma revisão crítica encontrou pouca evidência convincente de influências inconscientes nas áreas que examinou, em experimentos de laboratório ([Newell e Shanks, 2014](https://doi.org/10.1017/S0140525X12003214)). Confirme o comportamento do cliente com pesquisa, dados e testes.
+
 ## Quando considerar
 
 Para a maioria das organizações, comece pelo que é mais barato: perguntar a clientes, observar pessoas fazendo tarefas, olhar dados de comportamento e fazer testes (veja [ferramentas de melhoria](ferramentas-de-melhoria.md)). Neuromarketing faz mais sentido quando a decisão é cara e difícil de desfazer.

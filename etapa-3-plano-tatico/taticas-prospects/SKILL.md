@@ -60,7 +60,7 @@ Antes de gastar: leia `auditoria-midia-paga`, confira se a conversão é medida 
 Contar uma história ajuda a explicar o complexo e a mostrar o que a organização é. Pode haver uma narrativa para cada público.
 
 - Use fatos e pessoas reais, com autorização.
-- Pesquisas sobre atenção e emoção: veja [neuromarketing](../../references/neuromarketing.md).
+- Pesquisas sobre atenção e emoção: veja [neuromarketing](../../references/neuromarketing.md). *Ajuste de fora do PEMD:* não parta da ideia de que a compra é decidida no inconsciente; confirme com pesquisa, dados e testes.
 - *Complemento de fora do PEMD:* publicidade, inclusive de influenciador, precisa ser reconhecida como publicidade (Código de Defesa do Consumidor, art. 36).
 
 ## 8. Contato direto

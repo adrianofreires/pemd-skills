@@ -386,7 +386,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** uma revisão crítica de três linhas de pesquisa sobre decisão, além de estudos de pré-ativação (priming), concluiu haver pouca evidência convincente de influências inconscientes e que, se existem, têm efeito limitado ([Newell e Shanks, 2014](https://doi.org/10.1017/S0140525X12003214)).
 - **Força:** artigo em periódico revisado por pares, seguido de comentários, vários deles discordando. Os autores dizem que a revisão é seletiva; trata de experimentos de laboratório, não de compras reais. É um debate em aberto.
 - **Proposta:** não apresentar "a maioria das decisões é inconsciente" como fato nem como argumento de venda; confirmar o comportamento do cliente com pesquisa, dados e testes.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D50. Ética do neuromarketing a cargo de quem pesquisa (Dica PEMD #18)
 
