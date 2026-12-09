@@ -77,6 +77,14 @@ Exemplo: "Até março de 2027, saber quanto custa uma venda pelo digital e quais
 - Diga o que precisa ser descoberto, como se saberá que foi, quem faz e em que data vira meta numérica.
 - Onde a tarefa já é conhecida e há número de partida, use a meta numérica.
 
+### Em cascata
+
+*Complemento de fora do PEMD (Yanaze, caps. 13 e 17):* ligue cada objetivo a uma cadeia: **negócio → marketing → comunicação → meta → indicador**.
+
+Exemplo ilustrativo: aumentar a receita (negócio) → conquistar alunos em Campinas (marketing) → ser considerado por quem procura curso na região (comunicação) → passar de 10% para 20% dos pesquisados até dezembro (meta) → pesquisa de consideração (indicador).
+
+O objetivo de comunicação diz em que ponto da decisão a ação atua: tornar conhecido, fazer preferir, levar à compra, manter satisfeito, fidelizar ou gerar recomendação. A ordem desses pontos muda com o produto e com o envolvimento do cliente: não presuma uma escada fixa ([Vakratsas e Ambler, 1999](https://doi.org/10.1177/002224299906300103), não lido na íntegra).
+
 ## 6. Teste cada objetivo
 
 1. **Tem "como" dentro?** "Por meio de", "via", "usando os canais", "com influenciadores": corte. Canal, mídia paga, site novo, evento e conteúdo são decisões do Plano Tático.

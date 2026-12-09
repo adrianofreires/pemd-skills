@@ -482,7 +482,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 560 categorias de supermercados holandeses, em quatro anos, o efeito das promoções sobre a demanda da categoria se dissipou em cerca de dez semanas e raramente ficou permanente ([Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197), não lido na íntegra). Em dados de painel de duas categorias, os efeitos permanentes sobre compra da categoria, escolha de marca e quantidade foram praticamente nulos ([Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114), não lido na íntegra).
 - **Força:** boa para bens de consumo em supermercado; não testado em serviços ou B2B.
 - **Proposta:** tratar a promoção como efeito temporário. Na `viabilidade`, contar só as semanas do efeito e descontar a venda que foi apenas antecipada; no `acompanhamento`, medir depois do fim, comparando com o período sem promoção.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 09/12/2026.
 
 ## D62. Vantagem do pioneiro (Yanaze, cap. 8)
 
@@ -490,7 +490,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** numa análise histórica de cerca de 500 marcas em 50 categorias, quase metade dos pioneiros fracassou e a participação média deles foi bem menor que a apontada por estudos anteriores ([Golder e Tellis, 1993](https://doi.org/10.1177/002224379303000203), não lido na íntegra).
 - **Força:** razoável; estudo antigo, de bens físicos, e o tema segue debatido.
 - **Proposta:** não tratar "ser o primeiro" como vantagem por si; ela depende de recursos para sustentar o mercado criado.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 09/12/2026.
 
 ---
 

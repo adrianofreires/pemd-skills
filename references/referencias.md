@@ -712,6 +712,7 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm) | D55 | Consultada | ADCT, arts. 125 a 129, em resumo automático do texto oficial |
 | [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) | D55 | Consultada em parte | Só a primeira parte da página abriu (art. 18 remete às alíquotas de 2027 e 2029) |
 | Yanaze, 3ª ed., 2020, caps. 8, 9, 13, 15 e 17 | D56 a D62; complementos | Lidos na íntegra | Lidos por imagens das páginas, por reconhecimento de texto |
+| [Vakratsas e Ambler, 1999](https://doi.org/10.1177/002224299906300103) | `objetivos` (ordem das etapas de decisão) | Não lida na íntegra | Usada para não presumir escada fixa |
 | [Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197) | D61 | Consultada | Só o resumo |
 | [Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114) | D61 | Consultada | Só o resumo |
 | [Golder e Tellis, 1993](https://doi.org/10.1177/002224379303000203) | D62 | Consultada | Só o resumo |

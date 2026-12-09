@@ -35,6 +35,8 @@ Para cada objetivo de crescimento, escolha o caminho:
 
 Diga a evidência da escolha e o que precisa ser verdade para dar certo. Essas decisões costumam ir além do marketing: apresente-as como recomendação à direção, sem presumir que serão aceitas. Em organização pública ou sem fins lucrativos, leia "produto" como serviço ou causa.
 
+*Ajuste de fora do PEMD (D62):* chegar primeiro a um mercado ou produto não garante vantagem. Diga o que vai sustentar a posição além de ser o primeiro: verba, distribuição, marca, capacidade de melhorar o produto antes de quem vier depois.
+
 ## 3. Para quem, por que e como ser lembrado
 
 Registre, em frases curtas e com evidência:

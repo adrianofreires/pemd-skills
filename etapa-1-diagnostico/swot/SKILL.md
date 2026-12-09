@@ -56,6 +56,8 @@ Agrupe, filtre e priorize. Numere os itens (F1, Fr1, O1, A1), destaque os priori
 
 Quando houver dados, faça a comparação também para os principais concorrentes.
 
+*Complemento de fora do PEMD (Yanaze, cap. 13):* nos itens ligados aos atributos de `competidores`, priorize primeiro a fraqueza num atributo que pesa muito na decisão do cliente; depois, a força num atributo que pesa muito, para manter. Use notas e pesos só para ordenar: somar tudo num índice único dá uma falsa precisão. Para cada fraqueza prioritária, anote a causa interna (equipe, processo, fornecedor, custo, tecnologia) antes de propor ação: às vezes a solução não é de marketing.
+
 ## 6. Matriz TOWS
 
 Cruze os itens para levantar caminhos de ação. Forças e Fraquezas são sempre internas; Oportunidades e Ameaças, externas.

@@ -69,6 +69,8 @@ Na data, escolha uma saída:
 
 Mude uma coisa por vez, espere o tempo que o cliente leva para decidir e não escolha a data olhando o resultado. Para teste de duas versões de página, use `../taticas-site/scripts/teste_ab.py`. Ação sem comparação possível pode ser feita, mas o relatório não diz que ela causou o resultado.
 
+*Ajuste de fora do PEMD (D61):* em promoção de preço, leia o resultado também depois do fim, comparando com período ou região sem promoção. Venda abaixo do normal logo depois indica que parte da venda foi só antecipada.
+
 ## 6. Saiba quando revisar
 
 Mudança de mercado, concorrente, lei, verba ou equipe; indicador fora do rumo em duas leituras seguidas; premissa que caiu. Refaça só a parte afetada, rodando a skill daquela etapa, e salve como nova versão.
