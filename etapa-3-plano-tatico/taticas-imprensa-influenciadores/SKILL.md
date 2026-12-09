@@ -100,4 +100,4 @@ Siga o modelo de entrega, com a lista de relacionamento (dados pessoais ficam fo
 - A identificação das relações comerciais está combinada.
 - Quem decide aprovou.
 
-**Próximo passo:** táticas para colaboradores e novos talentos (skill ainda não criada).
+**Próximo passo:** `taticas-colaboradores`.

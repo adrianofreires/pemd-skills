@@ -86,7 +86,9 @@ PEMD/
     │   ├── 01-plano-tatico
     │   ├── 02-taticas-cliente
     │   ├── 03-taticas-prospects
-    │   └── 04-taticas-imprensa-influenciadores
+    │   ├── 04-taticas-imprensa-influenciadores
+    │   ├── 05-taticas-colaboradores
+    │   └── 06-taticas-talentos
     └── dados/          (exportações e planilhas recebidas)
 ```
 

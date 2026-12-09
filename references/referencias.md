@@ -614,6 +614,33 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Referência | Cap. | Situação | Observação |
 | --- | --- | --- | --- |
 | Wies, Bleier e Edeling, 2023 | Dica #15 | Consultada | Cópia da KU Leuven |
-| Beichert e outros, 2024 | Dica #15 | Citação confirmada | Só resumos; texto não aberto |
+| Beichert e outros, 2024 | Dica #15 | Consultada | PDF enviado pelo dono do projeto (texto principal) |
 | Cision, State of the Media, 2026 | 48 | Consultada | Só trechos exibidos na busca |
 | Guia do CONAR para influenciadores, 2026 | 48, Dica #15 | Não verificada | O site recusou o acesso ao PDF; usados resumos de terceiros, como [este](https://smabr.com/conar-emite-novo-guia-para-influenciadores-digitais/) |
+
+## Capítulos 49 e 50 e Dica PEMD #16
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Zeithaml e outros, 2017, Triângulo de Serviços | 49 | Conhecida, não conferida | Marketing externo, interativo e interno |
+| Chamusca | 49 | Não verificada | Público interno multiplica o discurso |
+| Embrapa, 2012, e Tigre, 2017, notas 123 e 124 | 49 | Pendente | Políticas de mídias sociais |
+| Manuais de IBM, Intel e SAP, nota 125 | 49 | Não verificada | O título do quadro cita BBC, mas o conteúdo traz SAP |
+| Vídeos de diretrizes, nota 126 | 49 | Pendente | Vale e governo de Victoria |
+| Rodrigues, 2014 | 49 | Não verificada | Intranet |
+| Gallup, 2020, nota 127 | 49 | Não verificada | Número de engajamento não usado nas skills |
+| Notas 128 a 130 | 50 | Pendente | Magalu, LinkedIn e Amazon; o caso do LinkedIn é de março de 2022, e o livro indica 2021 |
+| Hannah, 1943; Gummesson, 2009; Strack e outros, 2017; Hiller, 2019; Kotler e Keller, 2019 | 50 | Não verificada | Importância do público interno |
+| Mordor Intelligence, nota 131; Newzoo; Huizinga | Dica #16 | Pendente | Mercado de jogos |
+| Miceli, Dica #16 | Dica #16 | Não verificada | Caso Accenture |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ramos-Villagrasa e outros, 2022 | Dica #16 | Consultada | PubMed Central |
+| Sackett e outros, 2022 | Dica #16 | Citação confirmada | Só o resumo |
+| LGPD, art. 20 | 50 | Consultada | Texto no Planalto |
+| MPT, nota técnica GT de Raça 001/2018 | 50 | Consultada | Só trechos exibidos na busca |
+| Lei 12.288/2010, art. 39 | 50 | Consultada | Só trechos exibidos na busca |
+| Leis 8.213/1991, art. 93; 9.029/1995; 13.146/2015 | 50 | Conhecida, não conferida | Percentuais da cota citados de memória |

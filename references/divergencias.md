@@ -337,9 +337,10 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D44. Como escolher influenciadores (Dica PEMD #15)
 
 - **Metodologia:** o que define a influência é o engajamento, não o número de seguidores.
-- **Outras fontes:** em 802 campanhas no Instagram, o engajamento com o conteúdo patrocinado subiu e depois caiu conforme os seguidores cresciam, com virada acima de 1 milhão ([Wies, Bleier e Edeling, 2023](https://doi.org/10.1177/00222429221125131)); vendas não foram medidas. Em vendas diretas ao consumidor, perfis menores renderam mais por seguidor e por valor investido ([Beichert e outros, 2024](https://doi.org/10.1177/00222429231217471), não lido na íntegra).
-- **Força:** estudos revisados por pares, sobre publicações pagas no Instagram, não sobre eventos.
-- **Proposta:** o número de seguidores também informa. Escolher pelo objetivo: aderência ao público primeiro; para alcance, olhar seguidores e engajamento juntos; para venda, testar com cupom ou link e comparar o custo por venda.
+- **Outras fontes:** em 802 campanhas no Instagram, o engajamento com o conteúdo patrocinado subiu e depois caiu conforme os seguidores cresciam, com virada acima de 1 milhão ([Wies, Bleier e Edeling, 2023](https://doi.org/10.1177/00222429221125131)); vendas não foram medidas. Em vendas diretas ao consumidor, com 2.808 publicações pagas de uma marca europeia de moda e três testes de campo, perfis menores renderam mais por seguidor e por valor investido ([Beichert e outros, 2024](https://doi.org/10.1177/00222429231217471)). O engajamento anterior explica só parte da diferença: o número de seguidores continuou pesando. Em valores absolutos, cada perfil grande vendeu cerca de 6 vezes mais, a um custo cerca de 18 vezes maior.
+- **Limites:** "menor" é relativo (média de 5 mil contra 161 mil seguidores); na base principal, custo e alcance foram estimados; o custo de administrar muitos perfis não entrou na conta; para tornar a marca conhecida, os autores admitem que perfis grandes provavelmente ainda fazem sentido.
+- **Força:** estudos revisados por pares, sobre publicações pagas, não sobre eventos nem imprensa.
+- **Proposta:** escolher pelo objetivo, depois da aderência ao público. Para alcance, olhar seguidores e engajamento. Para venda, começar por perfis menores, testar com cupom ou link e comparar o custo por venda, incluindo as horas da equipe.
 - **Decisão:** pendente.
 
 ## D45. O fim do press release (cap. 48)
@@ -348,6 +349,14 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 2026, 66% de cerca de 1.900 jornalistas disseram usar material de relações públicas, como releases, sugestões de pauta e kits, para ter ideias; 72% disseram que menos de um quarto das sugestões é relevante ([Cision, 2026](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/)).
 - **Força:** pesquisa de mercado internacional, de empresa que vende distribuição de releases; não é específica do Brasil.
 - **Proposta:** manter o release como material-base na sala de imprensa e enviar a quem cobre o assunto, com mensagem própria.
+- **Decisão:** pendente.
+
+## D46. Seleção por jogos (cap. 50 e Dica PEMD #16)
+
+- **Metodologia:** a gamificação ganhou força porque os processos tradicionais de avaliação ficaram obsoletos; um desafio em formato de jogo é apresentado como caso de sucesso na seleção.
+- **Outras fontes:** uma revisão de 34 estudos concluiu que avaliações em forma de jogo não oferecem vantagem suficiente para serem recomendadas no lugar dos métodos convencionais, embora a reação dos candidatos tenda a ser um pouco melhor ([Ramos-Villagrasa e outros, 2022](https://doi.org/10.3389/fpsyg.2022.952002)). Numa meta-análise de métodos de seleção, a entrevista estruturada ficou em primeiro lugar na previsão do desempenho ([Sackett e outros, 2022](https://doi.org/10.1037/apl0000994), não lido na íntegra).
+- **Força:** revisão sistemática e meta-análise; os estudos sobre jogos são poucos e muitos com estudantes. O caso do livro mostra inscritos, não a qualidade das contratações.
+- **Proposta:** usar jogos para atrair e mostrar o trabalho, e decidir a contratação por critérios do cargo, com entrevista estruturada e amostra de trabalho.
 - **Decisão:** pendente.
 
 ---
