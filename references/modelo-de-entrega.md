@@ -56,6 +56,8 @@ Quem usa pode nunca ter ligado uma pasta ou um serviço de nuvem ao Claude. Expl
 
 Use sempre estes nomes. O número é fixo, mesmo que uma entrega seja pulada ou feita fora de ordem. A pasta do cliente usa minúsculas, sem acentos, com hífens.
 
+**Pasta do cliente primeiro.** Antes de criar qualquer documento, confirme o nome do cliente e encontre ou crie `PEMD/nome-do-cliente`. A ficha, as pastas das etapas e `dados/` ficam sempre dentro dela, nunca direto em `PEMD`. Anote o caminho na ficha. Se encontrar entregas soltas em `PEMD` (sem a pasta do cliente), avise e pergunte se pode movê-las para a pasta do cliente.
+
 ```
 PEMD/
 └── nome-do-cliente/
@@ -102,7 +104,7 @@ No computador, as entregas e a ficha são arquivos `.md`. No Google Drive, são 
 
 ### Versões
 
-- Rascunho em andamento é atualizado no mesmo arquivo.
+- Rascunho em andamento e a ficha são atualizados no mesmo arquivo. Não crie `-v2` só para corrigir ou completar um rascunho.
 - Para refazer uma entrega concluída ou validada, crie outra com `-v2`, `-v3` e assim por diante. Não apague nem escreva por cima da anterior.
 - A ficha aponta sempre para a versão mais nova.
 
@@ -120,7 +122,8 @@ Se você não tiver as ferramentas do Drive, peça que a pessoa clique em **+**,
 - Antes de criar a pasta `PEMD` ou a do cliente, procure se já existe, para não duplicar.
 - **Trabalhe só dentro da pasta `PEMD`.** O conector enxerga mais que isso: não busque nem abra outros arquivos sem a pessoa pedir.
 - Crie documentos com títulos e tabelas formatados e confira, depois de criar, se ficaram legíveis.
-- Atualize o próprio documento se tiver uma ferramenta que edite o conteúdo. Se não tiver, crie uma nova versão (inclusive da ficha, valendo a de número maior) e avise a pessoa.
+- **Para editar documentos, use o conector Google Docs.** O conector do Google Drive cria e lê documentos, mas não altera o conteúdo. Se você não tiver as ferramentas do Google Docs, peça uma vez, no começo, que a pessoa ative o conector **Google Docs** em **+** > **Connectors**. Com ele, atualize a ficha e os rascunhos no mesmo documento.
+- Só sem o conector Google Docs: crie uma nova versão (inclusive da ficha, valendo a de número maior), diga que a anterior pode ser apagada pela própria pessoa e lembre que o conector evitaria as cópias. Nunca mande a versão anterior para a lixeira.
 - Não compartilhe arquivos, não mude permissões e não mova nada para a lixeira sem a pessoa pedir.
 - Para calcular CAC e ROAS, baixe o arquivo inteiro de `dados/` para executar o script. Se só conseguir ler um trecho, peça que a pessoa anexe o arquivo.
 

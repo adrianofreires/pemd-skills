@@ -27,7 +27,7 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | Onde guardar | Como ligar | Requisito |
 | --- | --- | --- |
 | Computador (inclusive pasta sincronizada do Drive, OneDrive ou Dropbox) | Crie uma pasta `PEMD` e conecte-a pelo botão **+**, em **Add folder** | Aplicativo para computador e plano pago |
-| Google Drive | Botão **+**, em **Connectors**, ative o Google Drive | Conta Google; em conta de empresa, pode precisar de liberação |
+| Google Drive | Botão **+**, em **Connectors**, ative o Google Drive e o Google Docs (o Docs permite atualizar os documentos em vez de criar cópias) | Conta Google; em conta de empresa, pode precisar de liberação |
 | Nenhum dos dois | O Claude entrega os arquivos; anexe a ficha na conversa seguinte | Nenhum |
 
 Em qualquer caso, cada cliente tem sua pasta, com uma ficha do projeto e os arquivos em nomes padronizados.

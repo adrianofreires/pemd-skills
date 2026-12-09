@@ -12,7 +12,7 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 Pergunte qual é o cliente. Procure a `ficha-do-projeto` dele na pasta, nos anexos ou no Google Drive.
 
 - **Há ficha:** leia, resuma em poucas linhas onde o trabalho parou e confirme o próximo passo. Não repita perguntas já respondidas.
-- **Não há ficha e o projeto é novo:** antes de pedir qualquer dado, pergunte se a pessoa quer guardar no computador ou no Google Drive, siga "Onde guardar" do modelo de entrega e crie a ficha pelo [modelo](../../references/ficha-do-projeto.md).
+- **Não há ficha e o projeto é novo:** antes de pedir qualquer dado, pergunte se a pessoa quer guardar no computador ou no Google Drive, siga "Onde guardar" do modelo de entrega, crie a pasta `PEMD/nome-do-cliente` e, dentro dela, a ficha pelo [modelo](../../references/ficha-do-projeto.md).
 - **Não há ficha, mas há entregas:** crie a ficha a partir delas e peça que a pessoa confira.
 
 ## 2. Situe o usuário
