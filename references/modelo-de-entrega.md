@@ -76,6 +76,12 @@ PEMD/
     │   ├── 08-auditoria-social
     │   ├── 09-analise-sentimento
     │   └── 10-swot
+    ├── 2-direcionamento/
+    │   ├── 01-dna-organizacional
+    │   ├── 02-objetivos
+    │   ├── 03-orientacoes-estrategicas
+    │   ├── 04-fatores-criticos
+    │   └── 05-kpis
     └── dados/          (exportações e planilhas recebidas)
 ```
 

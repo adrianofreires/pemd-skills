@@ -103,4 +103,4 @@ Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), 
 
 Com isso, o Diagnóstico (Etapa 1) está concluído.
 
-**Próximo passo:** Etapa 2, Direcionamento Estratégico (ainda não criada).
+**Próximo passo:** `dna-organizacional`, que abre a Etapa 2 (Direcionamento Estratégico).

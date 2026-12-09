@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.12.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
+Versão 0.16.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) ainda não tem skills.
 
 Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
 
@@ -53,6 +53,11 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 | `/pemd:auditoria-social` | Levantar métricas das redes sociais e comparar |
 | `/pemd:analise-sentimento` | Analisar conversas, sentimento e escolher monitoramento |
 | `/pemd:swot` | Fechar o diagnóstico com SWOT, TOWS e matrizes |
+| `/pemd:dna-organizacional` | Abrir o direcionamento: objetivos da organização e perfil competitivo |
+| `/pemd:objetivos` | Escolher e escrever os objetivos do plano em formato SMART |
+| `/pemd:orientacoes-estrategicas` | Definir o caminho: crescimento, posicionamento e direcionador |
+| `/pemd:fatores-criticos` | Definir as condições para o plano dar certo |
+| `/pemd:kpis` | Escolher os indicadores a partir dos objetivos |
 
 Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente. **Não envie dados de clientes para este repositório.**
 
@@ -63,6 +68,7 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 | `skills/iniciar/` | Porta de entrada |
 | `etapa-0-setup/` | Skills do Setup |
 | `etapa-1-diagnostico/` | Skills do Diagnóstico |
+| `etapa-2-direcionamento/` | Skills do Direcionamento |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Créditos

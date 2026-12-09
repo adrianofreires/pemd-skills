@@ -455,3 +455,81 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Meta, mudança na atribuição por clique (2026) | `auditoria-midia-paga` | Consultada | Imprensa especializada, não a Meta |
 | Lei nº 15.211/2025, art. 22 | `auditoria-midia-paga` | Consultada | Texto no Planalto |
 
+## Capítulo 39
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Baker, 2003 | 39 | Conhecida, não conferida | Origem indicada pelo livro para a Matriz de Foco Competitivo |
+| Org DNA Profiler (Strategy&, PwC) | 39 | Consultada | Página da PwC por resumo automático; há versão nova de 2026. O questionário não foi respondido nem validado por nós |
+| Nota 104 | 39 | Consultada | O link do livro está quebrado. A [página da Strategy& Brasil](https://www.strategyand.pwc.com/br/pt/no-que-pensamos/ferramentas-interativas-gestao.html) lista duas ferramentas: Strategy Profiler (strategyandcoherence.com, que não abrimos porque o site recusa acesso automático) e DNA Organizacional (orgdna.com, quebrado; usamos a página global do Org DNA Profiler) |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Kirca, Jayachandran e Bearden, 2005 | 39 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.69.2.24.60761); só o resumo |
+
+## Capítulo 40
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| McDonald e Wilson, 2016 | 40 | Conhecida, não conferida | Base da relação entre resultado e planejamento |
+| Fifer, 2012 | 40 | Conhecida, não conferida | Três níveis de prioridade |
+| Sterne, 2010 | 40 | Conhecida, não conferida | Receita, custo e satisfação |
+| Miceli e Salvador, 2017 | 40 | Não verificada | Desdobramento dos objetivos financeiros |
+| Drucker, 1954 | 40 | Conhecida, não conferida | Gestão por objetivos |
+| Doran, 1981 (SMART) | 40 | Conhecida, não conferida | Original não lido. Fontes secundárias o atribuem a Doran sozinho (o livro cita três autores) e dão ao A o sentido de "atribuível" |
+| Nota 105 (Helen Edwards, 2015) | 40 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Srinivasan, Vanhuele e Pauwels, 2010 | 40 | Consultada | [DOI](https://doi.org/10.1509/jmkr.47.4.672); por resumo automático |
+| Seijts e Latham, 2005 | 40 | Consultada | [DOI](https://doi.org/10.5465/ame.2005.15841964); por resumo automático |
+| Binet e Field (IPA) | 40 | Não verificada | Conhecidos por imprensa especializada; relatório original não lido |
+| Lei nº 5.764/1971, art. 3º | 40 | Consultada | Texto no Planalto |
+
+## Capítulo 41
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Smith, 1956 | 41 | Conhecida, não conferida | Segmentação e diferenciação como alternativas |
+| Ansoff, 1957 | 41 | Conhecida, não conferida | Matriz de crescimento. Numa frase, o livro escreve "Diferenciação" onde a figura traz "Diversificação" |
+| Vargo e Lusch, 2010 | 41 | Conhecida, não conferida | Diferenciação por serviço |
+| Wiencek, 2014 | 41 | Não verificada | Retenção no site e arrecadação |
+| Sheth; Solomon | 41 | Conhecida, não conferida | Processo de decisão de compra, sem obra indicada |
+| Três Momentos Críticos (Nino Carvalho Consultoria, 2010) | 41 | Não verificada | Modelo do autor; não procuramos testes independentes |
+| Nota 106 | 41 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Riebe et al., 2014 | 41 | Consultada | [DOI](https://doi.org/10.1016/j.jbusres.2013.08.005); manuscrito dos autores, por resumo automático |
+| John et al., 2017 | 41 | Consultada | [DOI](https://doi.org/10.1509/jmr.14.0237); manuscrito dos autores, por resumo automático |
+| Reinartz e Kumar, 2000 | 41 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.64.4.17.18077); só o resumo |
+| Henard e Szymanski, 2001 | 41 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkr.38.3.362.18861); só o resumo |
+| Evanschitzky et al., 2012 | 41 | Citação confirmada | [DOI](https://doi.org/10.1111/j.1540-5885.2012.00964.x); só o resumo |
+
+## Capítulos 42 e 43 e Dica PEMD #12
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Maróstica e outros, 2021 | 42 | Não verificada | Fatores mal trabalhados como fraqueza |
+| Bryson, 2018 | 42 | Conhecida, não conferida | Fatores pela organização e pelos públicos |
+| Chaffey et al., 2019 | 42 | Conhecida, não conferida | Base do Quadro 45 |
+| Franke et al., 2015 | 42 | Não verificada | Base do Quadro 46 (setor público) |
+| Du e outros, 2015 | 42 | Não verificada | Influência de estrangeiros na adoção |
+| Lynn et al., 2002 | 42 | Não verificada | Quatro fatores do marketing online |
+| Notas 107 a 109 | 42 | Pendente | Conteúdo não recebido |
+| Gartner, artigo de Susan Moore | 43 | Pendente | Nota 110 não recebida. Origem dos "cinco a nove indicadores"; adiante o capítulo atribui o mesmo conselho à Forbes |
+| Gurumurthy e Schatsky (Deloitte) | 43 | Não verificada | Nota 111 não recebida. A figura mostra associação, não prova de causa |
+| Grove, 1983; Doerr; Wodtke | Dica #12 | Conhecida, não conferida | OKRs |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ng e Feldman, 2013 | 42 | Citação confirmada | [DOI](https://doi.org/10.1111/joop.12031); só o resumo |
+| Lei nº 9.029/1995, art. 1º | 42 | Consultada | Texto no Planalto |
