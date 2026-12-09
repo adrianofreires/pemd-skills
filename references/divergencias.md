@@ -168,6 +168,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** num painel de 900 adultos dos EUA, o clique em resultado tradicional ocorreu em 8% das visitas com resumo de IA e em 15% sem ele ([Pew Research, março de 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)). O Search Console tem um [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en) (cliques, impressões e CTR em AI Overviews e AI Mode, sem as consultas).
 - **Força:** moderada para o efeito nos cliques (observacional, só EUA); alta para a existência do relatório.
 - **Proposta:** acrescentar à `site-seo` um passo: ler esse relatório para o próprio site e testar um conjunto fixo de perguntas sobre a marca e a categoria no Google e em assistentes de IA, anotando data, quem é citado, com qual fonte e se há erro. As respostas variam, então é amostra, não ranking.
+- **Atualização (08/12/2026):** um experimento com sorteio nos EUA, preliminar e sem revisão por pares, confirmou a queda de cliques orgânicos onde o resumo de IA aparece (veja D48).
 - **Decisão:** adotada em 08/12/2026.
 
 ## D23. Leitura do Google Trends (cap. 35)
@@ -286,6 +287,115 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** escolher e formar a equipe por competência e disposição para aprender.
 - **Decisão:** não depende de escolha; já aplicada.
 
+## D38. Evitar ações de marketing em tempo real (cap. 45)
+
+- **Metodologia:** com base em recomendações atribuídas à HubSpot, estão entre as táticas a evitar: exigem muito esforço, têm impacto curto e raso e, na maioria das vezes, só desgastam equipe e marca.
+- **Outras fontes:** em cinco estudos (quase experimentos, experimentos e dados de arquivo), ações improvisadas em rede social aumentaram o compartilhamento e o valor das empresas quando juntavam humor com rapidez ou com surpresa; humor sozinho não teve efeito ([Borah et al., 2020](https://doi.org/10.1177/0022242919899383), lido na cópia do autor). No caso da Oreo, o efeito durou cerca de 10 horas. Ligar a mensagem a acontecimento imprevisível rendeu mais compartilhamento que a data já esperada ([Willemsen et al., 2018](https://doi.org/10.1080/02650487.2018.1485214), não lido na íntegra).
+- **Força:** média. Periódico principal da área e vários métodos, mas só no Twitter, sem medir vendas e sem testar acontecimentos negativos. O livro está certo sobre a curta duração.
+- **Proposta:** não fazer delas a base do plano, mas permitir como oportunidade, com regras: o assunto combina com a marca e não é tragédia nem tema sensível; há quem aprove em poucas horas; há teto de horas; o resultado é medido além das curtidas.
+- **Decisão:** adotada em 08/12/2026.
+
+## D39. Números de usuários das redes (cap. 44)
+
+- **Metodologia:** números de 2022 e projeções para 2025 por rede, no Brasil.
+- **Outras fontes:** o [Digital 2027: Brazil](https://datareportal.com/reports/digital-2027-brazil) (outubro de 2026) registra 154 milhões de identidades em redes sociais, que podem não ser pessoas únicas. Alcance de anúncio: YouTube 154 mi, TikTok 152 mi (18 anos ou mais), Instagram 144 mi, Facebook 106 mi, X 18,6 mi; LinkedIn 110 mi de cadastros. As medidas diferem das do livro e não se comparam diretamente. O Twitter hoje se chama X.
+- **Força:** dado mais recente de fonte citada pelo próprio capítulo.
+- **Proposta:** não fixar números nas skills; consultar fonte atual, com data.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D40. Taxa de abertura de e-mail como medida (cap. 46)
+
+- **Metodologia:** medir tudo, inclusive quem abriu e quando; o autor cita aberturas perto de 40% nos próprios envios.
+- **Outras fontes:** o Apple Mail, com a proteção de privacidade, [baixa o conteúdo em segundo plano](https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/) mesmo sem a pessoa abrir, o que registra aberturas que não aconteceram.
+- **Força:** documentação do fabricante.
+- **Proposta:** não usar abertura como meta nem como gatilho; medir cliques, conversões, descadastros e reclamações.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D41. Requisitos para os e-mails chegarem (cap. 46, Quadro 50)
+
+- **Metodologia:** e-mail é barato e fácil, e qualquer leitor tende a aceitar bem as peças. Requisitos de envio e descadastro não aparecem nas páginas recebidas.
+- **Outras fontes:** o [Gmail](https://support.google.com/a/answer/81126) exige autenticação do domínio, pede que o destinatário tenha aceitado receber e que não se comprem endereços; em grande volume, exige também DMARC e descadastro com um clique. Os leitores de e-mail não exibem o código do mesmo jeito (conhecimento técnico, sem fonte consultada).
+- **Força:** regra da plataforma.
+- **Proposta:** conferir autenticação, descadastro e reclamações antes de enviar em volume e testar a exibição.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D42. Primeiro contato sem pedido (cap. 46 e Dica PEMD #13)
+
+- **Metodologia:** o capítulo 46 trata envio sem permissão como spam; a Dica #13 diz que a primeira mensagem de uma empresa é prospecção legítima mesmo sem pedido.
+- **Outras fontes:** a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) admite o legítimo interesse (art. 7º, IX), inclusive para promover as atividades da organização (art. 10, I), com dados estritamente necessários e transparência. Os canais têm regras próprias, que não são a lei.
+- **Força:** lei.
+- **Proposta:** seguir a LGPD e informar à parte as regras de cada canal.
+- **Decisão:** adotada em 08/12/2026, por escolha do dono do projeto: sem restrição além da lei.
+
+## D43. Quem autoriza promoções e concursos (cap. 47)
+
+- **Metodologia:** no Brasil, o Ministério da Economia regulamenta e valida concursos na internet.
+- **Outras fontes:** a autorização de promoção comercial cabe hoje à [Secretaria de Prêmios e Apostas do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/promocao-comercial/promocao-comercial), com base na Lei 5.768/1971, em qualquer meio.
+- **Força:** órgão oficial.
+- **Proposta:** usar o órgão atual e conferir a regra vigente antes de cada promoção.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D44. Como escolher influenciadores (Dica PEMD #15)
+
+- **Metodologia:** o que define a influência é o engajamento, não o número de seguidores.
+- **Outras fontes:** em 802 campanhas no Instagram, o engajamento com o conteúdo patrocinado subiu e depois caiu conforme os seguidores cresciam, com virada acima de 1 milhão ([Wies, Bleier e Edeling, 2023](https://doi.org/10.1177/00222429221125131)); vendas não foram medidas. Em vendas diretas ao consumidor, com 2.808 publicações pagas de uma marca europeia de moda e três testes de campo, perfis menores renderam mais por seguidor e por valor investido ([Beichert e outros, 2024](https://doi.org/10.1177/00222429231217471)). O engajamento anterior explica só parte da diferença: o número de seguidores continuou pesando. Em valores absolutos, cada perfil grande vendeu cerca de 6 vezes mais, a um custo cerca de 18 vezes maior.
+- **Limites:** "menor" é relativo (média de 5 mil contra 161 mil seguidores); na base principal, custo e alcance foram estimados; o custo de administrar muitos perfis não entrou na conta; para tornar a marca conhecida, os autores admitem que perfis grandes provavelmente ainda fazem sentido.
+- **Força:** estudos revisados por pares, sobre publicações pagas, não sobre eventos nem imprensa.
+- **Proposta:** escolher pelo objetivo, depois da aderência ao público. Para alcance, olhar seguidores e engajamento. Para venda, começar por perfis menores, testar com cupom ou link e comparar o custo por venda, incluindo as horas da equipe.
+- **Decisão:** adotada em 08/12/2026.
+
+## D45. O fim do press release (cap. 48)
+
+- **Metodologia:** apoiada em David Meerman Scott, jornalistas e outros produtores de conteúdo rejeitam cada vez mais o release tradicional e migram para formatos ligados a ferramentas como Google News e Twitter.
+- **Outras fontes:** em 2026, 66% de cerca de 1.900 jornalistas disseram usar material de relações públicas, como releases, sugestões de pauta e kits, para ter ideias; 72% disseram que menos de um quarto das sugestões é relevante ([Cision, 2026](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/)).
+- **Força:** pesquisa de mercado internacional, de empresa que vende distribuição de releases; não é específica do Brasil.
+- **Proposta:** manter o release como material-base na sala de imprensa e enviar a quem cobre o assunto, com mensagem própria.
+- **Decisão:** adotada em 08/12/2026.
+
+## D46. Seleção por jogos (cap. 50 e Dica PEMD #16)
+
+- **Metodologia:** a gamificação ganhou força porque os processos tradicionais de avaliação ficaram obsoletos; um desafio em formato de jogo é apresentado como caso de sucesso na seleção.
+- **Outras fontes:** uma revisão de 34 estudos concluiu que avaliações em forma de jogo não oferecem vantagem suficiente para serem recomendadas no lugar dos métodos convencionais, embora a reação dos candidatos tenda a ser um pouco melhor ([Ramos-Villagrasa e outros, 2022](https://doi.org/10.3389/fpsyg.2022.952002)). Numa meta-análise de métodos de seleção, a entrevista estruturada ficou em primeiro lugar na previsão do desempenho ([Sackett e outros, 2022](https://doi.org/10.1037/apl0000994), não lido na íntegra).
+- **Força:** revisão sistemática e meta-análise; os estudos sobre jogos são poucos e muitos com estudantes. O caso do livro mostra inscritos, não a qualidade das contratações.
+- **Proposta:** usar jogos para atrair e mostrar o trabalho, e decidir a contratação por critérios do cargo, com entrevista estruturada e amostra de trabalho.
+- **Decisão:** adotada em 08/12/2026.
+
+## D47. Mais landing pages, mais leads (cap. 52, Quadro 55)
+
+- **Metodologia:** com apoio em pesquisa da HubSpot, passar de 10 para 15 páginas, com pequenas variações, pode aumentar os leads em 55%.
+- **Outras fontes:** o [texto da HubSpot](https://blog.hubspot.com/marketing/screw-up-landing-page-list) compara empresas com quantidades diferentes de páginas; ele mesmo informa que de 1 a 5 para 6 a 10 a maioria não teve aumento. O Google trata páginas quase iguais feitas para a busca como [spam](https://developers.google.com/search/docs/essentials/spam-policies).
+- **Força:** comparação entre empresas feita por quem vende a ferramenta, não experimento: quem tem mais páginas pode ter mais verba, equipe e visitas.
+- **Proposta:** criar uma página quando houver oferta, público ou origem de visita que peça outra mensagem, medir cada uma e não usar 55% como promessa.
+- **Decisão:** adotada em 08/12/2026.
+
+## D48. SEO antes dos anúncios quando a verba é curta (Dica PEMD #17)
+
+- **Metodologia:** com verba muito limitada, o SEO deve ter prioridade sobre links patrocinados e outras formas de publicidade paga.
+- **Outras fontes:**
+  - O [Google informa](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) que mudanças podem levar de horas a vários meses para fazer efeito.
+  - Num experimento com sorteio, 1.065 pessoas nos EUA, no computador: onde o resumo de IA aparecia, os cliques em resultados orgânicos caíram cerca de 38%, e os cliques em anúncios quase não mudaram ([Agarwal e Sen, 2026](https://www.tse-fr.eu/sites/default/files/TSE/documents/sem2026/eco_platforms/agarwal_google_search_aio.pdf), versão preliminar sem revisão por pares).
+  - Em experimentos no eBay, anúncios no nome da própria marca não mostraram ganho de curto prazo; nos demais termos, influenciaram quem era novo ou comprava pouco, com retorno médio negativo ([Blake e outros, 2015](https://doi.org/10.3982/ECTA12423), não lido na íntegra).
+  - Resultados orgânicos e anúncios da mesma empresa podem se reforçar ([Yang e Ghose, 2010](https://doi.org/10.1287/mksc.1090.0552), não lido na íntegra).
+- **Força:** nada disso compara, para uma empresa pequena, o retorno de SEO e de anúncios com a mesma verba. Por isso a regra é decidir pelo prazo e medir.
+- **Proposta:** manter o básico de SEO sempre; escolher o restante pelo prazo do objetivo. Se é preciso vender em poucos meses ou o site é novo, testar anúncios em pequena escala, com conversão medida, enquanto o SEO amadurece.
+- **Decisão:** adotada em 08/12/2026.
+
+## D49. A maioria das decisões é inconsciente (Dica PEMD #18)
+
+- **Metodologia:** a maior parte das decisões é tomada pelo cérebro sem passar pela consciência, e a sensação de escolha racional vem depois.
+- **Outras fontes:** uma revisão crítica de três linhas de pesquisa sobre decisão, além de estudos de pré-ativação (priming), concluiu haver pouca evidência convincente de influências inconscientes e que, se existem, têm efeito limitado ([Newell e Shanks, 2014](https://doi.org/10.1017/S0140525X12003214)).
+- **Força:** artigo em periódico revisado por pares, seguido de comentários, vários deles discordando. Os autores dizem que a revisão é seletiva; trata de experimentos de laboratório, não de compras reais. É um debate em aberto.
+- **Proposta:** não apresentar "a maioria das decisões é inconsciente" como fato nem como argumento de venda; confirmar o comportamento do cliente com pesquisa, dados e testes.
+- **Decisão:** adotada em 08/12/2026.
+
+## D50. Ética do neuromarketing a cargo de quem pesquisa (Dica PEMD #18)
+
+- **Metodologia:** a ética está no uso e na aplicação; se o pesquisador for ético, a pesquisa será.
+- **Outras fontes:** dado biométrico ou de saúde ligado a uma pessoa é sensível e tem hipóteses de tratamento próprias ([LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, II, e 11).
+- **Força:** lei.
+- **Proposta:** além da conduta de quem pesquisa, cumprir a LGPD para dados sensíveis.
+- **Decisão:** não depende de escolha; já aplicada.
+
 ---
 
-Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog). Confira um número no original antes de reutilizá-lo.
+Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

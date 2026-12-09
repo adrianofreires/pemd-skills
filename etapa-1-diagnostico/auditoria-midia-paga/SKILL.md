@@ -15,7 +15,7 @@ O PEMD permite incluir uma auditoria além das previstas quando ela é vital par
 - Nunca anunciou, mas pretende: só a medição (seção 2) e os concorrentes (seção 4).
 - Não anuncia nem pretende: registre o motivo e siga para a próxima.
 
-**Esta auditoria só lê.** Não altere campanhas, verbas, lances nem públicos. Não peça senhas: peça exportações ou que o usuário conceda acesso de leitura pela própria plataforma. É diagnóstico: montar e otimizar campanhas fica para o Plano Tático.
+**Esta auditoria só lê.** Não altere campanhas, verbas, lances nem públicos. Não peça senhas: peça exportações ou que o usuário conceda acesso de leitura pela própria plataforma. É diagnóstico: montar e otimizar campanhas fica para o Plano Tático, em `taticas-midia-paga`.
 
 ## 1. Peça os dados
 

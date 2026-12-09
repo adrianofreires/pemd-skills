@@ -533,3 +533,172 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Ng e Feldman, 2013 | 42 | Citação confirmada | [DOI](https://doi.org/10.1111/joop.12031); só o resumo |
 | Lei nº 9.029/1995, art. 1º | 42 | Consultada | Texto no Planalto |
+
+## Capítulos 44 e 45
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Statista | 44 | Pendente | Nota 112 não recebida. Números de 2022 e projeções para 2025 |
+| DataReportal | 44 | Consultada | Nota 113 não recebida; consultada a edição atual (ver D39) |
+| Solomon, 2020 | 44 | Conhecida, não conferida | Efeito das cores na decisão |
+| HubSpot, táticas a evitar | 45 | Não verificada | Sem título nem link nas páginas |
+| Redes mais usadas pelas empresas no Brasil | 45 | Pendente | Nota 114 não recebida |
+| Mergel e Greeves, 2012 | 45 | Conhecida, não conferida | Redes sociais no setor público |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Borah et al., 2020 | 45 | Consultada | [DOI](https://doi.org/10.1177/0022242919899383); cópia do autor no White Rose |
+| Willemsen et al., 2018 | 45 | Citação confirmada | [DOI](https://doi.org/10.1080/02650487.2018.1485214); só o resumo |
+
+## Capítulo 46 e Dica PEMD #13
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Solomon, 2020 | 46 | Conhecida, não conferida | Consumidor ativo na era digital |
+| Nota 115 | 46 | Pendente | Retenção mais rentável que atração (ver D33) |
+| Chaffey (Smart Insights) | 46 | Não verificada | Tipos de campanha de e-mail; sem título nas páginas |
+| Rez, 2018 | 46 | Conhecida, não conferida | Sequências de conversão |
+| Notas 116 e 117 | 46 | Pendente | Teaser e call to action |
+| Kaushik | 46 | Não verificada | Três cuidados com métricas de e-mail |
+| Tempo diário do brasileiro nas redes | 46 | Não verificada | Quadro 50, sem fonte nas páginas |
+| Ferramentas de e-mail citadas | 46 | Não verificada | Opinião do autor; a skill escolhe por critérios |
+| Perongini, Dica #13 | Dica #13 | Não verificada | Histórico e números de spam, sem fonte nas páginas |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gmail, diretrizes para remetentes | 46 | Consultada | [Página](https://support.google.com/a/answer/81126) |
+| Apple, Mail Privacy Protection | 46 | Consultada | Só o trecho exibido na busca |
+
+## Capítulo 47 e Dica PEMD #14
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Zeithaml e outros, 2017 | 47 | Conhecida, não conferida | Tour virtual como evidência tangível |
+| Nota 118 | 47 | Pendente | Diretrizes legais de promoções (ver D43) |
+| Marcos Facó | 47 | Não verificada | Metáfora sobre comprar público |
+| Burger King Noruega, notas 119 e 120 | 47 | Pendente | Números do caso não conferidos |
+| Spector, 2000 | 47 | Conhecida, não conferida | Get Big Fast, Amazon |
+| Nota 121 | 47 | Pendente | Tour virtual da Renner |
+| Porsche, 2016, e Clínica Mayo, 2022 | 47 | Não verificada | Hologramas e realidade virtual |
+| Cesário, Dica #14 | Dica #14 | Não verificada | Storytelling; texto de opinião, sem fontes nas páginas |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| LGPD, arts. 5º, 7º a 11, 14 e 18 | 46, 47 | Consultada | Texto no Planalto |
+| ANPD, guia de legítimo interesse, 2024 | 46, 47 | Consultada | Lido em [cópia do TCE-PB](https://tce.pb.gov.br/wp-content/uploads/2025/03/guia_legitimo_interesse.pdf) |
+| Política de mensagens do WhatsApp Business | 47 | Consultada | Só trechos exibidos na busca |
+| Ministério da Fazenda, promoção comercial | 47 | Consultada | Só trechos exibidos na busca; exceção cultural vista em fontes secundárias |
+| Código de Defesa do Consumidor, art. 36 | Dica #14 | Conhecida, não conferida | Identificação da publicidade |
+
+## Capítulo 48 e Dica PEMD #15
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Solomon, 2020 | 48 | Conhecida, não conferida | Consumidores envolvidos como fonte de percepções |
+| Scott, The New Rules of Marketing and PR | 48 | Conhecida, não conferida | Releases e busca (ver D45) |
+| Oliva, 2007 e 2008 | 48 | Não verificada | Salas de imprensa no Brasil |
+| Carvalho e Duarte, 2017 | 48 | Não verificada | Salas de imprensa nas 500 maiores da América Latina |
+| Jakob Nielsen, estudos sobre imprensa e sites | 48 | Conhecida, não conferida | Motivos de visita de jornalistas |
+| Nota 122 | 48 | Pendente | Lei de Acesso à Informação |
+| Jenkins, Cultura da Convergência | 48 | Conhecida, não conferida | Citado em relato de evento |
+| Bravo, Dica #15 | Dica #15 | Não verificada | Texto de opinião, sem fontes nas páginas |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Wies, Bleier e Edeling, 2023 | Dica #15 | Consultada | Cópia da KU Leuven |
+| Beichert e outros, 2024 | Dica #15 | Consultada | PDF enviado pelo dono do projeto (texto principal) |
+| Cision, State of the Media, 2026 | 48 | Consultada | Só trechos exibidos na busca |
+| Guia do CONAR para influenciadores, 2026 | 48, Dica #15 | Não verificada | O site recusou o acesso ao PDF; usados resumos de terceiros, como [este](https://smabr.com/conar-emite-novo-guia-para-influenciadores-digitais/) |
+
+## Capítulos 49 e 50 e Dica PEMD #16
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Zeithaml e outros, 2017, Triângulo de Serviços | 49 | Conhecida, não conferida | Marketing externo, interativo e interno |
+| Chamusca | 49 | Não verificada | Público interno multiplica o discurso |
+| Embrapa, 2012, e Tigre, 2017, notas 123 e 124 | 49 | Pendente | Políticas de mídias sociais |
+| Manuais de IBM, Intel e SAP, nota 125 | 49 | Não verificada | O título do quadro cita BBC, mas o conteúdo traz SAP |
+| Vídeos de diretrizes, nota 126 | 49 | Pendente | Vale e governo de Victoria |
+| Rodrigues, 2014 | 49 | Não verificada | Intranet |
+| Gallup, 2020, nota 127 | 49 | Não verificada | Número de engajamento não usado nas skills |
+| Notas 128 a 130 | 50 | Pendente | Magalu, LinkedIn e Amazon; o caso do LinkedIn é de março de 2022, e o livro indica 2021 |
+| Hannah, 1943; Gummesson, 2009; Strack e outros, 2017; Hiller, 2019; Kotler e Keller, 2019 | 50 | Não verificada | Importância do público interno |
+| Mordor Intelligence, nota 131; Newzoo; Huizinga | Dica #16 | Pendente | Mercado de jogos |
+| Miceli, Dica #16 | Dica #16 | Não verificada | Caso Accenture |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ramos-Villagrasa e outros, 2022 | Dica #16 | Consultada | PubMed Central |
+| Sackett e outros, 2022 | Dica #16 | Citação confirmada | Só o resumo |
+| LGPD, art. 20 | 50 | Consultada | Texto no Planalto |
+| MPT, nota técnica GT de Raça 001/2018 | 50 | Consultada | Só trechos exibidos na busca |
+| Lei 12.288/2010, art. 39 | 50 | Consultada | Só trechos exibidos na busca |
+| Leis 8.213/1991, art. 93; 9.029/1995; 13.146/2015 | 50 | Conhecida, não conferida | Percentuais da cota citados de memória |
+
+## Capítulos 51 e 52 e Dica PEMD #17
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Sterne, 2010 | 51 | Não verificada | Ouvir antes de responder |
+| Depoimento de executivo do Marriott | 51 | Não verificada | Relato do autor |
+| Matriz de Avaliação do Portfólio de Canais | 51 | Da própria metodologia | |
+| Diretrizes da HubSpot, CXL, Rez, Renaux e Politi | 52 | Não verificada | Fontes do quadro de pontos do site |
+| Krug, nota 132 | 52 | Pendente | "Não me faça pensar" |
+| Notas 133 a 138 | 52 | Pendente | Blogs e e-book do autor |
+| Rodrigues, 2014; Medeiros e outros, 2014; Rez, 2018 | 52 | Não verificada | Blogs e landing pages |
+| Pesquisa HubSpot sobre quantidade de landing pages | 52 | Consultada | Texto no blog da HubSpot, trechos |
+| Casos próprios do autor (cor de botão, ligação em até 60 minutos) | 52 | Não verificada | Sem dados do teste |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Oldroyd, McElheran e Elkington, 2011, Harvard Business Review | 52 | Citação confirmada | Resumos de terceiros |
+| Google, políticas de spam e guia inicial de SEO | 52, Dica #17 | Consultada | |
+| Pew Research Center, 2025 | Dica #17 | Consultada | Trechos exibidos na busca |
+| Microsoft Clarity, exigência de consentimento | Dica #17 | Consultada | Páginas de terceiros |
+| Adobe XD em modo de manutenção | Dica #17 | Consultada | The Register, 2024, e páginas de terceiros |
+| Agarwal e Sen, 2026 | Dica #17 | Consultada | Versão preliminar no site da Toulouse School of Economics |
+| Blake, Nosko e Tadelis, 2015 | Dica #17 | Citação confirmada | Só resumos |
+| Yang e Ghose, 2010 | Dica #17 | Citação confirmada | Só resumos |
+
+## Capítulo 53, Reflexões e Perspectivas e Dica PEMD #18
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Sterne, 2010 | 53 | Não verificada | Relevância leva as pessoas a ouvir e repassar |
+| Nota 140: [Sarma, 2022](https://mittechreview.com.br/o-alarde-sobre-a-computacao-quantica-e-um-problema/) | Reflexões | Consultada | Texto de opinião de um físico; o livro o resume corretamente |
+| Nota 141: [Lisboa, 2022](https://canaltech.com.br/rv-ra/nem-funcionarios-usam-o-metaverso-da-meta-afirma-documento-vazado-227010/) | Reflexões | Consultada | Diz que a equipe usava pouco, por hábito e falhas; "recusar-se" é mais forte que a fonte |
+| Nota 142, pelo assunto: [g1/France Presse, 2023](https://g1.globo.com/tecnologia/noticia/2023/03/29/musk-e-centenas-de-especialistas-pedem-pausa-no-avanco-de-sistemas-com-inteligencia-artificial.ghtml) | Reflexões | Consultada | Cita Musk, não Gates nem Harari. Harari [assinou a carta](https://siliconangle.com/2023/03/29/tech-executives-researchers-others-call-pause-cutting-edge-ai-model-development/); Gates [rejeitou a pausa](https://fortune.com/2023/04/05/bill-gates-microsoft-questions-elon-musk-plan-for-a-i-development-ban/), mas assinou depois [a declaração sobre risco de extinção](https://safe.ai/work/statement-on-ai-risk) |
+| Nota 145, pelo assunto: [Gualda, 2015](https://www.administradores.com.br/artigos/confira-5-tendencias-de-marketing-digital-para-2015) | Reflexões | Consultada | Mostra micro-vídeos como tendência para 2015; sozinha não mostra repetição ano a ano |
+| Notas 139, 143 e 144 | Reflexões | Pendente | Não recebidas |
+| Kotler sobre Marketing Digital e Neuromarketing | Reflexões | Não verificada | Entrevista sem fonte nas páginas recebidas |
+| Smidts, 2002 | Dica #18 | Não verificada | Origem do termo |
+| Zaltman | Dica #18 | Consultada | O texto o chama de médico; [a Harvard Business School](https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6579) registra doutorado em sociologia |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Newell e Shanks, 2014 | Dica #18 | Consultada | Primeira parte do arquivo, em resumo automático |
+| Troll e outros, 2024 | Dica #18 | Citação confirmada | Só resumos; apoia o preço terminado em 99, com efeito pequeno |
+| Venkatraman e outros, 2015 | Dica #18 | Citação confirmada | Só resumos de terceiros |
+| LGPD, arts. 5º, II, e 11 | Dica #18 | Consultada | Legítimo interesse não está no art. 11 |
+
+## Complementos para a Etapa 3 (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), Apache 2.0, versão de 08/12/2026 (65fdb89) | Mídia paga, crise, medição, regra de teste, registro de promessas | Consultada em parte | Ideias reescritas; nenhum texto ou código copiado |
+| [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 36 e 38 | Registro de promessas | Consultada | Guarda das provas e ônus da prova |
+| [Resolução CD/ANPD nº 15/2024](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024) | Crise | Citação por fontes secundárias | Prazo de 3 dias úteis, em dobro para pequeno porte; texto oficial não aberto |

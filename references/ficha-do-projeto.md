@@ -51,6 +51,16 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | orientacoes-estrategicas | não iniciada | | |
 | fatores-criticos | não iniciada | | |
 | kpis | não iniciada | | |
+| plano-tatico | não iniciada | | |
+| taticas-cliente | não iniciada | | |
+| taticas-prospects | não iniciada | | |
+| taticas-imprensa-influenciadores | não iniciada | | |
+| taticas-colaboradores | não iniciada | | |
+| taticas-talentos | não iniciada | | |
+| taticas-site | não iniciada | | |
+| taticas-redes-sociais | não iniciada | | |
+| taticas-midia-paga | não iniciada | | |
+| acompanhamento | não iniciada | | |
 
 ## Decisões
 
