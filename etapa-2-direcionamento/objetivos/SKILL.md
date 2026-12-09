@@ -21,7 +21,7 @@ Aqui não se criam objetivos novos para o digital. Escolhem-se, entre os objetiv
 | Histórico de 12 meses ou mais dos mesmos números | Tendência e sazonalidade | Recomendado |
 | Orçamento e equipe disponíveis | Testar se é realista | Recomendado |
 
-Sem os objetivos da organização, volte à skill `dna-organizacional`. Sem um número de partida, não invente a meta: escreva `a definir após medir`, com quem mede e até quando, e mantenha o objetivo como rascunho.
+Sem os objetivos da organização, volte à skill `dna-organizacional`. Sem um número de partida ou em canal novo, não invente a meta: use um objetivo de aprendizado (seção 5).
 
 ## 2. Situe a organização
 
@@ -48,6 +48,8 @@ O livro usa a ordem de Bob Fifer (2012):
 2. O que não aumenta o resultado diretamente, mas é necessário para o plano funcionar.
 3. O resto, só se sobrar tempo, dinheiro e equipe.
 
+*Ajuste de fora do PEMD:* quando a marca pesar na escolha de compra, mantenha pelo menos um objetivo de marca (ser conhecida, considerada ou preferida por um público definido), com prazo mais longo, ao lado dos de receita e custo. Ele não espera os outros níveis se esgotarem. Medidas assim ajudam a prever vendas ([Srinivasan, Vanhuele e Pauwels, 2010](https://doi.org/10.1509/jmkr.47.4.672)). Seguidores e curtidas continuam fora, e não há percentual fixo de verba.
+
 ## 5. Escreva em formato SMART
 
 | Letra | Pergunta |
@@ -65,6 +67,15 @@ Exemplo ilustrativo: "Aumentar a receita da linha de cursos presenciais de R$ 20
 - Indicador, linha de base, meta e prazo vão em campos separados.
 - Objetivo de reputação também precisa de medida: diga quem avalia, o que se mede e como. "Ser referência" sozinho não basta.
 - *Complemento de fora do PEMD:* dê um responsável a cada objetivo. Na formulação original do SMART, de George Doran (1981), a letra A indicava justamente a quem atribuir o objetivo.
+
+### Objetivo de aprendizado
+
+*Ajuste de fora do PEMD.* Sem linha de base, em canal novo ou quando o que funcionava parou de funcionar, aceite no primeiro ciclo um objetivo de aprendizado: específico, com prazo e ligado a um objetivo da organização ([Seijts e Latham, 2005](https://doi.org/10.5465/ame.2005.15841964)).
+
+Exemplo: "Até março de 2027, saber quanto custa uma venda pelo digital e quais ofertas vendem."
+
+- Diga o que precisa ser descoberto, como se saberá que foi, quem faz e em que data vira meta numérica.
+- Onde a tarefa já é conhecida e há número de partida, use a meta numérica.
 
 ## 6. Teste cada objetivo
 
@@ -97,8 +108,9 @@ Numere como O1, O2, e diga em "Ligado a" qual OG cada um atende e a qual públic
 ## 9. Pronto para avançar quando
 
 - Cada objetivo está ligado a um objetivo da organização.
-- Cada um tem indicador, meta e prazo, ou a lacuna tem responsável e data.
+- Cada um tem indicador, meta e prazo, ou é um objetivo de aprendizado com data para virar meta, ou a lacuna tem responsável e data.
+- Se a marca pesa na compra, há pelo menos um objetivo de marca, ou o motivo para não ter está registrado.
 - Nenhum descreve canal ou ação.
 - Quem decide aprovou.
 
-**Próximo passo:** definir as orientações estratégicas (skill ainda não criada).
+**Próximo passo:** definir o caminho com a skill `orientacoes-estrategicas`.

@@ -236,7 +236,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 62 marcas de quatro categorias de consumo na França (1999 a 2006), lembrança de propaganda, consideração e gosto pela marca, próprios e dos concorrentes, explicaram 16,3% da variação das vendas, além do que o composto de marketing explicava, e levaram cerca de dois meses até o efeito máximo ([Srinivasan, Vanhuele e Pauwels, 2010](https://doi.org/10.1509/jmkr.47.4.672)). Binet e Field, com casos inscritos em premiações da IPA, defendem investir em marca e em venda ao mesmo tempo; essa base é criticada por não representar o mercado.
 - **Força:** razoável para dizer que medidas de marca ajudam a prever vendas (consumo massivo, um país, sem testar a divisão de verba); fraca para qualquer proporção fixa, como 60/40.
 - **Proposta:** quando a marca pesar na escolha de compra, manter pelo menos um objetivo de marca (ser conhecida, considerada ou preferida por um público definido), com prazo mais longo, ao lado dos de receita e custo. Seguidores e curtidas continuam fora. Sem percentual de verba.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D32. Todo objetivo com número fechado (cap. 40)
 
@@ -244,7 +244,39 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** metas específicas e difíceis funcionam bem quando se sabe fazer a tarefa. Quando é preciso aprender (tarefa nova, estratégia que parou de funcionar), uma meta de aprendizado se saiu melhor: numa simulação de negócios, quem recebeu a meta de achar e aplicar estratégias alcançou quase o dobro da participação de mercado de quem recebeu um número, e este não superou o "faça o seu melhor" ([Seijts e Latham, 2005](https://doi.org/10.5465/ame.2005.15841964)).
 - **Força:** experimentos com indivíduos e simulações; sem teste em planos de marketing.
 - **Proposta:** sem linha de base ou em canal novo, aceitar no primeiro ciclo um objetivo de aprendizado, específico e com prazo (exemplo: até março, saber quanto custa uma venda pelo digital e quais ofertas vendem), convertido em meta numérica depois. Nos demais casos, SMART como no livro.
+- **Decisão:** adotada em 08/12/2026.
+
+## D33. Reter é sempre melhor que atrair (cap. 41)
+
+- **Metodologia:** manter clientes é sempre mais rentável e menos custoso que conquistar novos.
+- **Outras fontes:** em bancos e em prescrições de antidepressivos, marcas cresceram ou encolheram mais pelo ganho de clientes fora do esperado do que pela perda; uma simulação de lucro foi na mesma direção ([Riebe et al., 2014](https://doi.org/10.1016/j.jbusres.2013.08.005)). Os autores não mediram o custo de conquistar e não afirmam causa. Fora de contratos, cliente antigo não é necessariamente lucrativo ([Reinartz e Kumar, 2000](https://doi.org/10.1509/jmkg.64.4.17.18077), não lido na íntegra).
+- **Força:** boa contra o "sempre"; não prova que atrair seja sempre melhor.
+- **Proposta:** não presumir. Dividir o peso entre atrair e reter com os dados do cliente (custo de aquisição, margem, recompra e perda), sem esquecer que crescer costuma pedir clientes novos.
 - **Decisão:** pendente.
+
+## D34. Curtidas como ação de retenção (cap. 41)
+
+- **Metodologia:** entre os exemplos de engajamento e retenção está aumentar as curtidas de uma publicação.
+- **Outras fontes:** em experimentos com marcas de consumo no Facebook, curtir a marca não mudou atitude nem compra: quem curte já gostava dela. A propaganda teve efeito onde a curtida não teve ([John et al., 2017](https://doi.org/10.1509/jmr.14.0237)).
+- **Força:** boa para o ato de curtir uma marca; só Facebook, quatro marcas e efeitos medidos em dias.
+- **Proposta:** curtida e seguidor não contam como retenção. Medir por comportamento: retorno, recompra e permanência.
+- **Decisão:** pendente.
+
+## D35. Diferenciação pelo produto perdendo validade (cap. 41)
+
+- **Metodologia:** com apoio em Vargo e Lusch (2010), produto é fácil de copiar e a diferenciação passa ao serviço.
+- **Outras fontes:** numa metanálise, a vantagem do produto esteve entre os fatores de maior peso no desempenho de produtos novos ([Henard e Szymanski, 2001](https://doi.org/10.1509/jmkr.38.3.362.18861), não lido na íntegra). A atualização, com estudos de 1999 a 2011, achou efeitos em geral menores e em queda ([Evanschitzky et al., 2012](https://doi.org/10.1111/j.1540-5885.2012.00964.x), não lido na íntegra), o que dá parte de razão ao livro.
+- **Força:** moderada; trata de lançamentos.
+- **Proposta:** avaliar diferenciação no produto e no serviço, exigindo evidência de que o cliente percebe e valoriza; não descartar o produto de antemão.
+- **Decisão:** pendente.
+
+## D36. Dados demográficos de quem reclama (cap. 41)
+
+- **Metodologia:** no exemplo da reclamação em rede social, coletar também os dados demográficos da pessoa para a inteligência da empresa.
+- **Outras fontes:** a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), art. 6º, III, limita o tratamento ao mínimo necessário para a finalidade.
+- **Força:** lei.
+- **Proposta:** registrar o necessário para resolver e aprender com o caso.
+- **Decisão:** não depende de escolha; já aplicada.
 
 ---
 

@@ -78,7 +78,8 @@ PEMD/
     │   └── 10-swot
     ├── 2-direcionamento/
     │   ├── 01-dna-organizacional
-    │   └── 02-objetivos
+    │   ├── 02-objetivos
+    │   └── 03-orientacoes-estrategicas
     └── dados/          (exportações e planilhas recebidas)
 ```
 

@@ -489,3 +489,25 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Seijts e Latham, 2005 | 40 | Consultada | [DOI](https://doi.org/10.5465/ame.2005.15841964); por resumo automático |
 | Binet e Field (IPA) | 40 | Não verificada | Conhecidos por imprensa especializada; relatório original não lido |
 | Lei nº 5.764/1971, art. 3º | 40 | Consultada | Texto no Planalto |
+
+## Capítulo 41
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Smith, 1956 | 41 | Conhecida, não conferida | Segmentação e diferenciação como alternativas |
+| Ansoff, 1957 | 41 | Conhecida, não conferida | Matriz de crescimento. Numa frase, o livro escreve "Diferenciação" onde a figura traz "Diversificação" |
+| Vargo e Lusch, 2010 | 41 | Conhecida, não conferida | Diferenciação por serviço |
+| Wiencek, 2014 | 41 | Não verificada | Retenção no site e arrecadação |
+| Sheth; Solomon | 41 | Conhecida, não conferida | Processo de decisão de compra, sem obra indicada |
+| Três Momentos Críticos (Nino Carvalho Consultoria, 2010) | 41 | Não verificada | Modelo do autor; não procuramos testes independentes |
+| Nota 106 | 41 | Pendente | Conteúdo não recebido |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Riebe et al., 2014 | 41 | Consultada | [DOI](https://doi.org/10.1016/j.jbusres.2013.08.005); manuscrito dos autores, por resumo automático |
+| John et al., 2017 | 41 | Consultada | [DOI](https://doi.org/10.1509/jmr.14.0237); manuscrito dos autores, por resumo automático |
+| Reinartz e Kumar, 2000 | 41 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.64.4.17.18077); só o resumo |
+| Henard e Szymanski, 2001 | 41 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkr.38.3.362.18861); só o resumo |
+| Evanschitzky et al., 2012 | 41 | Citação confirmada | [DOI](https://doi.org/10.1111/j.1540-5885.2012.00964.x); só o resumo |
