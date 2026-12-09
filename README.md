@@ -61,6 +61,7 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 | `/pemd:plano-tatico` | Abrir o plano tático: foco, Matriz de Canal x Público e ações |
 | `/pemd:taticas-cliente` | Planejar ações para clientes atuais: área exclusiva e e-mail |
 | `/pemd:taticas-prospects` | Atrair e converter potenciais clientes |
+| `/pemd:taticas-revendedores` | Planejar a rede de revendas e distribuidores: programa, comunicação, ponto de venda, incentivos e leads |
 | `/pemd:taticas-imprensa-influenciadores` | Planejar imprensa, influenciadores e eventos |
 | `/pemd:taticas-colaboradores` | Planejar comunicação e marketing interno |
 | `/pemd:taticas-talentos` | Atrair candidatos e planejar a marca empregadora |
@@ -96,3 +97,4 @@ A viabilidade econômica e financeira parte de Mitsuru Higuchi Yanaze, *Gestão 
 - [Modelo da ficha do projeto](references/ficha-do-projeto.md)
 - [Controle de referências](references/referencias.md)
 - [Divergências com outras fontes](references/divergencias.md)
+- [Pesquisa com clientes e públicos](references/pesquisa.md)

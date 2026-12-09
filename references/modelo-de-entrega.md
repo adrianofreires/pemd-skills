@@ -86,14 +86,15 @@ PEMD/
     │   ├── 01-plano-tatico
     │   ├── 02-taticas-cliente
     │   ├── 03-taticas-prospects
-    │   ├── 04-taticas-imprensa-influenciadores
-    │   ├── 05-taticas-colaboradores
-    │   ├── 06-taticas-talentos
-    │   ├── 07-taticas-site
-    │   ├── 08-taticas-redes-sociais
-    │   ├── 09-taticas-midia-paga
-    │   ├── 10-viabilidade
-    │   └── 11-acompanhamento
+    │   ├── 04-taticas-revendedores
+    │   ├── 05-taticas-imprensa-influenciadores
+    │   ├── 06-taticas-colaboradores
+    │   ├── 07-taticas-talentos
+    │   ├── 08-taticas-site
+    │   ├── 09-taticas-redes-sociais
+    │   ├── 10-taticas-midia-paga
+    │   ├── 11-viabilidade
+    │   └── 12-acompanhamento
     └── dados/          (exportações e planilhas recebidas)
 ```
 

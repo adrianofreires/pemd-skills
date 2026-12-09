@@ -497,8 +497,8 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Metodologia:** na pesquisa qualitativa, a quantidade de entrevistados não seria relevante; importa o perfil de quem participa. Grupos de discussão com 8 a 12 pessoas.
 - **Outras fontes:** uma revisão sistemática de 23 estudos empíricos e de simulação encontrou saturação (entrevistas novas deixam de trazer temas novos) com cerca de 9 a 17 entrevistas ou 4 a 8 grupos, em públicos homogêneos e objetivos estreitos; estudos com públicos variados precisaram de mais ([Hennink e Kaiser, 2022](https://doi.org/10.1016/j.socscimed.2021.114523), não lido na íntegra).
 - **Força:** boa como ordem de grandeza; os estudos vêm de saúde e ciências sociais, não de marketing.
-- **Proposta:** planejar de 9 a 17 entrevistas, ou de 4 a 8 grupos, por segmento homogêneo; parar quando as últimas não trouxerem temas novos; registrar quantas foram feitas. Entraria na referência de pesquisa proposta junto com este capítulo.
-- **Decisão:** pendente.
+- **Proposta:** planejar de 9 a 17 entrevistas, ou de 4 a 8 grupos, por segmento homogêneo; parar quando as últimas não trouxerem temas novos; registrar quantas foram feitas. Regra em `references/pesquisa.md`.
+- **Decisão:** adotada em 09/12/2026.
 
 ## D64. Margem de erro em pesquisa pela internet (Yanaze, cap. 12)
 
@@ -514,7 +514,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** com dados de compra e exposição das mesmas famílias, em marcas de quatro categorias de bens de consumo, a primeira exposição costumou trazer o maior efeito e as seguintes, menos, embora o padrão não tenha sido universal ([Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x), não lido na íntegra; na mesma linha, [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467), não lido).
 - **Força:** razoável para bens de consumo de compra frequente; não testada em B2B ou compra rara.
 - **Proposta:** não fixar mínimo de três exposições. Em `taticas-midia-paga`, priorizar alcance no público certo com presença contínua e subir a frequência só quando um teste mostrar ganho (por exemplo, num lançamento).
-- **Decisão:** pendente.
+- **Decisão:** adotada em 09/12/2026.
 
 ## D66. Ligações de venda (Yanaze, cap. 18)
 
@@ -554,7 +554,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em experimentos, consumidores associaram produto mais ético a suavidade e menos ético a força. Quando a categoria valoriza força ou desempenho, o apelo sustentável reduziu a preferência; quando valoriza suavidade, aumentou; informar o desempenho de forma explícita reduziu a perda ([Luchs e outros, 2010](https://doi.org/10.1509/jmkg.74.5.018), não lido na íntegra).
 - **Força:** razoável (experimentos controlados, poucas categorias).
 - **Proposta:** antes de usar sustentabilidade como diferencial, confirmar em `competidores` se o atributo pesa na escolha; em categoria que valoriza desempenho, mostrar prova de desempenho junto. Não tratar intenção declarada como compra.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 09/12/2026.
 
 ---
 

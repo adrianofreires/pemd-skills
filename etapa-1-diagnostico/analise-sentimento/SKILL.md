@@ -25,7 +25,7 @@ Nunca invente menções nem estime sentimento sem os textos.
 ## 2. Regras de leitura
 
 - Leia todo comentário espontâneo e responda quando fizer sentido.
-- *Ajuste de fora do PEMD:* relate **o que apareceu, canal por canal**. Quem comenta não representa o público: não escreva "X% do público pensa". Se uma decisão depender disso, confirme com pesquisa. O tom [muda conforme o canal](https://doi.org/10.1509/jmr.12.0424).
+- *Ajuste de fora do PEMD:* relate **o que apareceu, canal por canal**. Quem comenta não representa o público: não escreva "X% do público pensa". Se uma decisão depender disso, confirme com pesquisa ([como fazer](../../references/pesquisa.md)). O tom [muda conforme o canal](https://doi.org/10.1509/jmr.12.0424).
 - *Complemento:* dado público continua sendo dado pessoal. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) (art. 7º, § 3º) manda considerar a finalidade, a boa-fé e o interesse público que justificaram a publicação.
 - Colete pelos recursos da própria rede ou de fornecedor autorizado.
 

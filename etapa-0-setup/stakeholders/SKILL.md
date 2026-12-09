@@ -25,7 +25,7 @@ Não peça nomes, contatos ou documentos de pessoas. Para segmentar, bastam dado
 
 ## 2. Passo a passo
 
-1. **Lista longa primeiro.** Gere muitas opções antes de filtrar. Considere clientes, ex-clientes, prospects, colaboradores, talentos, fornecedores, parceiros, concorrentes, investidores, imprensa, influenciadores, governo e órgãos reguladores, sociedade. Em profissões regulamentadas, inclua o conselho de classe e anote que suas regras de publicidade serão conferidas.
+1. **Lista longa primeiro.** Gere muitas opções antes de filtrar. Considere clientes, ex-clientes, prospects, colaboradores, talentos, fornecedores, parceiros, revendedores e distribuidores (se a venda passa por terceiros; táticas em `taticas-revendedores`), concorrentes, investidores, imprensa, influenciadores, governo e órgãos reguladores, sociedade. Em profissões regulamentadas, inclua o conselho de classe e anote que suas regras de publicidade serão conferidas.
 2. **Clientes e prospects nunca ficam de fora.** Descreva-os por segmentos com dados, não por personas.
 3. **Recuse públicos genéricos** como "todos os brasileiros".
 4. **Matriz Poder x Interesse:**

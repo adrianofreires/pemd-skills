@@ -58,7 +58,7 @@ Canais nas linhas, públicos nas colunas. Marque onde cada público será trabal
 | E-mail | O2 | | | Sim | |
 | Anúncios pagos | | O1 | | Não | |
 
-Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confira:
+Os nomes acima são exemplo; use os públicos e canais do cliente. Se a venda passa por revendas ou distribuidores, eles entram como público (`taticas-revendedores`). Depois confira:
 
 - Público sem nenhum canal é lacuna. Canal sem nenhum objetivo sai.
 - **Conversão:** cada canal leva o público a uma ação definida.
@@ -103,6 +103,24 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 
 - **Medição:** padrão de UTM, conversão de teste e uma fonte única para vendas e leads.
 - **Promessas:** cada afirmação com prova, validade e quem aprovou.
+
+### Brief para quem executa
+
+*Complemento de fora do PEMD (Yanaze, cap. 18).* Cada campanha ou frente entregue a outra pessoa (equipe de criação, agência, fornecedor, revenda) recebe um brief escrito e uma conversa para tirar dúvidas. Gaste mais linhas no problema do que na solução, inclua só o que serve à tarefa e deixe espaço para a criação.
+
+| Campo | O que escrever |
+| --- | --- |
+| Problema ou oportunidade | O achado do diagnóstico que justifica a ação |
+| Público e momento | Segmento e em que ponto da decisão ele está |
+| Objetivo, indicador e meta | Vindos de `objetivos` e `kpis` |
+| O que dizer | Uma promessa principal e a prova, tiradas do registro de promessas |
+| Obrigatório e proibido | Avisos legais, regras do setor e da marca, o que não pode aparecer |
+| Onde e quando | Canais, período e datas fixas |
+| Entregáveis e verba | Peças, formatos, quantidades e valor |
+| Medição | Como e quando o resultado será lido (padrão de UTM, fonte única) |
+| Aprovação | Quem aprova e em quanto tempo |
+
+Para a mensagem, veja o bloco **Mensagem** em `taticas-midia-paga`.
 
 ## 9. Caminhos a evitar
 

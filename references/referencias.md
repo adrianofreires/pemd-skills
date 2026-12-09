@@ -720,6 +720,23 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Anatel, Acórdão nº 201/2025 (0303 facultativo); [MP nº 1.396/2026](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175932); [Não Me Perturbe](https://www.naomeperturbe.com.br) | D66 | Citação por fontes secundárias | Notícias, recomendação do MPF e páginas de operadoras; MP em votação até 11/12/2026 |
 | [Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm), arts. 1º e 5º, I | D68 | Consultada | Resumo automático do texto no Planalto |
 | Código do CONAR, art. 36-B e Anexo U (revisão de outubro de 2025) | D69 | Citação por fontes secundárias | [Resumo da Baker McKenzie](https://www.bakermckenzie.com/en/insight/publications/alerts/2025/11/brazil-conar-announces-new-rules-to-combat-greenwashing) e imprensa; o código não foi aberto |
+| [Geyskens, Steenkamp e Kumar, 1999](https://doi.org/10.1177/002224379903600207) | `taticas-revendedores` | Consultada | Só o resumo |
+| [Kumar, Scheer e Steenkamp, 1995](https://doi.org/10.2307/3152110) | `taticas-revendedores` | Consultada | Só o resumo |
+| [Palmatier e outros, 2006](https://doi.org/10.1509/jmkg.70.4.136) | `taticas-revendedores` | Consultada | Só o resumo |
+| [Ataman, van Heerde e Mela, 2010](https://doi.org/10.1509/jmkr.47.5.866) | `taticas-revendedores` | Consultada | Só o resumo |
+| [Reibstein e Farris, 1995](https://doi.org/10.1287/mksc.14.3.g190) | `taticas-revendedores` | Consultada | Só o resumo, reconstruído de índice |
+| [Nijs e outros, 2010](https://doi.org/10.1287/mksc.1090.0509) | `taticas-revendedores` | Consultada | Só o resumo |
+| [Ailawadi e Harlam, 2009](https://doi.org/10.1287/mksc.1080.0447) | `taticas-revendedores` | Consultada | Só o resumo |
+| [Lei nº 12.529/2011](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12529.htm), art. 36 | `taticas-revendedores` | Consultada | Resumo automático do texto no Planalto; condenação por preço mínimo de revenda (caso SKF, 2013) por artigos da Revista do IBRAC |
+| [Lei nº 4.886/1965](https://www.planalto.gov.br/ccivil_03/leis/l4886.htm) | `taticas-revendedores` | Consultada | Resumo automático do texto no Planalto |
+| [Lei nº 13.966/2019](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966.htm) | `taticas-revendedores` | Citação por fontes secundárias | Trechos por resultados de busca |
+| [Lei nº 6.729/1979](https://www.planalto.gov.br/ccivil_03/leis/l6729.htm) | `taticas-revendedores` | Consultada | Resumo automático; arts. 5º e 7º |
+| Portaria SEAE nº 7.638/2022, arts. 11 e 25 a 29 | `taticas-revendedores` | Consultada em parte | Resumo automático de cópia em site de terceiros |
+| Gueltas e Súmula 354 do TST | `taticas-revendedores` | Citação por fontes secundárias | Artigos jurídicos e ementas citadas neles |
+| [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 9º, V, e 18, VII | `taticas-revendedores` | Conhecida, não conferida nesta versão | Texto oficial no Planalto |
+| [Eisend, 2006](https://doi.org/10.1016/j.ijresmar.2005.11.001) | `taticas-midia-paga` (mensagem) | Consultada | Só o resumo, por índice de terceiros |
+| [Tannenbaum e outros, 2015](https://doi.org/10.1037/a0039729) | `taticas-midia-paga` (mensagem) | Consultada | Só o resumo |
+| [Knoll e Matthes, 2017](https://doi.org/10.1007/s11747-016-0503-8) | `taticas-midia-paga` (mensagem) | Consultada | Só o resumo |
 | [Luchs e outros, 2010](https://doi.org/10.1509/jmkg.74.5.018) | D70 | Consultada | Só o resumo |
 | [Vakratsas e Ambler, 1999](https://doi.org/10.1177/002224299906300103) | `objetivos` (ordem das etapas de decisão) | Não lida na íntegra | Usada para não presumir escada fixa |
 | [Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197) | D61 | Consultada | Só o resumo |

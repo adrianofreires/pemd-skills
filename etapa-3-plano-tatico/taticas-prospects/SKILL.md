@@ -89,4 +89,4 @@ Siga o modelo de entrega, com o critério de prospect, as ações por prazo, as 
 - Promoções e contatos diretos têm a parte legal resolvida.
 - Quem decide aprovou.
 
-**Próximo passo:** `taticas-imprensa-influenciadores`.
+**Próximo passo:** `taticas-revendedores`, se o cliente vende por meio de terceiros; senão, `taticas-imprensa-influenciadores`.
