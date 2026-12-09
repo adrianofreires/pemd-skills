@@ -511,3 +511,25 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Reinartz e Kumar, 2000 | 41 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkg.64.4.17.18077); só o resumo |
 | Henard e Szymanski, 2001 | 41 | Citação confirmada | [DOI](https://doi.org/10.1509/jmkr.38.3.362.18861); só o resumo |
 | Evanschitzky et al., 2012 | 41 | Citação confirmada | [DOI](https://doi.org/10.1111/j.1540-5885.2012.00964.x); só o resumo |
+
+## Capítulos 42 e 43 e Dica PEMD #12
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Maróstica e outros, 2021 | 42 | Não verificada | Fatores mal trabalhados como fraqueza |
+| Bryson, 2018 | 42 | Conhecida, não conferida | Fatores pela organização e pelos públicos |
+| Chaffey et al., 2019 | 42 | Conhecida, não conferida | Base do Quadro 45 |
+| Franke et al., 2015 | 42 | Não verificada | Base do Quadro 46 (setor público) |
+| Du e outros, 2015 | 42 | Não verificada | Influência de estrangeiros na adoção |
+| Lynn et al., 2002 | 42 | Não verificada | Quatro fatores do marketing online |
+| Notas 107 a 109 | 42 | Pendente | Conteúdo não recebido |
+| Gartner, artigo de Susan Moore | 43 | Pendente | Nota 110 não recebida. Origem dos "cinco a nove indicadores"; adiante o capítulo atribui o mesmo conselho à Forbes |
+| Gurumurthy e Schatsky (Deloitte) | 43 | Não verificada | Nota 111 não recebida. A figura mostra associação, não prova de causa |
+| Grove, 1983; Doerr; Wodtke | Dica #12 | Conhecida, não conferida | OKRs |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Ng e Feldman, 2013 | 42 | Citação confirmada | [DOI](https://doi.org/10.1111/joop.12031); só o resumo |
+| Lei nº 9.029/1995, art. 1º | 42 | Consultada | Texto no Planalto |

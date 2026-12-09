@@ -49,6 +49,8 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | dna-organizacional | não iniciada | | |
 | objetivos | não iniciada | | |
 | orientacoes-estrategicas | não iniciada | | |
+| fatores-criticos | não iniciada | | |
+| kpis | não iniciada | | |
 
 ## Decisões
 

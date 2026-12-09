@@ -43,6 +43,8 @@ Registre, em frases curtas e com evidência:
 - **Diferenciação:** por que esse segmento escolheria a organização. O livro lembra que produto é fácil de copiar e destaca o serviço: atendimento, relacionamento e preparo da equipe.
 - **Posicionamento:** como se quer ser lembrado frente às alternativas.
 
+*Ajuste de fora do PEMD:* avalie a diferenciação no produto **e** no serviço, pedindo evidência de que o cliente percebe e valoriza. Não descarte o produto de antemão: a vantagem do produto pesa no sucesso de lançamentos ([Henard e Szymanski, 2001](https://doi.org/10.1509/jmkr.38.3.362.18861), não lido na íntegra).
+
 O que a equipe imagina sobre o cliente é hipótese até ser confirmado.
 
 ## 4. Escolha o direcionador
@@ -66,6 +68,8 @@ Se outro modelo já funciona na organização, pode ficar, desde que cubra os ob
 - Os momentos organizam as ações. Não são um trajeto que cada pessoa percorre em ordem.
 - Cadastro, inscrição e seguidor são conversões intermediárias, no máximo.
 - Momentos diferentes podem servir a públicos e prazos diferentes.
+- *Ajuste de fora do PEMD:* não presuma que reter é sempre melhor que atrair. Divida o peso com os dados do cliente (custo de aquisição, margem, recompra e perda), lembrando que crescer costuma pedir clientes novos ([Riebe et al., 2014](https://doi.org/10.1016/j.jbusres.2013.08.005)).
+- *Ajuste de fora do PEMD:* curtida e seguidor não contam como retenção. Meça por retorno, recompra e permanência ([John et al., 2017](https://doi.org/10.1509/jmr.14.0237)).
 
 Para cada objetivo, preencha:
 
@@ -110,4 +114,4 @@ Siga o modelo de entrega. Inclua o caminho de crescimento, segmento, diferencia�
 - Cada escolha tem evidência ou está marcada como hipótese.
 - A direção entendeu e aprovou, incluindo o que fica de fora.
 
-**Próximo passo:** definir os fatores críticos de sucesso (skill ainda não criada).
+**Próximo passo:** definir as condições para o plano dar certo com a skill `fatores-criticos`.

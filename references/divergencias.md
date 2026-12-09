@@ -252,7 +252,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em bancos e em prescrições de antidepressivos, marcas cresceram ou encolheram mais pelo ganho de clientes fora do esperado do que pela perda; uma simulação de lucro foi na mesma direção ([Riebe et al., 2014](https://doi.org/10.1016/j.jbusres.2013.08.005)). Os autores não mediram o custo de conquistar e não afirmam causa. Fora de contratos, cliente antigo não é necessariamente lucrativo ([Reinartz e Kumar, 2000](https://doi.org/10.1509/jmkg.64.4.17.18077), não lido na íntegra).
 - **Força:** boa contra o "sempre"; não prova que atrair seja sempre melhor.
 - **Proposta:** não presumir. Dividir o peso entre atrair e reter com os dados do cliente (custo de aquisição, margem, recompra e perda), sem esquecer que crescer costuma pedir clientes novos.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D34. Curtidas como ação de retenção (cap. 41)
 
@@ -260,7 +260,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em experimentos com marcas de consumo no Facebook, curtir a marca não mudou atitude nem compra: quem curte já gostava dela. A propaganda teve efeito onde a curtida não teve ([John et al., 2017](https://doi.org/10.1509/jmr.14.0237)).
 - **Força:** boa para o ato de curtir uma marca; só Facebook, quatro marcas e efeitos medidos em dias.
 - **Proposta:** curtida e seguidor não contam como retenção. Medir por comportamento: retorno, recompra e permanência.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D35. Diferenciação pelo produto perdendo validade (cap. 41)
 
@@ -268,7 +268,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** numa metanálise, a vantagem do produto esteve entre os fatores de maior peso no desempenho de produtos novos ([Henard e Szymanski, 2001](https://doi.org/10.1509/jmkr.38.3.362.18861), não lido na íntegra). A atualização, com estudos de 1999 a 2011, achou efeitos em geral menores e em queda ([Evanschitzky et al., 2012](https://doi.org/10.1111/j.1540-5885.2012.00964.x), não lido na íntegra), o que dá parte de razão ao livro.
 - **Força:** moderada; trata de lançamentos.
 - **Proposta:** avaliar diferenciação no produto e no serviço, exigindo evidência de que o cliente percebe e valoriza; não descartar o produto de antemão.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D36. Dados demográficos de quem reclama (cap. 41)
 
@@ -276,6 +276,14 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), art. 6º, III, limita o tratamento ao mínimo necessário para a finalidade.
 - **Força:** lei.
 - **Proposta:** registrar o necessário para resolver e aprender com o caso.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D37. Equipe mais jovem como condição de sucesso (cap. 42)
+
+- **Metodologia:** entre quatro fatores citados de Lynn e outros (2002), aproveitar profissionais mais jovens, que por definição trariam mais novidade, inovação e energia.
+- **Outras fontes:** numa metanálise de 98 estudos, trabalhadores mais velhos não mostraram menos comportamento inovador ([Ng e Feldman, 2013](https://doi.org/10.1111/joop.12031), não lido na íntegra). A [Lei nº 9.029/1995](https://planalto.gov.br/ccivil_03/leis/l9029.htm), art. 1º, proíbe discriminar por idade no acesso ao trabalho e na sua manutenção.
+- **Força:** lei e metanálise.
+- **Proposta:** escolher e formar a equipe por competência e disposição para aprender.
 - **Decisão:** não depende de escolha; já aplicada.
 
 ---
