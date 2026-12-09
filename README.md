@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.16.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) ainda não tem skills.
+Versão 0.17.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) começou, com o ponto de partida do plano.
 
 Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
 
@@ -58,6 +58,7 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 | `/pemd:orientacoes-estrategicas` | Definir o caminho: crescimento, posicionamento e direcionador |
 | `/pemd:fatores-criticos` | Definir as condições para o plano dar certo |
 | `/pemd:kpis` | Escolher os indicadores a partir dos objetivos |
+| `/pemd:plano-tatico` | Abrir o plano tático: foco, Matriz de Canal x Público e ações |
 
 Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente. **Não envie dados de clientes para este repositório.**
 
@@ -69,6 +70,7 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 | `etapa-0-setup/` | Skills do Setup |
 | `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `etapa-2-direcionamento/` | Skills do Direcionamento |
+| `etapa-3-plano-tatico/` | Skills do Plano Tático |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Créditos

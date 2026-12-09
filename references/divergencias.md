@@ -286,6 +286,22 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** escolher e formar a equipe por competência e disposição para aprender.
 - **Decisão:** não depende de escolha; já aplicada.
 
+## D38. Evitar ações de marketing em tempo real (cap. 45)
+
+- **Metodologia:** com base em recomendações atribuídas à HubSpot, estão entre as táticas a evitar: exigem muito esforço, têm impacto curto e raso e, na maioria das vezes, só desgastam equipe e marca.
+- **Outras fontes:** em cinco estudos (quase experimentos, experimentos e dados de arquivo), ações improvisadas em rede social aumentaram o compartilhamento e o valor das empresas quando juntavam humor com rapidez ou com surpresa; humor sozinho não teve efeito ([Borah et al., 2020](https://doi.org/10.1177/0022242919899383), lido na cópia do autor). No caso da Oreo, o efeito durou cerca de 10 horas. Ligar a mensagem a acontecimento imprevisível rendeu mais compartilhamento que a data já esperada ([Willemsen et al., 2018](https://doi.org/10.1080/02650487.2018.1485214), não lido na íntegra).
+- **Força:** média. Periódico principal da área e vários métodos, mas só no Twitter, sem medir vendas e sem testar acontecimentos negativos. O livro está certo sobre a curta duração.
+- **Proposta:** não fazer delas a base do plano, mas permitir como oportunidade, com regras: o assunto combina com a marca e não é tragédia nem tema sensível; há quem aprove em poucas horas; há teto de horas; o resultado é medido além das curtidas.
+- **Decisão:** pendente.
+
+## D39. Números de usuários das redes (cap. 44)
+
+- **Metodologia:** números de 2022 e projeções para 2025 por rede, no Brasil.
+- **Outras fontes:** o [Digital 2027: Brazil](https://datareportal.com/reports/digital-2027-brazil) (outubro de 2026) registra 154 milhões de identidades em redes sociais, que podem não ser pessoas únicas. Alcance de anúncio: YouTube 154 mi, TikTok 152 mi (18 anos ou mais), Instagram 144 mi, Facebook 106 mi, X 18,6 mi; LinkedIn 110 mi de cadastros. As medidas diferem das do livro e não se comparam diretamente. O Twitter hoje se chama X.
+- **Força:** dado mais recente de fonte citada pelo próprio capítulo.
+- **Proposta:** não fixar números nas skills; consultar fonte atual, com data.
+- **Decisão:** não depende de escolha; já aplicada.
+
 ---
 
-Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog). Confira um número no original antes de reutilizá-lo.
+Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

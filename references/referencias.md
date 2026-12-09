@@ -533,3 +533,21 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Ng e Feldman, 2013 | 42 | Citação confirmada | [DOI](https://doi.org/10.1111/joop.12031); só o resumo |
 | Lei nº 9.029/1995, art. 1º | 42 | Consultada | Texto no Planalto |
+
+## Capítulos 44 e 45
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Statista | 44 | Pendente | Nota 112 não recebida. Números de 2022 e projeções para 2025 |
+| DataReportal | 44 | Consultada | Nota 113 não recebida; consultada a edição atual (ver D39) |
+| Solomon, 2020 | 44 | Conhecida, não conferida | Efeito das cores na decisão |
+| HubSpot, táticas a evitar | 45 | Não verificada | Sem título nem link nas páginas |
+| Redes mais usadas pelas empresas no Brasil | 45 | Pendente | Nota 114 não recebida |
+| Mergel e Greeves, 2012 | 45 | Conhecida, não conferida | Redes sociais no setor público |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Borah et al., 2020 | 45 | Consultada | [DOI](https://doi.org/10.1177/0022242919899383); cópia do autor no White Rose |
+| Willemsen et al., 2018 | 45 | Citação confirmada | [DOI](https://doi.org/10.1080/02650487.2018.1485214); só o resumo |

@@ -1,0 +1,106 @@
+---
+name: plano-tatico
+description: Etapa 3 do PEMD, ponto de partida do plano tático. Use quando o usuário quiser começar o plano tático ou o plano de ações, escolher canais para cada público, montar a Matriz de Canal x Público, delimitar o foco de produtos, públicos e canais, revisar táticas antes de executar ou preparar a versão resumida do plano.
+---
+
+# Plano tático: ponto de partida (Etapa 3)
+
+Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
+
+O plano tático é o desdobramento do diagnóstico e do direcionamento. Não existe lista pronta de táticas: serve o que leva **este** cliente de onde está até onde quer chegar, com a rota mais rápida, barata e eficiente que a organização consegue executar.
+
+## 1. Peça os dados
+
+| Dado | De onde vem | Obrigatório |
+| --- | --- | --- |
+| Objetivos aprovados (O1, O2) e seus indicadores | `objetivos`, `kpis` | Sim |
+| Públicos e segmentos priorizados | `stakeholders`, `orientacoes-estrategicas` | Sim |
+| Canais atuais, dos concorrentes e os escolhidos no diagnóstico | `portfolio-canais`, auditorias da Etapa 1 | Sim |
+| Orientações estratégicas, fatores críticos e SWOT | Etapas 1 e 2 | Sim |
+| Verba, horas e competências da equipe, fornecedores | `capacidades-internas` ou o cliente | Sim |
+| Ideias de ação guardadas nas etapas anteriores | Entregas anteriores | Se houver |
+
+Se faltar um dos três primeiros, diga qual skill resolve. Se a pessoa insistir, faça marcado como rascunho.
+
+## 2. Delimite o foco
+
+O livro recomenda não tentar resolver tudo de uma vez:
+
+- **Três a cinco** produtos, serviços ou marcas.
+- **Cinco a oito** públicos.
+- Horizonte de **12 a 24 meses**.
+- Poucos canais no começo, com **dois ou três prioritários**.
+
+Em negócio pequeno, os números podem ser menores. Registre o que ficou de fora e por quê.
+
+## 3. Monte a Matriz de Canal x Público
+
+Canais nas linhas, públicos nas colunas. Marque onde cada público será trabalhado, só com base no que o diagnóstico mostrou.
+
+*Complemento de fora do PEMD:* em vez de um ponto, escreva o objetivo que justifica o cruzamento (O1, O2) e quem cuida do canal. Cruzamento sem objetivo fica vazio.
+
+| Canal | Clientes | Possíveis clientes | Imprensa | Prioritário | Quem cuida |
+| --- | --- | --- | --- | --- | --- |
+| Site | O1, O2 | O1 | O3 | Sim | |
+| E-mail | O2 | | | Sim | |
+| Anúncios pagos | | O1 | | Não | |
+
+Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confira:
+
+- Público sem nenhum canal é lacuna. Canal sem nenhum objetivo sai.
+- **Conversão:** cada canal leva o público a uma ação definida.
+- **Inteligência:** cada canal devolve dados que alguém lê.
+- Cabe nas horas e na verba disponíveis? Se não, corte canais antes de cortar qualidade.
+- E-mail e mensagens só para quem deu permissão.
+- Se houver anúncios, leia antes o resultado de `auditoria-midia-paga`. A skill de tática de mídia paga ainda não foi criada.
+
+## 4. Escolha como organizar o plano
+
+**Por público** ou **por canal**: as duas formas valem. Pergunte qual a equipe acompanha melhor. Em qualquer uma, toda ação indica público, canal e objetivo.
+
+## 5. Escreva cada ação
+
+| Ação | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Responsável | Prazo | Custo e horas |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. Preencha também a coluna de táticas da árvore montada em `kpis`.
+
+## 6. Passe pelos quatro testes
+
+1. **Segmentado:** diz para qual público e qual oferta.
+2. **Boa experiência para o cliente:**
+   - Tom de voz coerente entre site, redes, e-mail e respostas.
+   - Visual pensado para o cliente.
+   - Informação organizada do jeito que ele procura e usa.
+   - Rápido e utilizável em qualquer aparelho. *Complemento de fora do PEMD:* acessibilidade é obrigação legal nos sites de empresas e do governo ([Lei 13.146/2015, art. 63](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm)); veja `site-experiencia`.
+   - Alinhado com o que acontece fora da internet. Integração de todos os canais só onde fizer sentido e a organização conseguir entregar.
+3. **Diferente dos concorrentes:** por que o público escolheria esta organização? A diferença precisa ser percebida e valorizada por ele, não só pela empresa.
+4. **Simples:** quem executa, aprova ou fornece entende o que se espera.
+
+## 7. Caminhos a evitar
+
+- **Basear o plano em ações em tempo real** (reagir a um acontecimento do momento). O efeito costuma durar pouco. Se o cliente quiser fazê-las, registre as horas que custam e como o resultado será medido.
+- **Insistir em rede social que não funciona.** Pergunte se a organização precisa estar ali. Julgue cada canal pelo objetivo dele (canal de marca ou relacionamento não se julga só por venda direta), pelo custo e pelas horas.
+- **Produzir conteúdo e esperar que o achem.** Planeje onde e como será entregue; faça menos e melhor.
+- **Relatórios que ninguém usa.** Relate o que mostra se os indicadores-chave avançam.
+
+Vale olhar bons exemplos de outros setores, perguntando sempre o que se aplica à realidade do cliente.
+
+Não use números de usuários de redes sociais de memória ou do livro: eles mudam. Consulte fonte atual, com data, e diga o que o número mede (alcance de anúncio e cadastro não são usuários ativos).
+
+## 8. Entrega
+
+Siga o modelo de entrega, com:
+
+- O foco escolhido e o que ficou de fora.
+- A Matriz de Canal x Público.
+- As ações, organizadas por público ou por canal.
+- Uma **versão resumida** para comunicar o plano, com até 10 páginas ou 20 slides, que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores.
+
+## 9. Pronto para avançar quando
+
+- Todo objetivo tem ao menos uma ação, e toda ação tem objetivo e responsável.
+- A matriz cabe na equipe e na verba.
+- Quem decide aprovou.
+
+**Próximo passo:** as táticas por público, começando pelo cliente (skills ainda não criadas).

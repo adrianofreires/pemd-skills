@@ -74,7 +74,7 @@ Não crie duas camadas. Escreva os resultados-chave como resultados mensuráveis
 
 Siga o modelo de entrega, com:
 
-- A árvore objetivo, indicadores e táticas, com a coluna de táticas em branco para a Etapa 3.
+- A árvore objetivo, indicadores e táticas, com a coluna de táticas em branco para `plano-tatico`.
 - A ficha de cada indicador-chave e a lista de apoio.
 - A rotina de leitura e as lacunas de medição.
 
@@ -86,4 +86,4 @@ Siga o modelo de entrega, com:
 
 Com isso termina o Direcionamento.
 
-**Próximo passo:** o Plano Tático (skills ainda não criadas).
+**Próximo passo:** `plano-tatico`, que abre o Plano Tático.
