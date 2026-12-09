@@ -712,6 +712,15 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm) | D55 | Consultada | ADCT, arts. 125 a 129, em resumo automático do texto oficial |
 | [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) | D55 | Consultada em parte | Só a primeira parte da página abriu (art. 18 remete às alíquotas de 2027 e 2029) |
 | Yanaze, 3ª ed., 2020, caps. 8, 9, 13, 15 e 17 | D56 a D62; complementos | Lidos na íntegra | Lidos por imagens das páginas, por reconhecimento de texto |
+| Yanaze, 3ª ed., 2020, caps. 12, 18, 20 e 24 | D63 a D70; complementos | Lidos na íntegra | Lidos por imagens das páginas, por reconhecimento de texto; tabelas de mídia do cap. 18 em parte ilegíveis |
+| [Hennink e Kaiser, 2022](https://doi.org/10.1016/j.socscimed.2021.114523) | D63 | Consultada | Só o resumo |
+| [AAPOR, margem de erro de amostragem](https://aapor.org/wp-content/uploads/2023/01/Margin-of-Sampling-Error-508.pdf) e [declaração sobre intervalo de credibilidade, 2012](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/) | D64 | Consultada | Trechos por resultados de busca |
+| [Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x) | D65 | Consultada | Só o resumo |
+| [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467) | D65 | Não lida | Só o registro |
+| Anatel, Acórdão nº 201/2025 (0303 facultativo); [MP nº 1.396/2026](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175932); [Não Me Perturbe](https://www.naomeperturbe.com.br) | D66 | Citação por fontes secundárias | Notícias, recomendação do MPF e páginas de operadoras; MP em votação até 11/12/2026 |
+| [Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm), arts. 1º e 5º, I | D68 | Consultada | Resumo automático do texto no Planalto |
+| Código do CONAR, art. 36-B e Anexo U (revisão de outubro de 2025) | D69 | Citação por fontes secundárias | [Resumo da Baker McKenzie](https://www.bakermckenzie.com/en/insight/publications/alerts/2025/11/brazil-conar-announces-new-rules-to-combat-greenwashing) e imprensa; o código não foi aberto |
+| [Luchs e outros, 2010](https://doi.org/10.1509/jmkg.74.5.018) | D70 | Consultada | Só o resumo |
 | [Vakratsas e Ambler, 1999](https://doi.org/10.1177/002224299906300103) | `objetivos` (ordem das etapas de decisão) | Não lida na íntegra | Usada para não presumir escada fixa |
 | [Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197) | D61 | Consultada | Só o resumo |
 | [Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114) | D61 | Consultada | Só o resumo |

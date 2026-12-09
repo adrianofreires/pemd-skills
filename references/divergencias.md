@@ -492,6 +492,72 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** não tratar "ser o primeiro" como vantagem por si; ela depende de recursos para sustentar o mercado criado.
 - **Decisão:** adotada em 09/12/2026.
 
+## D63. Quantas entrevistas na pesquisa qualitativa (Yanaze, cap. 12)
+
+- **Metodologia:** na pesquisa qualitativa, a quantidade de entrevistados não seria relevante; importa o perfil de quem participa. Grupos de discussão com 8 a 12 pessoas.
+- **Outras fontes:** uma revisão sistemática de 23 estudos empíricos e de simulação encontrou saturação (entrevistas novas deixam de trazer temas novos) com cerca de 9 a 17 entrevistas ou 4 a 8 grupos, em públicos homogêneos e objetivos estreitos; estudos com públicos variados precisaram de mais ([Hennink e Kaiser, 2022](https://doi.org/10.1016/j.socscimed.2021.114523), não lido na íntegra).
+- **Força:** boa como ordem de grandeza; os estudos vêm de saúde e ciências sociais, não de marketing.
+- **Proposta:** planejar de 9 a 17 entrevistas, ou de 4 a 8 grupos, por segmento homogêneo; parar quando as últimas não trouxerem temas novos; registrar quantas foram feitas. Entraria na referência de pesquisa proposta junto com este capítulo.
+- **Decisão:** pendente.
+
+## D64. Margem de erro em pesquisa pela internet (Yanaze, cap. 12)
+
+- **Metodologia:** um erro-padrão de 5% significaria que todos os resultados variam cinco pontos para mais ou para menos; pesquisa pela internet valeria para quem usa internet.
+- **Outras fontes:** a margem de erro de amostragem só se aplica a amostra sorteada, muda com o tamanho da amostra e com a proporção medida (é maior perto de 50%) e se expressa em pontos percentuais ([AAPOR](https://aapor.org/wp-content/uploads/2023/01/Margin-of-Sampling-Error-508.pdf)). Painel on-line por adesão não tem probabilidade de seleção conhecida; a AAPOR desaconselha tratar seus intervalos como margem de erro e só aceita medidas de precisão acompanhadas da descrição do modelo usado ([AAPOR, 2012](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/)).
+- **Força:** fato estatístico.
+- **Proposta:** enquete aberta, lista de clientes ou painel por adesão são lidos como indicação, sem margem de erro; para decidir, compare com dados de comportamento.
+- **Decisão:** não depende de escolha; já aplicada em `competidores`.
+
+## D65. Frequência mínima de três exposições (Yanaze, cap. 18)
+
+- **Metodologia:** frequência média abaixo de três seria insuficiente; de três a dez, eficaz; acima de 14, negativa (síntese de manuais de mídia).
+- **Outras fontes:** com dados de compra e exposição das mesmas famílias, em marcas de quatro categorias de bens de consumo, a primeira exposição costumou trazer o maior efeito e as seguintes, menos, embora o padrão não tenha sido universal ([Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x), não lido na íntegra; na mesma linha, [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467), não lido).
+- **Força:** razoável para bens de consumo de compra frequente; não testada em B2B ou compra rara.
+- **Proposta:** não fixar mínimo de três exposições. Em `taticas-midia-paga`, priorizar alcance no público certo com presença contínua e subir a frequência só quando um teste mostrar ganho (por exemplo, num lançamento).
+- **Decisão:** pendente.
+
+## D66. Ligações de venda (Yanaze, cap. 18)
+
+- **Metodologia:** apresenta televendas como ferramenta de alto retorno e cita, sem detalhar, regras de outros países contra o excesso de ligações.
+- **Outras fontes:** o prefixo 0303 ficou facultativo em agosto de 2025 (Anatel, Acórdão nº 201/2025), com cobrança de autenticação para grandes volumes; a [Medida Provisória nº 1.396/2026](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175932) trata de autenticação, identificação e bloqueio de chamadas abusivas; o [Não Me Perturbe](https://www.naomeperturbe.com.br) cobre telecomunicações e consignado; há cadastros estaduais.
+- **Força:** norma da Anatel e medida provisória ainda em votação.
+- **Proposta:** regra em `references/contato-direto.md`, com aviso para conferir a situação da medida provisória.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D67. Marca inserida em conteúdo (Yanaze, cap. 18)
+
+- **Metodologia:** descreve publieditorial, inserção de marca em programa ou filme e conteúdo de marca, sem tratar de como o público reconhece que é publicidade.
+- **Outras fontes:** a publicidade deve ser veiculada de modo que o consumidor a identifique fácil e imediatamente como tal ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 36).
+- **Força:** lei.
+- **Proposta:** regra em `references/antes-de-lancar.md`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D68. Convites e viagens para quem decide a compra (Yanaze, cap. 18)
+
+- **Metodologia:** entre as ações dirigidas a distribuidores, lista convites e viagens feitos sob pretexto, para conquistar a simpatia de quem decide a compra.
+- **Outras fontes:** se o comprador for órgão público, oferecer vantagem indevida a agente público é ato lesivo, com responsabilidade objetiva da empresa ([Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm), arts. 1º e 5º, I). Entre empresas privadas, o disfarce contraria a transparência que o próprio livro defende no cap. 24.
+- **Força:** lei, no caso público.
+- **Proposta:** regra em `taticas-prospects`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D69. Apelos ambientais e sociais (Yanaze, cap. 24)
+
+- **Metodologia:** condena o greenwashing e defende relatórios, selos e transparência, sem citar a regra da publicidade para esses apelos.
+- **Outras fontes:** publicidade enganosa é proibida e quem anuncia deve provar o que diz ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 37 e 38). O CONAR revisou em outubro de 2025 o art. 36-B e o Anexo U do seu código: alegação ambiental pede documentação técnica ou certificação, termo genérico só com alcance claro, e meta futura com prazo, plano e fonte verificável ([resumo da Baker McKenzie](https://www.bakermckenzie.com/en/insight/publications/alerts/2025/11/brazil-conar-announces-new-rules-to-combat-greenwashing)).
+- **Força:** lei e autorregulação.
+- **Proposta:** regra em `references/antes-de-lancar.md`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D70. Ética e sustentabilidade como diferencial (Yanaze, cap. 24)
+
+- **Metodologia:** a postura ética dá credibilidade, participação de mercado e valor à marca; o consumidor se sente bem comprando de quem tem compromisso reconhecido.
+- **Outras fontes:** em experimentos, consumidores associaram produto mais ético a suavidade e menos ético a força. Quando a categoria valoriza força ou desempenho, o apelo sustentável reduziu a preferência; quando valoriza suavidade, aumentou; informar o desempenho de forma explícita reduziu a perda ([Luchs e outros, 2010](https://doi.org/10.1509/jmkg.74.5.018), não lido na íntegra).
+- **Força:** razoável (experimentos controlados, poucas categorias).
+- **Proposta:** antes de usar sustentabilidade como diferencial, confirmar em `competidores` se o atributo pesa na escolha; em categoria que valoriza desempenho, mostrar prova de desempenho junto. Não tratar intenção declarada como compra.
+- **Decisão:** pendente.
+
 ---
 
-Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.
+Cobertura (D63 a D70): os estudos citados foram lidos só pelo resumo; a revisão do CONAR, por resumo de escritório de advocacia, porque o código não foi aberto; a situação do 0303 e do Não Me Perturbe, por notícias e páginas de operadoras.
+
+Cobertura anterior: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

@@ -28,6 +28,7 @@ Leia antes: `../../references/regras-das-skills.md`, `../../references/modelo-de
 
 - Cada papel recebe argumento e conteúdo próprios: quem usa quer facilidade; quem paga, custo e prazo; quem decide, risco e resultado. A mensagem continua uma só.
 - Registre os papéis no CRM, sem dados sensíveis.
+- **Brindes, viagens e convites a quem decide.** *Ajuste de fora do PEMD (D68):* se quem compra é órgão público, prometer, oferecer ou dar vantagem indevida a agente público é ato lesivo à administração, e a empresa responde mesmo sem culpa ([Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm), arts. 1º e 5º, I). Em empresa privada, não disfarce o convite: siga a política de presentes do comprador e registre o que foi oferecido.
 
 ## 3. Deixe a oferta clara no site
 
