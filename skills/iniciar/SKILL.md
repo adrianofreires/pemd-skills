@@ -24,7 +24,7 @@ O PEMD responde a seis perguntas, nesta ordem: quem somos, o que nos propomos a 
 | 0. Setup | O que será planejado? | `marca-alvo`, `stakeholders`, `competidores`, `portfolio-canais` |
 | 1. Diagnóstico | Onde estamos? | `macro-peste`, `capacidades-internas`, `atendimento-relacionamento`, `site-trafego`, `site-experiencia`, `site-seo`, `auditoria-midia-paga`, `auditoria-social`, `analise-sentimento`, `swot` |
 | 2. Direcionamento | Para onde vamos? | `dna-organizacional`, `objetivos`, `orientacoes-estrategicas`, `fatores-criticos`, `kpis` |
-| 3. Plano tático | Como chegaremos lá? | `plano-tatico` (as táticas por público, inclusive mídia paga, ainda não foram criadas) |
+| 3. Plano tático | Como chegaremos lá? | `plano-tatico`, `taticas-cliente` (as demais táticas, inclusive mídia paga, ainda não foram criadas) |
 
 ### Ordem do Diagnóstico
 

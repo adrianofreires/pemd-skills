@@ -83,7 +83,8 @@ PEMD/
     │   ├── 04-fatores-criticos
     │   └── 05-kpis
     ├── 3-plano-tatico/
-    │   └── 01-plano-tatico
+    │   ├── 01-plano-tatico
+    │   └── 02-taticas-cliente
     └── dados/          (exportações e planilhas recebidas)
 ```
 

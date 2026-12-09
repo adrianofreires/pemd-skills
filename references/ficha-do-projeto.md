@@ -52,6 +52,7 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | fatores-criticos | não iniciada | | |
 | kpis | não iniciada | | |
 | plano-tatico | não iniciada | | |
+| taticas-cliente | não iniciada | | |
 
 ## Decisões
 

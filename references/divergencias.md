@@ -292,7 +292,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em cinco estudos (quase experimentos, experimentos e dados de arquivo), ações improvisadas em rede social aumentaram o compartilhamento e o valor das empresas quando juntavam humor com rapidez ou com surpresa; humor sozinho não teve efeito ([Borah et al., 2020](https://doi.org/10.1177/0022242919899383), lido na cópia do autor). No caso da Oreo, o efeito durou cerca de 10 horas. Ligar a mensagem a acontecimento imprevisível rendeu mais compartilhamento que a data já esperada ([Willemsen et al., 2018](https://doi.org/10.1080/02650487.2018.1485214), não lido na íntegra).
 - **Força:** média. Periódico principal da área e vários métodos, mas só no Twitter, sem medir vendas e sem testar acontecimentos negativos. O livro está certo sobre a curta duração.
 - **Proposta:** não fazer delas a base do plano, mas permitir como oportunidade, com regras: o assunto combina com a marca e não é tragédia nem tema sensível; há quem aprove em poucas horas; há teto de horas; o resultado é medido além das curtidas.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D39. Números de usuários das redes (cap. 44)
 
@@ -301,6 +301,30 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Força:** dado mais recente de fonte citada pelo próprio capítulo.
 - **Proposta:** não fixar números nas skills; consultar fonte atual, com data.
 - **Decisão:** não depende de escolha; já aplicada.
+
+## D40. Taxa de abertura de e-mail como medida (cap. 46)
+
+- **Metodologia:** medir tudo, inclusive quem abriu e quando; o autor cita aberturas perto de 40% nos próprios envios.
+- **Outras fontes:** o Apple Mail, com a proteção de privacidade, [baixa o conteúdo em segundo plano](https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/) mesmo sem a pessoa abrir, o que registra aberturas que não aconteceram.
+- **Força:** documentação do fabricante.
+- **Proposta:** não usar abertura como meta nem como gatilho; medir cliques, conversões, descadastros e reclamações.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D41. Requisitos para os e-mails chegarem (cap. 46, Quadro 50)
+
+- **Metodologia:** e-mail é barato e fácil, e qualquer leitor tende a aceitar bem as peças. Requisitos de envio e descadastro não aparecem nas páginas recebidas.
+- **Outras fontes:** o [Gmail](https://support.google.com/a/answer/81126) exige autenticação do domínio, pede que o destinatário tenha aceitado receber e que não se comprem endereços; em grande volume, exige também DMARC e descadastro com um clique. Os leitores de e-mail não exibem o código do mesmo jeito (conhecimento técnico, sem fonte consultada).
+- **Força:** regra da plataforma.
+- **Proposta:** conferir autenticação, descadastro e reclamações antes de enviar em volume e testar a exibição.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D42. Primeiro contato sem pedido (Dica PEMD #13)
+
+- **Metodologia:** o capítulo 46 trata envio sem permissão como spam; a Dica #13 diz que a primeira mensagem de uma empresa é prospecção legítima mesmo sem pedido.
+- **Outras fontes:** a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) exige base legal para tratar dado pessoal. O legítimo interesse (art. 7º, IX, e art. 10) pode amparar certos contatos, conforme a expectativa da pessoa e um teste de equilíbrio. O [Gmail](https://support.google.com/a/answer/81126) pede que o destinatário tenha aceitado receber.
+- **Força:** o próprio livro tem as duas posições; a lei não proíbe todo primeiro contato.
+- **Proposta:** manter a regra 12, mais estrita.
+- **Decisão:** aplicada pela regra 12; o dono do projeto pode rever (o tema volta nos potenciais clientes).
 
 ---
 

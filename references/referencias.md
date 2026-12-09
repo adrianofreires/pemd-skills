@@ -551,3 +551,25 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Borah et al., 2020 | 45 | Consultada | [DOI](https://doi.org/10.1177/0022242919899383); cópia do autor no White Rose |
 | Willemsen et al., 2018 | 45 | Citação confirmada | [DOI](https://doi.org/10.1080/02650487.2018.1485214); só o resumo |
+
+## Capítulo 46 e Dica PEMD #13
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Solomon, 2020 | 46 | Conhecida, não conferida | Consumidor ativo na era digital |
+| Nota 115 | 46 | Pendente | Retenção mais rentável que atração (ver D33) |
+| Chaffey (Smart Insights) | 46 | Não verificada | Tipos de campanha de e-mail; sem título nas páginas |
+| Rez, 2018 | 46 | Conhecida, não conferida | Sequências de conversão |
+| Notas 116 e 117 | 46 | Pendente | Teaser e call to action |
+| Kaushik | 46 | Não verificada | Três cuidados com métricas de e-mail |
+| Tempo diário do brasileiro nas redes | 46 | Não verificada | Quadro 50, sem fonte nas páginas |
+| Ferramentas de e-mail citadas | 46 | Não verificada | Opinião do autor; a skill escolhe por critérios |
+| Perongini, Dica #13 | Dica #13 | Não verificada | Histórico e números de spam, sem fonte nas páginas |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Gmail, diretrizes para remetentes | 46 | Consultada | [Página](https://support.google.com/a/answer/81126) |
+| Apple, Mail Privacy Protection | 46 | Consultada | Só o trecho exibido na busca |
+| LGPD, arts. 7º e 10 | Dica #13 | Conhecida, não conferida | Texto no Planalto |

@@ -63,6 +63,11 @@ Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confir
 | Ação | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Responsável | Prazo | Custo e horas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
+Para comunicar, resuma **um quadro por público**:
+
+| Canal | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
+| --- | --- | --- | --- |
+
 Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. Preencha também a coluna de táticas da árvore montada em `kpis`.
 
 ## 6. Passe pelos quatro testes
@@ -79,7 +84,8 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 
 ## 7. Caminhos a evitar
 
-- **Basear o plano em ações em tempo real** (reagir a um acontecimento do momento). O efeito costuma durar pouco. Se o cliente quiser fazê-las, registre as horas que custam e como o resultado será medido.
+- **Basear o plano em ações em tempo real** (reagir a um acontecimento do momento). O efeito costuma durar pouco.
+  *Ajuste de fora do PEMD:* podem ser aproveitadas como oportunidade quando o assunto combina com a marca e não é sensível (tragédia, conflito, dor de alguém), há quem aprove em poucas horas, há um limite de horas de trabalho e o resultado será medido além das curtidas. Humor sozinho não basta: o [estudo disponível](https://doi.org/10.1177/0022242919899383) só viu efeito quando vinha com rapidez ou surpresa, no Twitter e sem medir vendas.
 - **Insistir em rede social que não funciona.** Pergunte se a organização precisa estar ali. Julgue cada canal pelo objetivo dele (canal de marca ou relacionamento não se julga só por venda direta), pelo custo e pelas horas.
 - **Produzir conteúdo e esperar que o achem.** Planeje onde e como será entregue; faça menos e melhor.
 - **Relatórios que ninguém usa.** Relate o que mostra se os indicadores-chave avançam.
@@ -103,4 +109,4 @@ Siga o modelo de entrega, com:
 - A matriz cabe na equipe e na verba.
 - Quem decide aprovou.
 
-**Próximo passo:** as táticas por público, começando pelo cliente (skills ainda não criadas).
+**Próximo passo:** as táticas por público, começando por `taticas-cliente`.
