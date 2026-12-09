@@ -396,6 +396,102 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** além da conduta de quem pesquisa, cumprir a LGPD para dados sensíveis.
 - **Decisão:** não depende de escolha; já aplicada.
 
+## D51. Gasto com marketing como ativo no balanço (Yanaze, cap. 22)
+
+- **Metodologia:** ações de comunicação de médio e longo prazo são investimento e devem ir para o ativo, virando despesa só quando a receita acontece; a Lei 11.638/2007 permitiria registrar esses intangíveis.
+- **Outras fontes:** pela norma contábil brasileira, gastos com marcas, logomarcas e listas de clientes, comprados ou criados internamente, vão para o resultado quando acontecem; marcas e listas de clientes geradas internamente não são reconhecidas como ativo; e gastos com propaganda e atividades promocionais são despesa (itens 20, 63, 64 e 69, alínea c, do [CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf), correlato à IAS 38). O próprio capítulo admite que a auditoria pediria o lançamento como despesa.
+- **Força:** norma contábil, conferida no texto oficial.
+- **Proposta:** no plugin, marketing é despesa do mês. "Investimento" só como linguagem de gestão, para mostrar o retorno ao longo dos meses.
+- **Decisão:** adotada em 09/12/2026.
+
+## D52. Lucro extra medido contra o ano anterior (Yanaze, cap. 21)
+
+- **Metodologia:** o exemplo mede o lucro extra do plano comparando o lucro do ano com o do ano anterior, sem as estratégias.
+- **Outras fontes:** raciocínio de causa e efeito: mudança de mercado, preço ou concorrência entre os dois anos entra na conta como se fosse efeito do plano. O próprio capítulo 22 pede critérios para isolar o efeito das ações de outros acontecimentos simultâneos.
+- **Força:** lógica, sem estudo específico.
+- **Proposta:** comparar com uma projeção do mesmo período sem o plano e chamar o resultado de estimado; quando houver como, testar com grupo de comparação (`acompanhamento`).
+- **Decisão:** adotada em 09/12/2026.
+
+## D53. Verba como percentual da receita (Yanaze, cap. 22)
+
+- **Metodologia:** o capítulo critica a verba imposta a partir do orçamento do ano anterior, mas o caso prático fixa a verba de comunicação e marketing como percentual da receita, como fazem muitas empresas.
+- **Outras fontes:** raciocínio de gestão: percentual da receita faz a verba cair quando a venda cai, quando talvez seja preciso o contrário, e não diz se as ações cabem.
+- **Força:** fraca; não há estudo comparando os métodos nesta pesquisa.
+- **Proposta:** montar a verba pelo custo das ações necessárias para os objetivos, mês a mês, e usar o percentual do setor só como conferência.
+- **Decisão:** adotada em 09/12/2026.
+
+## D54. Taxa de retorno do exemplo (Yanaze, cap. 22)
+
+- **Metodologia:** investimento de R$ 1 milhão, ganho de R$ 50 mil por mês e custo de capital de 1% ao mês: retorno em 23 meses (juros compostos) ou 22 (juros simples); taxa de retorno de 4,35% ao mês (compostos) ou 4,45% (simples).
+- **Outras fontes:** conta refeita: 20 meses sem juros e 23 meses descontados a 1% ao mês, com juros compostos ou simples; os 22 meses não se reproduzem. 4,35% é 1 dividido por 23, o inverso do prazo, e não taxa de retorno. A taxa verdadeira depende de quanto tempo o ganho dura: cerca de 1,5% ao mês se durar 24 meses, 3,6% em 36, 4,7% em 60 e 5% se fosse para sempre.
+- **Força:** conta verificada.
+- **Proposta:** o script calcula a taxa pelos meses informados e avisa que ela muda com a duração do efeito.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D55. Reforma tributária (Yanaze, cap. 22)
+
+- **Metodologia:** em 2019, a reforma tributária estava em discussão no Congresso; o capítulo usa ICMS, IPI, PIS, Cofins e ISS.
+- **Outras fontes:** a [Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm) fixa a transição no ADCT: teste em 2026, com CBS de 0,9% e IBS de 0,1% (art. 125); cobrança da CBS e extinção de PIS e Cofins em 2027 (art. 126); ICMS e ISS reduzidos a 9/10, 8/10, 7/10 e 6/10 das alíquotas de 2029 a 2032 (art. 128) e extintos em 2033 (art. 129). A [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) regulamenta CBS, IBS e Imposto Seletivo.
+- **Força:** Constituição e lei, conferidas no texto oficial.
+- **Proposta:** alíquotas sempre pelo contador, ano a ano, e refazer a conta quando mudarem. Não usar percentuais de carga tributária do livro.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D56. Publicidade dirigida a crianças (Yanaze, cap. 9)
+
+- **Metodologia:** ao falar de quem compra e quem usa, o capítulo descreve como comum anunciar diretamente às crianças para que peçam aos pais.
+- **Outras fontes:** é abusiva a publicidade que se aproveita da deficiência de julgamento e experiência da criança ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 37, § 2º); a [Resolução Conanda nº 163/2014](https://www.santos.sp.gov.br/static/files_www/conselhos/CMDCA/2014-03-13_resoluo_conanda_n163.pdf) considera abusivo o direcionamento de publicidade à criança; o perfilamento de menores de 18 anos para publicidade é proibido pela Lei nº 15.211/2025, art. 22.
+- **Força:** lei.
+- **Proposta:** não dirigir publicidade a crianças; regra em [antes de lançar](antes-de-lancar.md).
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D57. Segmentação por dados sensíveis (Yanaze, cap. 9)
+
+- **Metodologia:** lista raça, religião, orientação sexual e deficiência entre as variáveis de segmentação.
+- **Outras fontes:** esses dados, ligados a uma pessoa, são sensíveis e só podem ser tratados nas hipóteses próprias, sem legítimo interesse ([LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, II, e 11).
+- **Força:** lei.
+- **Proposta:** segmentar por esses temas só com pesquisas e dados agregados; regra em [antes de lançar](antes-de-lancar.md).
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D58. Escassez e urgência para chamar atenção (Yanaze, cap. 9)
+
+- **Metodologia:** na jornada digital, sugere chamar atenção pela escassez, limitação, exclusividade e urgência.
+- **Outras fontes:** informação falsa capaz de induzir o consumidor a erro é publicidade enganosa ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 37, § 1º).
+- **Força:** lei.
+- **Proposta:** escassez e prazo só se verdadeiros e registrados no registro de promessas.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D59. Preço diferente por forma de pagamento (Yanaze, cap. 15)
+
+- **Metodologia:** cobrar preço diferente no cartão seria coibido pelas operadoras, e o custo do cartão deve ser diluído em todas as vendas.
+- **Outras fontes:** desde 2017, é permitido diferenciar preços conforme o prazo ou o meio de pagamento, e é nula a cláusula de contrato de pagamento que proíba isso ([Lei nº 13.455/2017](https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm)); o desconto precisa ser informado em local visível. Há projeto para revogar a lei (PL 466/2024).
+- **Força:** lei.
+- **Proposta:** permitir a diferença, informada de forma visível, conferindo antes se a lei continua em vigor.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D60. Seguidor que falsifica ou clona (Yanaze, cap. 8)
+
+- **Metodologia:** entre as formas de a empresa seguidora copiar o líder, descreve falsificação, clonagem, imitação e adaptação.
+- **Outras fontes:** usar marca alheia e confundir o cliente com produto de outro são crimes contra a propriedade industrial e concorrência desleal ([Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm), arts. 189 a 195).
+- **Força:** lei.
+- **Proposta:** seguir ideias, formatos e preços; nunca marca, embalagem, desenho, patente ou texto protegidos. Regra em `competidores`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D61. Promoção de preço eleva o patamar de vendas (Yanaze, cap. 15)
+
+- **Metodologia:** depois de uma promoção temporária, as vendas caem, mas se estabilizam acima do nível anterior.
+- **Outras fontes:** em 560 categorias de supermercados holandeses, em quatro anos, o efeito das promoções sobre a demanda da categoria se dissipou em cerca de dez semanas e raramente ficou permanente ([Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197), não lido na íntegra). Em dados de painel de duas categorias, os efeitos permanentes sobre compra da categoria, escolha de marca e quantidade foram praticamente nulos ([Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114), não lido na íntegra).
+- **Força:** boa para bens de consumo em supermercado; não testado em serviços ou B2B.
+- **Proposta:** tratar a promoção como efeito temporário. Na `viabilidade`, contar só as semanas do efeito e descontar a venda que foi apenas antecipada; no `acompanhamento`, medir depois do fim, comparando com o período sem promoção.
+- **Decisão:** adotada em 09/12/2026.
+
+## D62. Vantagem do pioneiro (Yanaze, cap. 8)
+
+- **Metodologia:** quem chega primeiro tende a ter retorno acima da média, clientes fiéis e vantagem duradoura.
+- **Outras fontes:** numa análise histórica de cerca de 500 marcas em 50 categorias, quase metade dos pioneiros fracassou e a participação média deles foi bem menor que a apontada por estudos anteriores ([Golder e Tellis, 1993](https://doi.org/10.1177/002224379303000203), não lido na íntegra).
+- **Força:** razoável; estudo antigo, de bens físicos, e o tema segue debatido.
+- **Proposta:** não tratar "ser o primeiro" como vantagem por si; ela depende de recursos para sustentar o mercado criado.
+- **Decisão:** adotada em 09/12/2026.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

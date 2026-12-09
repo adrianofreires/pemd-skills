@@ -702,3 +702,21 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), Apache 2.0, versão de 08/12/2026 (65fdb89) | Mídia paga, crise, medição, regra de teste, registro de promessas | Consultada em parte | Ideias reescritas; nenhum texto ou código copiado |
 | [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 36 e 38 | Registro de promessas | Consultada | Guarda das provas e ônus da prova |
 | [Resolução CD/ANPD nº 15/2024](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024) | Crise | Citação por fontes secundárias | Prazo de 3 dias úteis, em dobro para pequeno porte; texto oficial não aberto |
+
+## Complementos de Yanaze (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| Yanaze, *Gestão de marketing e comunicação: avanços e aplicações*, 3ª ed., Saraiva, 2020 (ISBN 9788571441088), caps. 21 e 22 | `viabilidade` | Lida na íntegra | Lida por imagens das páginas; tabelas do cap. 21 ilegíveis |
+| [CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf) | D51 | Consultada | Itens 5, 20, 63, 64, 68 e 69, em resumo automático do texto oficial |
+| [Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm) | D55 | Consultada | ADCT, arts. 125 a 129, em resumo automático do texto oficial |
+| [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) | D55 | Consultada em parte | Só a primeira parte da página abriu (art. 18 remete às alíquotas de 2027 e 2029) |
+| Yanaze, 3ª ed., 2020, caps. 8, 9, 13, 15 e 17 | D56 a D62; complementos | Lidos na íntegra | Lidos por imagens das páginas, por reconhecimento de texto |
+| [Vakratsas e Ambler, 1999](https://doi.org/10.1177/002224299906300103) | `objetivos` (ordem das etapas de decisão) | Não lida na íntegra | Usada para não presumir escada fixa |
+| [Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197) | D61 | Consultada | Só o resumo |
+| [Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114) | D61 | Consultada | Só o resumo |
+| [Golder e Tellis, 1993](https://doi.org/10.1177/002224379303000203) | D62 | Consultada | Só o resumo |
+| [Lei nº 13.455/2017](https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm) | D59 | Citação por fontes secundárias | Trechos por resultados de busca; projeto de revogação PL 466/2024 |
+| [Resolução Conanda nº 163/2014](https://www.santos.sp.gov.br/static/files_www/conselhos/CMDCA/2014-03-13_resoluo_conanda_n163.pdf) | D56 | Citação por fontes secundárias | Cópia em site municipal |
+| [Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm), arts. 189 a 195 | D60 | Consultada | Resumo automático do texto no Planalto |
+| [Yanaze e Crepaldi, 2005](https://revistas.usp.br/organicom/pt_BR/article/download/138885/134233/269952), *Organicom* | Objetivos de comunicação | Consultada | Resumo automático; numeração vai de 1 a 14 sem o item 7 |

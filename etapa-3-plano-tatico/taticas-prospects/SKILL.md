@@ -22,6 +22,13 @@ Leia antes: `../../references/regras-das-skills.md`, `../../references/modelo-de
 
 **Prospect** tem o perfil e cumpre os requisitos para ser cliente, mas ainda não é. **Lead** é quem deixou um contato: nem todo lead é prospect. Defina o critério de qualificação antes de gerar contatos. Qualidade é poder de fato comprar, não falar com pouca gente.
 
+### Quem participa da compra
+
+*Complemento de fora do PEMD (Yanaze, cap. 9):* em venda para empresas ou compra de valor alto, mapeie quem inicia a compra, quem influencia, quem decide, quem paga, quem compra e quem usa. Pode ser uma pessoa só ou várias.
+
+- Cada papel recebe argumento e conteúdo próprios: quem usa quer facilidade; quem paga, custo e prazo; quem decide, risco e resultado. A mensagem continua uma só.
+- Registre os papéis no CRM, sem dados sensíveis.
+
 ## 3. Deixe a oferta clara no site
 
 A pessoa precisa responder depressa:
@@ -43,7 +50,7 @@ Tour virtual, fotos em 360º ou realidade aumentada ajudam a "provar" antes de i
 
 Buscam conversão direta: links patrocinados, rede de display, remarketing e anúncios em redes sociais. A conversão é a final da organização (venda, matrícula, adesão a uma causa). Nem todo anúncio é de performance: alguns servem para tornar a marca conhecida e se medem de outro modo.
 
-Para planejar as campanhas, use `taticas-midia-paga`. Antes de gastar: leia `auditoria-midia-paga`, confira se a conversão é medida e se a página responde às três perguntas. Remarketing usa dados de navegação: precisa de base legal e aviso (veja o guia de cookies da ANPD). A skill de tática de mídia paga ainda não foi criada.
+Para planejar as campanhas, use `taticas-midia-paga`. Antes de gastar: leia `auditoria-midia-paga`, confira se a conversão é medida e se a página responde às três perguntas. Remarketing usa dados de navegação: precisa de base legal e aviso (veja o guia de cookies da ANPD).
 
 ## 6. Promoções, sorteios e concursos
 

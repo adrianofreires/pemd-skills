@@ -102,4 +102,4 @@ Siga o modelo de entrega, com as contas de limite, a estrutura das campanhas, os
 - Cada campanha tem objetivo, verba, regra de parada e responsável.
 - Quem decide aprovou.
 
-**Próximo passo:** `acompanhamento`.
+**Próximo passo:** `viabilidade`.

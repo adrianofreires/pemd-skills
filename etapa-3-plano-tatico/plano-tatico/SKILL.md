@@ -63,7 +63,7 @@ Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confir
 - Público sem nenhum canal é lacuna. Canal sem nenhum objetivo sai.
 - **Conversão:** cada canal leva o público a uma ação definida.
 - **Inteligência:** cada canal devolve dados que alguém lê.
-- Cabe nas horas e na verba disponíveis? Se não, corte canais antes de cortar qualidade.
+- Cabe nas horas e na verba disponíveis? Se não, corte canais antes de cortar qualidade. A conta completa, com retorno e caixa, fica em `viabilidade`.
 - E-mail e mensagens com base legal e forma de recusar ([contato direto](../../references/contato-direto.md)).
 - Se houver anúncios, use `taticas-midia-paga`, partindo do resultado de `auditoria-midia-paga`.
 

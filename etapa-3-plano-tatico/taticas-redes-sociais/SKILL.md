@@ -107,4 +107,4 @@ Um quadro por rede. Siga o modelo de entrega, com a decisão por rede, a conta d
 - Cada teste tem prazo e critério de saída.
 - Quem decide aprovou.
 
-**Próximo passo:** `taticas-midia-paga`, se houver anúncios; senão, `acompanhamento`.
+**Próximo passo:** `taticas-midia-paga`, se houver anúncios; senão, `viabilidade`.

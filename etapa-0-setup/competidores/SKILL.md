@@ -35,7 +35,7 @@ Se o cliente usa CRM, sugira um campo de motivo de ganho e perda nos leads.
 6. **Quantidade:** pelo menos três marcas além da própria, com um benchmark para cada dois ou três concorrentes. O mínimo é dois concorrentes e um benchmark. Com recursos muito limitados, compare com o principal concorrente e registre a limitação.
 7. **Organizações públicas e sem fins lucrativos** também disputam tempo, atenção ou doações. Se de fato não houver concorrente, use só benchmarks.
 8. **Atributos:** de 5 a 10 fatores que pesam na decisão de comprar, cadastrar, ler ou recomendar, dentro ou fora da internet. É a parte mais importante da matriz. A equipe pode se imaginar no lugar do cliente, deixando de lado as próprias preferências, mas o resultado é só hipótese, marcada como `Estimado`.
-9. **Confirme perguntando a quem decide.** Use conversas com clientes e prospects, uma enquete curta, motivos de ganho e perda no CRM ou avaliações públicas. Pergunte o que pesou na escolha e quais outras opções foram consideradas, sem sugerir as respostas. Inclua, se possível, quem não comprou. Ajuste atributos e concorrentes pelo que ouvir. *Complemento de fora do PEMD.*
+9. **Confirme perguntando a quem decide.** Use conversas com clientes e prospects, uma enquete curta, motivos de ganho e perda no CRM ou avaliações públicas. Pergunte o que pesou na escolha e quais outras opções foram consideradas, sem sugerir as respostas. Inclua, se possível, quem não comprou. Ajuste atributos e concorrentes pelo que ouvir. *Complemento de fora do PEMD.* Para saber quanto cada atributo pesa, peça a quem decide que ordene os atributos ou distribua 100 pontos entre eles numa enquete, ou conte os motivos de ganho e perda no CRM. Conversa em grupo pequeno serve para descobrir atributos, não para dar peso (complemento de Yanaze, cap. 13).
 10. **Matriz preliminar:** avalie cada marca em cada atributo, com o critério usado, a evidência e a data. Sem informação, escreva "não informado". Tráfego de site de concorrente é sempre estimativa de ferramenta externa.
 11. **Posição competitiva no digital**, por linha:
 
@@ -47,6 +47,13 @@ Se o cliente usa CRM, sugira um campo de motivo de ganho e perda nos leads.
 | Alerta vermelho | Nenhuma vantagem clara ou durável |
 | Desvantagem | Perde no que importa: rever o negócio antes de investir em divulgação |
 
+**Além das marcas** (*complemento de fora do PEMD*, Yanaze, cap. 8):
+
+- Registre o que impede a venda sem ser concorrente: sazonalidade, clima, crédito do cliente, preço fora do alcance, atendimento, entrega. Às vezes o problema está aí, e não na marca do lado.
+- Para cada concorrente principal, anote como costuma reagir quando alguém ganha terreno: não reage, reage só quando atacam seu ponto forte, reage a tudo ou não tem padrão. Diga em que se baseia.
+
+**Imitar concorrente** (*complemento de fora do PEMD*): ideias, formatos e preços podem ser seguidos; marca, nome, embalagem, desenho registrado, patente e textos de outra empresa, não. Falsificar ou confundir o cliente com a marca alheia é crime e concorrência desleal ([Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm), arts. 189 a 195).
+
 ## 3. Entrega
 
 Use o modelo de entrega, com:
@@ -54,6 +61,7 @@ Use o modelo de entrega, com:
 - Lista de marcas: linha, tipo (direto, indireto, benchmark), motivo da escolha.
 - Matriz: atributo, origem (equipe ou cliente), a marca e cada comparada.
 - Como os atributos foram confirmados: método, quantas pessoas e período.
+- O que impede a venda além dos concorrentes e como os principais costumam reagir.
 - Posição competitiva por linha, marcada como preliminar.
 
 A Etapa 1 aprofunda a análise. Toda análise futura aplica o mesmo método à marca e às comparadas.
