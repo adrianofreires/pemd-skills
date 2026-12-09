@@ -54,6 +54,7 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | plano-tatico | não iniciada | | |
 | taticas-cliente | não iniciada | | |
 | taticas-prospects | não iniciada | | |
+| taticas-revendedores | não iniciada | | |
 | taticas-imprensa-influenciadores | não iniciada | | |
 | taticas-colaboradores | não iniciada | | |
 | taticas-talentos | não iniciada | | |

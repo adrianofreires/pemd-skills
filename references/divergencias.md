@@ -218,18 +218,19 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D29. Abordar quem reclama do concorrente (cap. 37)
 
 - **Metodologia:** monitorar queixas contra concorrentes e abordar a pessoa com uma oferta.
-- **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) condiciona o uso de dado público à finalidade e à boa-fé.
+- **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) permite usar dado tornado público pela pessoa conforme a finalidade e a boa-fé da publicação (art. 7º, §§ 3º e 4º).
 - **Força:** indireta.
-- **Proposta:** não abordar individualmente; usar as queixas, agregadas, em oferta e conteúdo; responder quando a pessoa pedir indicação ou citar a marca.
-- **Decisão:** adotada em 08/12/2026.
+- **Proposta original (08/12/2026):** não abordar individualmente. Revista porque era mais rígida que a evidência e que a LGPD.
+- **Proposta atual:** usar as queixas, agregadas, em oferta e conteúdo; responder em público quando a pessoa pedir alternativas ou citar a marca, sem atacar o concorrente; contato privado dentro de `contato-direto` (base legal, dado mínimo, forma de recusar); testar em poucos casos antes de virar rotina.
+- **Decisão:** adotada em 08/12/2026; revista em 09/12/2026 para a proposta atual.
 
 ## D30. Ameaça improvável e grave (cap. 38)
 
 - **Metodologia:** ameaça de impacto alto e probabilidade baixa é apenas monitorada.
 - **Outras fontes:** matrizes de risco distinguem mal os riscos e podem dar nota maior a um risco menor ([Cox, 2008](https://doi.org/10.1111/j.1539-6924.2008.01030.x), não lido na íntegra).
-- **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing.
-- **Proposta:** ameaça de impacto grave recebe um plano de contingência simples, mesmo sendo improvável.
-- **Decisão:** adotada em 08/12/2026.
+- **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing. Nenhum estudo testa se ter contingência melhora resultados.
+- **Proposta:** por precaução, não por evidência, ameaça de impacto grave recebe um plano de contingência simples (o que dispara, quem decide, primeiros passos), mesmo sendo improvável.
+- **Decisão:** adotada em 08/12/2026; rotulada como precaução em 09/12/2026.
 
 ## D31. Resultado direto primeiro e a marca no fim da fila (cap. 40)
 
@@ -480,9 +481,10 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 
 - **Metodologia:** depois de uma promoção temporária, as vendas caem, mas se estabilizam acima do nível anterior.
 - **Outras fontes:** em 560 categorias de supermercados holandeses, em quatro anos, o efeito das promoções sobre a demanda da categoria se dissipou em cerca de dez semanas e raramente ficou permanente ([Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197), não lido na íntegra). Em dados de painel de duas categorias, os efeitos permanentes sobre compra da categoria, escolha de marca e quantidade foram praticamente nulos ([Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114), não lido na íntegra).
-- **Força:** boa para bens de consumo em supermercado; não testado em serviços ou B2B.
+- **Força:** boa para bens de consumo em supermercado e categorias maduras; não testado em produto novo, serviços ou B2B.
 - **Proposta:** tratar a promoção como efeito temporário. Na `viabilidade`, contar só as semanas do efeito e descontar a venda que foi apenas antecipada; no `acompanhamento`, medir depois do fim, comparando com o período sem promoção.
-- **Decisão:** adotada em 09/12/2026.
+- **Ajuste (09/12/2026):** patamar maior depois da promoção só com evidência própria, como a recompra de quem experimentou o produto novo, marcado como `Estimado`.
+- **Decisão:** adotada em 09/12/2026; ajustada no mesmo dia.
 
 ## D62. Vantagem do pioneiro (Yanaze, cap. 8)
 
@@ -492,6 +494,72 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** não tratar "ser o primeiro" como vantagem por si; ela depende de recursos para sustentar o mercado criado.
 - **Decisão:** adotada em 09/12/2026.
 
+## D63. Quantas entrevistas na pesquisa qualitativa (Yanaze, cap. 12)
+
+- **Metodologia:** na pesquisa qualitativa, a quantidade de entrevistados não seria relevante; importa o perfil de quem participa. Grupos de discussão com 8 a 12 pessoas.
+- **Outras fontes:** uma revisão sistemática de 23 estudos empíricos e de simulação encontrou saturação (entrevistas novas deixam de trazer temas novos) com cerca de 9 a 17 entrevistas ou 4 a 8 grupos, em públicos homogêneos e objetivos estreitos; estudos com públicos variados precisaram de mais ([Hennink e Kaiser, 2022](https://doi.org/10.1016/j.socscimed.2021.114523), não lido na íntegra).
+- **Força:** boa como ordem de grandeza; os estudos vêm de saúde e ciências sociais, não de marketing.
+- **Proposta:** planejar de 9 a 17 entrevistas, ou de 4 a 8 grupos, por segmento homogêneo; parar quando as últimas não trouxerem temas novos; registrar quantas foram feitas. Regra em `references/pesquisa.md`.
+- **Decisão:** adotada em 09/12/2026.
+
+## D64. Margem de erro em pesquisa pela internet (Yanaze, cap. 12)
+
+- **Metodologia:** um erro-padrão de 5% significaria que todos os resultados variam cinco pontos para mais ou para menos; pesquisa pela internet valeria para quem usa internet.
+- **Outras fontes:** a margem de erro de amostragem só se aplica a amostra sorteada, muda com o tamanho da amostra e com a proporção medida (é maior perto de 50%) e se expressa em pontos percentuais ([AAPOR](https://aapor.org/wp-content/uploads/2023/01/Margin-of-Sampling-Error-508.pdf)). Painel on-line por adesão não tem probabilidade de seleção conhecida; a AAPOR desaconselha tratar seus intervalos como margem de erro e só aceita medidas de precisão acompanhadas da descrição do modelo usado ([AAPOR, 2012](https://aapor.org/statements/understanding-a-credibility-interval-and-how-it-differs-from-the-margin-of-sampling-error-in-a-public-opinion-poll/)).
+- **Força:** fato estatístico.
+- **Proposta:** enquete aberta, lista de clientes ou painel por adesão são lidos como indicação, sem margem de erro; para decidir, compare com dados de comportamento.
+- **Decisão:** não depende de escolha; já aplicada em `competidores`.
+
+## D65. Frequência mínima de três exposições (Yanaze, cap. 18)
+
+- **Metodologia:** frequência média abaixo de três seria insuficiente; de três a dez, eficaz; acima de 14, negativa (síntese de manuais de mídia).
+- **Outras fontes:** com dados de compra e exposição das mesmas famílias, em marcas de quatro categorias de bens de consumo, a primeira exposição costumou trazer o maior efeito sobre as vendas, embora o padrão não tenha sido universal ([Taylor, Kennedy e Sharp, 2009](https://doi.org/10.2501/s002184990909028x), não lido na íntegra; na mesma linha, [Jones, 1995](https://doi.org/10.1080/00218499.1995.12466467), não lido). Uma meta-análise de experimentos encontrou atitude em relação à marca no máximo por volta de dez exposições e lembrança ainda subindo na oitava, com mais efeito quando as exposições são espaçadas ([Schmidt e Eisend, 2015](https://doi.org/10.1080/00913367.2015.1018460), não lido na íntegra). A frequência eficaz depende da familiaridade com a marca, da complexidade da mensagem e da novidade ([Tellis, 1997](https://doi.org/10.1080/00218499.1997.12466688), não lido na íntegra).
+- **Força:** mista. Contra um número fixo, boa; sobre qual frequência usar, os estudos de vendas (bens de consumo) e os de laboratório (atitude e lembrança) apontam em direções diferentes, e nenhum cobre bem B2B.
+- **Proposta:** não fixar número mínimo. Marca conhecida, mensagem simples e compra frequente: priorizar alcance e presença contínua. Marca ou produto novo, mensagem complexa ou decisão longa: planejar mais exposições, espaçadas. Em todos os casos, ler os sinais de cansaço e, quando a verba permitir, testar duas frequências entre regiões ou públicos.
+- **Decisão:** adotada em 09/12/2026; revista no mesmo dia para a versão acima.
+
+## D66. Ligações de venda (Yanaze, cap. 18)
+
+- **Metodologia:** apresenta televendas como ferramenta de alto retorno e cita, sem detalhar, regras de outros países contra o excesso de ligações.
+- **Outras fontes:** o prefixo 0303 ficou facultativo em agosto de 2025 (Anatel, Acórdão nº 201/2025), com cobrança de autenticação para grandes volumes; a [Medida Provisória nº 1.396/2026](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175932) trata de autenticação, identificação e bloqueio de chamadas abusivas; o [Não Me Perturbe](https://www.naomeperturbe.com.br) cobre telecomunicações e consignado; há cadastros estaduais.
+- **Força:** norma da Anatel e medida provisória ainda em votação.
+- **Proposta:** regra em `references/contato-direto.md`, com aviso para conferir a situação da medida provisória.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D67. Marca inserida em conteúdo (Yanaze, cap. 18)
+
+- **Metodologia:** descreve publieditorial, inserção de marca em programa ou filme e conteúdo de marca, sem tratar de como o público reconhece que é publicidade.
+- **Outras fontes:** a publicidade deve ser veiculada de modo que o consumidor a identifique fácil e imediatamente como tal ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 36).
+- **Força:** lei.
+- **Proposta:** regra em `references/antes-de-lancar.md`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D68. Convites e viagens para quem decide a compra (Yanaze, cap. 18)
+
+- **Metodologia:** entre as ações dirigidas a distribuidores, lista convites e viagens feitos sob pretexto, para conquistar a simpatia de quem decide a compra.
+- **Outras fontes:** se o comprador for órgão público, oferecer vantagem indevida a agente público é ato lesivo, com responsabilidade objetiva da empresa ([Lei nº 12.846/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm), arts. 1º e 5º, I). Entre empresas privadas, o disfarce contraria a transparência que o próprio livro defende no cap. 24.
+- **Força:** lei, no caso público.
+- **Proposta:** regra em `taticas-prospects`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D69. Apelos ambientais e sociais (Yanaze, cap. 24)
+
+- **Metodologia:** condena o greenwashing e defende relatórios, selos e transparência, sem citar a regra da publicidade para esses apelos.
+- **Outras fontes:** publicidade enganosa é proibida e quem anuncia deve provar o que diz ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 37 e 38). O CONAR revisou em outubro de 2025 o art. 36-B e o Anexo U do seu código: alegação ambiental pede documentação técnica ou certificação, termo genérico só com alcance claro, e meta futura com prazo, plano e fonte verificável ([resumo da Baker McKenzie](https://www.bakermckenzie.com/en/insight/publications/alerts/2025/11/brazil-conar-announces-new-rules-to-combat-greenwashing)).
+- **Força:** lei e autorregulação.
+- **Proposta:** regra em `references/antes-de-lancar.md`.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D70. Ética e sustentabilidade como diferencial (Yanaze, cap. 24)
+
+- **Metodologia:** a postura ética dá credibilidade, participação de mercado e valor à marca; o consumidor se sente bem comprando de quem tem compromisso reconhecido.
+- **Outras fontes:** em experimentos, consumidores associaram produto mais ético a suavidade e menos ético a força. Quando a categoria valoriza força ou desempenho, o apelo sustentável reduziu a preferência; quando valoriza suavidade, aumentou; informar o desempenho de forma explícita reduziu a perda ([Luchs e outros, 2010](https://doi.org/10.1509/jmkg.74.5.018), não lido na íntegra).
+- **Força:** razoável (experimentos controlados, poucas categorias).
+- **Proposta:** antes de usar sustentabilidade como diferencial, confirmar em `competidores` se o atributo pesa na escolha; em categoria que valoriza desempenho, mostrar prova de desempenho junto. Não tratar intenção declarada como compra.
+- **Decisão:** adotada em 09/12/2026.
+
 ---
 
-Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.
+Cobertura (D63 a D70): os estudos citados foram lidos só pelo resumo; a revisão do CONAR, por resumo de escritório de advocacia, porque o código não foi aberto; a situação do 0303 e do Não Me Perturbe, por notícias e páginas de operadoras.
+
+Cobertura anterior: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

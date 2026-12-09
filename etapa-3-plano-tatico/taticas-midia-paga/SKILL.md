@@ -58,6 +58,14 @@ Resolva antes de gastar: medição testada, página que responde ao anúncio, qu
 - **Verba de teste:** custo esperado por resultado × quantidade de resultados necessária para julgar. Se não couber, teste menos coisas ou meça um passo anterior à venda, dizendo que é um substituto.
 - **Lances:** estratégias automáticas dependem de volume de conversões. Confira o que a plataforma pede hoje. A meta parte do custo já alcançado, não do desejado.
 - **Criativos:** ao menos dois ângulos diferentes (benefício, problema, prova, condição). Cada anúncio repete a promessa da página de destino e usa só o que está no registro de promessas.
+- **Frequência pela situação.** *Ajuste de fora do PEMD (D65):* não fixe número mínimo de exposições. Marca conhecida, mensagem simples e compra frequente: priorize alcance no público certo e presença contínua. Marca ou produto novo, mensagem complexa ou decisão longa: planeje mais exposições, espaçadas. Use o limite de frequência da plataforma, leia os sinais de cansaço e, quando a verba permitir, teste duas frequências entre regiões ou públicos.
+
+**Mensagem.** *Complemento de fora do PEMD (Yanaze, cap. 18, com estudos):*
+
+- **Admitir um limite verdadeiro** (preço maior, prazo, para quem não serve) tende a aumentar a credibilidade. O efeito sobre a atitude em relação à marca sobe com um pouco de informação negativa e cai com muita ([Eisend, 2006](https://doi.org/10.1016/j.ijresmar.2005.11.001), não lido na íntegra); a dose certa não está definida, então teste.
+- **Medo só com saída.** Apelos ao medo mudaram atitudes, intenções e comportamentos, com mais efeito quando a mensagem dizia o que fazer e mostrava que a pessoa consegue fazer ([Tannenbaum e outros, 2015](https://doi.org/10.1037/a0039729), não lido na íntegra). O risco citado precisa ser real e provado.
+- **Rosto conhecido só com encaixe.** O efeito de celebridades dependeu do encaixe com o produto e ficou abaixo de selos de qualidade e prêmios ([Knoll e Matthes, 2017](https://doi.org/10.1007/s11747-016-0503-8), não lido na íntegra). Contrato de uso de imagem e identificação da publicidade, como em `taticas-imprensa-influenciadores`.
+- Na dúvida entre versões, teste as duas.
 
 Registre antes de lançar a regra de cada teste, como em `acompanhamento`.
 

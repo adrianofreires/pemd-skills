@@ -41,6 +41,8 @@ Entra aqui todo número, comparação, "o melhor", garantia, prazo, preço, desc
 - Oferta que venceu sai de todos os lugares: anúncio, página, e-mail agendado e publicação fixada.
 - **Escassez e prazo** ("últimas vagas", "só hoje", contador regressivo) só se forem verdade, com a quantidade ou a data registradas aqui. Falsos, são publicidade enganosa (art. 37).
 - **Preço diferente por forma ou prazo de pagamento** é permitido, desde que o desconto seja informado em lugar visível ([Lei nº 13.455/2017](https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm)). Há projeto para revogá-la: confira se continua em vigor.
+- **Apelos ambientais e sociais** ("sustentável", "verde", "neutro em carbono", "apoia a causa"): só com prova técnica ou certificação reconhecida, dizendo o alcance (produto, embalagem, operação, empresa). Termo genérico só com o limite explícito. Meta futura, só com prazo, plano e onde acompanhar. Em ação ligada a causa, informe a contrapartida (quanto, para quem, até quando). Base: [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 37 e 38, e Código do CONAR, art. 36-B e Anexo U, revistos em outubro de 2025.
+- **Conteúdo pago fora do formato de anúncio** (publieditorial, marca inserida em programa, vídeo ou episódio, conteúdo de marca): precisa ser reconhecido de imediato como publicidade ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 36). Para influenciadores, siga `taticas-imprensa-influenciadores`.
 - Setores regulados (saúde, crédito, bebidas, ensino, profissões com conselho) têm regras próprias: confira as vigentes.
 - A agência pede a prova ao cliente por escrito e guarda a resposta.
 
