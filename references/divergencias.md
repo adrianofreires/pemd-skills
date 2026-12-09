@@ -380,6 +380,22 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** manter o básico de SEO sempre; escolher o restante pelo prazo do objetivo. Se é preciso vender em poucos meses ou o site é novo, testar anúncios em pequena escala, com conversão medida, enquanto o SEO amadurece.
 - **Decisão:** adotada em 08/12/2026.
 
+## D49. A maioria das decisões é inconsciente (Dica PEMD #18)
+
+- **Metodologia:** a maior parte das decisões é tomada pelo cérebro sem passar pela consciência, e a sensação de escolha racional vem depois.
+- **Outras fontes:** uma revisão crítica de três linhas de pesquisa sobre decisão, além de estudos de pré-ativação (priming), concluiu haver pouca evidência convincente de influências inconscientes e que, se existem, têm efeito limitado ([Newell e Shanks, 2014](https://doi.org/10.1017/S0140525X12003214)).
+- **Força:** artigo em periódico revisado por pares, seguido de comentários, vários deles discordando. Os autores dizem que a revisão é seletiva; trata de experimentos de laboratório, não de compras reais. É um debate em aberto.
+- **Proposta:** não apresentar "a maioria das decisões é inconsciente" como fato nem como argumento de venda; confirmar o comportamento do cliente com pesquisa, dados e testes.
+- **Decisão:** pendente.
+
+## D50. Ética do neuromarketing a cargo de quem pesquisa (Dica PEMD #18)
+
+- **Metodologia:** a ética está no uso e na aplicação; se o pesquisador for ético, a pesquisa será.
+- **Outras fontes:** dado biométrico ou de saúde ligado a uma pessoa é sensível e tem hipóteses de tratamento próprias ([LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 5º, II, e 11).
+- **Força:** lei.
+- **Proposta:** além da conduta de quem pesquisa, cumprir a LGPD para dados sensíveis.
+- **Decisão:** não depende de escolha; já aplicada.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

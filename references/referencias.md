@@ -671,3 +671,22 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Agarwal e Sen, 2026 | Dica #17 | Consultada | Versão preliminar no site da Toulouse School of Economics |
 | Blake, Nosko e Tadelis, 2015 | Dica #17 | Citação confirmada | Só resumos |
 | Yang e Ghose, 2010 | Dica #17 | Citação confirmada | Só resumos |
+
+## Capítulo 53, Reflexões e Perspectivas e Dica PEMD #18
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Sterne, 2010 | 53 | Não verificada | Relevância leva as pessoas a ouvir e repassar |
+| Notas 139 a 145; Sarma, 2022; Lisboa, 2022 | Reflexões | Pendente | Martech, computação quântica, metaverso, alertas sobre IA |
+| Kotler sobre Marketing Digital e Neuromarketing | Reflexões | Não verificada | Entrevista sem fonte nas páginas recebidas |
+| Smidts, 2002 | Dica #18 | Não verificada | Origem do termo |
+| Zaltman | Dica #18 | Consultada | O texto o chama de médico; [a Harvard Business School](https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6579) registra doutorado em sociologia |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Newell e Shanks, 2014 | Dica #18 | Consultada | Primeira parte do arquivo, em resumo automático |
+| Troll e outros, 2024 | Dica #18 | Citação confirmada | Só resumos; apoia o preço terminado em 99, com efeito pequeno |
+| Venkatraman e outros, 2015 | Dica #18 | Citação confirmada | Só resumos de terceiros |
+| LGPD, arts. 5º, II, e 11 | Dica #18 | Consultada | Legítimo interesse não está no art. 11 |

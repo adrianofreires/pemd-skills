@@ -97,4 +97,4 @@ Siga o modelo de entrega, com correções urgentes, rascunho de estrutura, açõ
 - Cada ação tem objetivo, medida e prazo.
 - Quem decide aprovou.
 
-**Próximo passo:** táticas para os demais canais (skills ainda não criadas).
+**Próximo passo:** `taticas-redes-sociais`.

@@ -1,0 +1,71 @@
+---
+name: acompanhamento
+description: Fechamento do PEMD, apresentação, adoção e acompanhamento do plano. Use quando o usuário quiser apresentar o PEMD para aprovação, preparar o resumo executivo, colocar o plano em prática, montar relatórios de acompanhamento, saber quando revisar o planejamento ou avaliar se vale adotar uma novidade (nova rede, tecnologia ou ferramenta).
+---
+
+# Apresentação e acompanhamento (depois da Etapa 3)
+
+Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
+
+O plano só vale se for adotado, acompanhado e revisto quando a realidade mudar.
+
+## 1. Peça os dados
+
+| Dado | Para quê | Obrigatório |
+| --- | --- | --- |
+| Entregas do PEMD e a ficha do projeto | Base do resumo | Sim |
+| Indicadores e fichas de `kpis` | O que acompanhar | Sim |
+| Ações com responsável, prazo e custo | O que cobrar | Sim |
+| Quem decide, quem executa e quem precisa saber | Adaptar a conversa | Sim |
+
+Se faltar etapa, apresente como parcial e diga o que ficou sem base.
+
+## 2. Resumo executivo
+
+Curto, claro e voltado a decisões:
+
+1. Os principais achados e o que eles mudam.
+2. Objetivos e como serão medidos.
+3. O que será feito, por quem, quando e com quanto.
+4. O que **não** será feito.
+5. Riscos, premissas e dados que faltam (`Estimado` aparece como estimado).
+6. O que se pede para aprovar.
+
+Use a versão resumida de `plano-tatico` e não leve dados pessoais para a apresentação.
+
+## 3. Garanta a adoção
+
+- Abra um canal e um prazo para dúvidas e sugestões, e peça retorno.
+- Cada responsável confirma o que vai fazer.
+- A equipe fica sabendo antes do público (`taticas-colaboradores`).
+- Registre quem aprovou, quando e com quais ressalvas.
+
+## 4. Combine a rotina
+
+*Complemento de fora do PEMD:* um ritmo inicial, a ajustar ao tamanho da organização.
+
+| Ritmo | Olhar | Decidir |
+| --- | --- | --- |
+| Semanal | Ações atrasadas e problemas | O que destravar |
+| Mensal | Indicadores-chave contra a meta | Manter, ajustar ou parar táticas |
+| Trimestral | Premissas, SWOT, concorrentes | O que do plano precisa ser refeito |
+
+Cada relatório diz **o que mudou, por que provavelmente mudou e o que será feito**. Número que não leva a decisão sai.
+
+## 5. Saiba quando revisar
+
+Mudança de mercado, concorrente, lei, verba ou equipe; indicador fora do rumo em duas leituras seguidas; premissa que caiu. Refaça só a parte afetada, rodando a skill daquela etapa, e salve como nova versão.
+
+## 6. Antes de adotar uma novidade
+
+Primeiro o básico: atendimento, comunicação interna, processos, entrega, canais que já funcionam e os dados que a organização já tem (CRM, atendimento, e-mails). Depois, para a novidade:
+
+- que objetivo ajuda e que problema resolve;
+- quanto custa em dinheiro e horas;
+- teste pequeno, com prazo e critério de saída.
+
+## 7. Entrega e pronto
+
+Siga o modelo de entrega, com o resumo, o registro de aprovação, o calendário de acompanhamento e a ficha do projeto atualizada.
+
+Está pronto quando há aprovação registrada, data da primeira leitura e um responsável pelo acompanhamento.

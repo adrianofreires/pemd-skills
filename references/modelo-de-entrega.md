@@ -89,7 +89,9 @@ PEMD/
     │   ├── 04-taticas-imprensa-influenciadores
     │   ├── 05-taticas-colaboradores
     │   ├── 06-taticas-talentos
-    │   └── 07-taticas-site
+    │   ├── 07-taticas-site
+    │   ├── 08-taticas-redes-sociais
+    │   └── 09-acompanhamento
     └── dados/          (exportações e planilhas recebidas)
 ```
 

@@ -102,6 +102,7 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 - **Basear o plano em ações em tempo real** (reagir a um acontecimento do momento). O efeito costuma durar pouco.
   *Ajuste de fora do PEMD:* podem ser aproveitadas como oportunidade quando o assunto combina com a marca e não é sensível (tragédia, conflito, dor de alguém), há quem aprove em poucas horas, há um limite de horas de trabalho e o resultado será medido além das curtidas. Humor sozinho não basta: o [estudo disponível](https://doi.org/10.1177/0022242919899383) só viu efeito quando vinha com rapidez ou surpresa, no Twitter e sem medir vendas.
 - **Atender primeiro quem reclama só porque está numa rede social.** A ordem segue a gravidade, o prazo prometido e o cliente, não o canal.
+- **Correr atrás de novidade antes de arrumar o básico** (atendimento, comunicação interna, processos, dados que já existem). Veja `acompanhamento`.
 - **Insistir em rede social que não funciona.** Pergunte se a organização precisa estar ali. Julgue cada canal pelo objetivo dele (canal de marca ou relacionamento não se julga só por venda direta), pelo custo e pelas horas.
 - **Produzir conteúdo e esperar que o achem.** Planeje onde e como será entregue; faça menos e melhor.
 - **Relatórios que ninguém usa.** Relate o que mostra se os indicadores-chave avançam.

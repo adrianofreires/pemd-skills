@@ -58,6 +58,8 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | taticas-colaboradores | não iniciada | | |
 | taticas-talentos | não iniciada | | |
 | taticas-site | não iniciada | | |
+| taticas-redes-sociais | não iniciada | | |
+| acompanhamento | não iniciada | | |
 
 ## Decisões
 
