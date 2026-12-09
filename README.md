@@ -98,3 +98,7 @@ A viabilidade econômica e financeira parte de Mitsuru Higuchi Yanaze, *Gestão 
 - [Controle de referências](references/referencias.md)
 - [Divergências com outras fontes](references/divergencias.md)
 - [Pesquisa com clientes e públicos](references/pesquisa.md)
+
+## Licença
+
+Apache 2.0: veja [LICENSE](LICENSE) e [NOTICE](NOTICE). Pode usar, modificar e redistribuir, inclusive comercialmente, mantendo os avisos de autoria e indicando o que mudou.
