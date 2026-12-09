@@ -73,7 +73,7 @@ Também mostra o ponto de equilíbrio, o mês em que o dinheiro volta (simples e
 ## 6. Impostos e contabilidade
 
 - Peça ao contador as alíquotas sobre vendas e o regime (Simples Nacional, Lucro Presumido ou Lucro Real). Não use percentuais genéricos.
-- **Reforma tributária** (D55): a CBS substitui PIS e Cofins a partir de 2027, e o IBS entra de 2029 a 2033 no lugar de ICMS e ISS ([Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html)). Em plano que atravesse essas datas, peça ao contador a alíquota de cada ano e refaça a conta quando ela mudar.
+- **Reforma tributária** (D55): 2026 é ano de teste; a CBS substitui PIS e Cofins a partir de 2027; ICMS e ISS diminuem de 2029 a 2032 e acabam em 2033, substituídos pelo IBS ([Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm), ADCT, arts. 125 a 129; [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html)). Em plano que atravesse essas datas, peça ao contador a alíquota de cada ano e refaça a conta quando ela mudar.
 - *Ajuste de fora do PEMD (D51):* na contabilidade, gasto com marketing é despesa do mês em que acontece; propaganda e marca criada pela própria empresa não viram ativo ([CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf)). "Investimento" aqui é linguagem de gestão: mostra o retorno ao longo dos meses, não muda o balanço.
 - Sugira ao cliente pedir ao contador uma conta separada para marketing, fora das despesas comerciais, para comparar previsto e realizado.
 

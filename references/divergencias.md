@@ -399,8 +399,8 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D51. Gasto com marketing como ativo no balanço (Yanaze, cap. 22)
 
 - **Metodologia:** ações de comunicação de médio e longo prazo são investimento e devem ir para o ativo, virando despesa só quando a receita acontece; a Lei 11.638/2007 permitiria registrar esses intangíveis.
-- **Outras fontes:** pela norma contábil brasileira, gastos com marcas, logomarcas e listas de clientes, comprados ou criados internamente, vão para o resultado quando acontecem, e propaganda e promoção não entram no custo de um ativo intangível ([CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf), correlato à IAS 38). O próprio capítulo admite que a auditoria pediria o lançamento como despesa.
-- **Força:** norma contábil.
+- **Outras fontes:** pela norma contábil brasileira, gastos com marcas, logomarcas e listas de clientes, comprados ou criados internamente, vão para o resultado quando acontecem; marcas e listas de clientes geradas internamente não são reconhecidas como ativo; e gastos com propaganda e atividades promocionais são despesa (itens 20, 63, 64 e 69, alínea c, do [CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf), correlato à IAS 38). O próprio capítulo admite que a auditoria pediria o lançamento como despesa.
+- **Força:** norma contábil, conferida no texto oficial.
 - **Proposta:** no plugin, marketing é despesa do mês. "Investimento" só como linguagem de gestão, para mostrar o retorno ao longo dos meses.
 - **Decisão:** adotada em 09/12/2026.
 
@@ -431,8 +431,8 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D55. Reforma tributária (Yanaze, cap. 22)
 
 - **Metodologia:** em 2019, a reforma tributária estava em discussão no Congresso; o capítulo usa ICMS, IPI, PIS, Cofins e ISS.
-- **Outras fontes:** a [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) criou CBS, IBS e Imposto Seletivo. Segundo fontes secundárias, 2026 é ano de teste, a CBS substitui PIS e Cofins em 2027 e o IBS substitui ICMS e ISS aos poucos, de 2029 a 2033.
-- **Força:** lei; o cronograma foi conferido em fontes secundárias.
+- **Outras fontes:** a [Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm) fixa a transição no ADCT: teste em 2026, com CBS de 0,9% e IBS de 0,1% (art. 125); cobrança da CBS e extinção de PIS e Cofins em 2027 (art. 126); ICMS e ISS reduzidos a 9/10, 8/10, 7/10 e 6/10 das alíquotas de 2029 a 2032 (art. 128) e extintos em 2033 (art. 129). A [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) regulamenta CBS, IBS e Imposto Seletivo.
+- **Força:** Constituição e lei, conferidas no texto oficial.
 - **Proposta:** alíquotas sempre pelo contador, ano a ano, e refazer a conta quando mudarem. Não usar percentuais de carga tributária do livro.
 - **Decisão:** não depende de escolha; já aplicada.
 

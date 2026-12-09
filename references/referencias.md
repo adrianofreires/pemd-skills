@@ -708,6 +708,7 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Referência | Onde entra | Situação | Observação |
 | --- | --- | --- | --- |
 | Yanaze, *Gestão de marketing e comunicação: avanços e aplicações*, 3ª ed., Saraiva, 2020 (ISBN 9788571441088), caps. 21 e 22 | `viabilidade` | Lida na íntegra | Lida por imagens das páginas; tabelas do cap. 21 ilegíveis |
-| [CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf) | D51 | Consultada em parte | Trechos sobre propaganda e marcas, por resultados de busca e resumos |
-| [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) | D55 | Citação por fontes secundárias | Cronograma de transição conferido em notícias e materiais de contabilidade |
+| [CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf) | D51 | Consultada | Itens 5, 20, 63, 64, 68 e 69, em resumo automático do texto oficial |
+| [Emenda Constitucional nº 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm) | D55 | Consultada | ADCT, arts. 125 a 129, em resumo automático do texto oficial |
+| [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) | D55 | Consultada em parte | Só a primeira parte da página abriu (art. 18 remete às alíquotas de 2027 e 2029) |
 | [Yanaze e Crepaldi, 2005](https://revistas.usp.br/organicom/pt_BR/article/download/138885/134233/269952), *Organicom* | Objetivos de comunicação | Consultada | Resumo automático; numeração vai de 1 a 14 sem o item 7 |
