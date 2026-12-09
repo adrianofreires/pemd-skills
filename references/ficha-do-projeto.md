@@ -53,6 +53,7 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | kpis | não iniciada | | |
 | plano-tatico | não iniciada | | |
 | taticas-cliente | não iniciada | | |
+| taticas-prospects | não iniciada | | |
 
 ## Decisões
 

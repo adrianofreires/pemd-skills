@@ -572,4 +572,26 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | --- | --- | --- | --- |
 | Gmail, diretrizes para remetentes | 46 | Consultada | [Página](https://support.google.com/a/answer/81126) |
 | Apple, Mail Privacy Protection | 46 | Consultada | Só o trecho exibido na busca |
-| LGPD, arts. 7º e 10 | Dica #13 | Conhecida, não conferida | Texto no Planalto |
+
+## Capítulo 47 e Dica PEMD #14
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Zeithaml e outros, 2017 | 47 | Conhecida, não conferida | Tour virtual como evidência tangível |
+| Nota 118 | 47 | Pendente | Diretrizes legais de promoções (ver D43) |
+| Marcos Facó | 47 | Não verificada | Metáfora sobre comprar público |
+| Burger King Noruega, notas 119 e 120 | 47 | Pendente | Números do caso não conferidos |
+| Spector, 2000 | 47 | Conhecida, não conferida | Get Big Fast, Amazon |
+| Nota 121 | 47 | Pendente | Tour virtual da Renner |
+| Porsche, 2016, e Clínica Mayo, 2022 | 47 | Não verificada | Hologramas e realidade virtual |
+| Cesário, Dica #14 | Dica #14 | Não verificada | Storytelling; texto de opinião, sem fontes nas páginas |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| LGPD, arts. 5º, 7º a 11, 14 e 18 | 46, 47 | Consultada | Texto no Planalto |
+| ANPD, guia de legítimo interesse, 2024 | 46, 47 | Consultada | Lido em [cópia do TCE-PB](https://tce.pb.gov.br/wp-content/uploads/2025/03/guia_legitimo_interesse.pdf) |
+| Política de mensagens do WhatsApp Business | 47 | Consultada | Só trechos exibidos na busca |
+| Ministério da Fazenda, promoção comercial | 47 | Consultada | Só trechos exibidos na busca; exceção cultural vista em fontes secundárias |
+| Código de Defesa do Consumidor, art. 36 | Dica #14 | Conhecida, não conferida | Identificação da publicidade |

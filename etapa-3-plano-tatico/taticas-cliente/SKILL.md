@@ -7,7 +7,7 @@ description: Etapa 3 do PEMD, táticas para os clientes atuais. Use quando o usu
 
 Leia antes: `../../references/regras-das-skills.md`, `../../references/modelo-de-entrega.md` e, se houver e-mail, [e-mail marketing](../../references/email-marketing.md).
 
-Trata de quem **já é cliente** (em órgão público ou entidade, quem já usa o serviço). Quem ainda não compra é potencial cliente, com skill própria ainda não criada.
+Trata de quem **já é cliente** (em órgão público ou entidade, quem já usa o serviço). Quem ainda não compra é potencial cliente: use `taticas-prospects`.
 
 ## 1. Peça os dados
 
@@ -16,7 +16,7 @@ Trata de quem **já é cliente** (em órgão público ou entidade, quem já usa 
 | Entrega de `plano-tatico`: objetivos, segmentos e matriz | Ponto de partida | Sim |
 | Quantos clientes, o que compram, com que frequência, quantos se perdem (totais do CRM ou planilha) | Saber o que mudar | Sim, ou lacuna com data |
 | O que o cliente procura, reclama e elogia | Achar o que tem valor | Sim |
-| Base de contatos: origem, permissão, tamanho e atualização | Saber o que se pode enviar | Sim, se houver e-mail |
+| Base de contatos: origem, base legal, tamanho e atualização | Saber o que se pode enviar | Sim, se houver e-mail |
 | Site, CRM, plataforma de e-mail e quem os mantém | Viabilidade | Sim |
 | Resultados de ações anteriores | Não repetir o que falhou | Se houver |
 
@@ -75,4 +75,4 @@ Siga o modelo de entrega, com o resultado esperado do cliente, as ações por pr
 - Todo envio tem base legal registrada e descadastro.
 - Quem decide aprovou.
 
-**Próximo passo:** táticas para potenciais clientes (skill ainda não criada).
+**Próximo passo:** `taticas-prospects`.

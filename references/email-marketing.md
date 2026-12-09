@@ -1,12 +1,12 @@
 # E-mail marketing
 
-Usada pelas skills de táticas. Trata de quem já é cliente ou pediu para receber.
+Usada pelas skills de táticas. Para o primeiro contato com quem não pediu para receber, veja também [contato direto](contato-direto.md).
 
-## 1. Base e permissão
+## 1. Base de contatos
 
 - A **base própria** (compras, formulários, páginas de captura) é a prioridade e a que mais rende.
-- Nunca lista comprada nem disparo para quem não pediu (regra 12).
-- **Em conjunto com parceiro** (*co-branded*): marca com quem o mesmo cliente já se relaciona. Quem tem a permissão envia; a lista não troca de mãos sem base legal.
+- Contato com quem não pediu e lista de terceiro: só com base legal, conforme [contato direto](contato-direto.md).
+- **Em conjunto com parceiro** (*co-branded*): marca com quem o mesmo cliente já se relaciona. Quem tem a relação com a pessoa envia; a lista não troca de mãos sem base legal.
 - **Anúncio em e-mail de terceiro:** o terceiro envia para a base dele. É mídia paga; registre o custo.
 - Registre a origem de cada lista, a base legal (LGPD) e o descadastro.
 - Peça no cadastro só o que será usado.
@@ -40,7 +40,7 @@ Usada pelas skills de táticas. Trata de quem já é cliente ou pediu para receb
 - SPF ou DKIM para qualquer remetente. Acima de cerca de 5.000 mensagens por dia para contas do Gmail: SPF, DKIM **e** DMARC.
 - Link de descadastro visível sempre; em grande volume, também descadastro com um clique, atendido em até 48 horas.
 - Reclamações de spam abaixo de 0,1%, sem nunca chegar a 0,3%.
-- Não comprar endereços.
+- O Gmail orienta a enviar a quem aceitou receber e a não comprar endereços. Não é a LGPD, mas pesa na entrega.
 
 ## 5. Medir
 
@@ -52,4 +52,4 @@ Usada pelas skills de táticas. Trata de quem já é cliente ou pediu para receb
 
 ## 6. Plataforma
 
-Não há ferramenta padrão. Escolha por: integração com o CRM ou a planilha que o cliente já usa; registro de permissão e descadastro; segmentação e automação necessárias; autenticação do domínio; suporte; custo para o tamanho da base.
+Não há ferramenta padrão. Escolha por: integração com o CRM ou a planilha que o cliente já usa; registro da base legal e do descadastro; segmentação e automação necessárias; autenticação do domínio; suporte; custo para o tamanho da base.

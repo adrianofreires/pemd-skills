@@ -51,7 +51,7 @@ Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confir
 - **Conversão:** cada canal leva o público a uma ação definida.
 - **Inteligência:** cada canal devolve dados que alguém lê.
 - Cabe nas horas e na verba disponíveis? Se não, corte canais antes de cortar qualidade.
-- E-mail e mensagens só para quem deu permissão.
+- E-mail e mensagens com base legal e forma de recusar ([contato direto](../../references/contato-direto.md)).
 - Se houver anúncios, leia antes o resultado de `auditoria-midia-paga`. A skill de tática de mídia paga ainda não foi criada.
 
 ## 4. Escolha como organizar o plano

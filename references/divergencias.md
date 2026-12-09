@@ -318,13 +318,21 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** conferir autenticação, descadastro e reclamações antes de enviar em volume e testar a exibição.
 - **Decisão:** não depende de escolha; já aplicada.
 
-## D42. Primeiro contato sem pedido (Dica PEMD #13)
+## D42. Primeiro contato sem pedido (cap. 46 e Dica PEMD #13)
 
 - **Metodologia:** o capítulo 46 trata envio sem permissão como spam; a Dica #13 diz que a primeira mensagem de uma empresa é prospecção legítima mesmo sem pedido.
-- **Outras fontes:** a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) exige base legal para tratar dado pessoal. O legítimo interesse (art. 7º, IX, e art. 10) pode amparar certos contatos, conforme a expectativa da pessoa e um teste de equilíbrio. O [Gmail](https://support.google.com/a/answer/81126) pede que o destinatário tenha aceitado receber.
-- **Força:** o próprio livro tem as duas posições; a lei não proíbe todo primeiro contato.
-- **Proposta:** manter a regra 12, mais estrita.
-- **Decisão:** aplicada pela regra 12; o dono do projeto pode rever (o tema volta nos potenciais clientes).
+- **Outras fontes:** a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) admite o legítimo interesse (art. 7º, IX), inclusive para promover as atividades da organização (art. 10, I), com dados estritamente necessários e transparência. Os canais têm regras próprias, que não são a lei.
+- **Força:** lei.
+- **Proposta:** seguir a LGPD e informar à parte as regras de cada canal.
+- **Decisão:** adotada em 08/12/2026, por escolha do dono do projeto: sem restrição além da lei.
+
+## D43. Quem autoriza promoções e concursos (cap. 47)
+
+- **Metodologia:** no Brasil, o Ministério da Economia regulamenta e valida concursos na internet.
+- **Outras fontes:** a autorização de promoção comercial cabe hoje à [Secretaria de Prêmios e Apostas do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/promocao-comercial/promocao-comercial), com base na Lei 5.768/1971, em qualquer meio.
+- **Força:** órgão oficial.
+- **Proposta:** usar o órgão atual e conferir a regra vigente antes de cada promoção.
+- **Decisão:** não depende de escolha; já aplicada.
 
 ---
 
