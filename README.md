@@ -6,9 +6,9 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.26.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) começou, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, site, redes sociais e mídia paga, e o acompanhamento do plano.
+Versão 0.27.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
 
-Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
+Próximo passo do projeto: testar o método completo com um cliente real.
 
 ## Instalação
 
@@ -67,6 +67,7 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 | `/pemd:taticas-site` | Melhorar site, blog e landing pages, testar e responder leads |
 | `/pemd:taticas-redes-sociais` | Decidir redes, dimensionar horas, planejar a conversa e a crise |
 | `/pemd:taticas-midia-paga` | Planejar, lançar, acompanhar e ampliar anúncios |
+| `/pemd:viabilidade` | Verba, retorno, caixa e ponto de equilíbrio do plano |
 | `/pemd:acompanhamento` | Apresentar, colocar em prática e revisar o plano |
 
 Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente. **Não envie dados de clientes para este repositório.**
@@ -84,7 +85,9 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 
 ## Créditos
 
-A auditoria de mídia paga não vem do livro. A divisão em retorno, oferta, público e verba e os bloqueios partem do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), de Aaron He Zhu, publicado sob licença Apache 2.0. O texto foi reescrito, simplificado e adaptado ao PEMD e ao Brasil.
+A auditoria de mídia paga não vem do livro. A divisão em retorno, oferta, público e verba e os bloqueios partem do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), de Aaron He Zhu, publicado sob licença Apache 2.0. O texto foi reescrito, simplificado e adaptado ao PEMD e ao Brasil. O mesmo vale para a tática de mídia paga, o plano de crise e o registro de promessas.
+
+A viabilidade econômica e financeira parte de Mitsuru Higuchi Yanaze, *Gestão de marketing e comunicação: avanços e aplicações* (3ª ed., Saraiva, 2020), capítulos 21 e 22, reescritos e com correções registradas nas divergências.
 
 ## Documentos
 

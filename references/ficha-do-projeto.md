@@ -60,6 +60,7 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | taticas-site | não iniciada | | |
 | taticas-redes-sociais | não iniciada | | |
 | taticas-midia-paga | não iniciada | | |
+| viabilidade | não iniciada | | |
 | acompanhamento | não iniciada | | |
 
 ## Decisões

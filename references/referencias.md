@@ -702,3 +702,12 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), Apache 2.0, versão de 08/12/2026 (65fdb89) | Mídia paga, crise, medição, regra de teste, registro de promessas | Consultada em parte | Ideias reescritas; nenhum texto ou código copiado |
 | [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 36 e 38 | Registro de promessas | Consultada | Guarda das provas e ônus da prova |
 | [Resolução CD/ANPD nº 15/2024](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024) | Crise | Citação por fontes secundárias | Prazo de 3 dias úteis, em dobro para pequeno porte; texto oficial não aberto |
+
+## Complementos de Yanaze (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| Yanaze, *Gestão de marketing e comunicação: avanços e aplicações*, 3ª ed., Saraiva, 2020 (ISBN 9788571441088), caps. 21 e 22 | `viabilidade` | Lida na íntegra | Lida por imagens das páginas; tabelas do cap. 21 ilegíveis |
+| [CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf) | D51 | Consultada em parte | Trechos sobre propaganda e marcas, por resultados de busca e resumos |
+| [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) | D55 | Citação por fontes secundárias | Cronograma de transição conferido em notícias e materiais de contabilidade |
+| [Yanaze e Crepaldi, 2005](https://revistas.usp.br/organicom/pt_BR/article/download/138885/134233/269952), *Organicom* | Objetivos de comunicação | Consultada | Resumo automático; numeração vai de 1 a 14 sem o item 7 |

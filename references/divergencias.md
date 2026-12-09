@@ -396,6 +396,46 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** além da conduta de quem pesquisa, cumprir a LGPD para dados sensíveis.
 - **Decisão:** não depende de escolha; já aplicada.
 
+## D51. Gasto com marketing como ativo no balanço (Yanaze, cap. 22)
+
+- **Metodologia:** ações de comunicação de médio e longo prazo são investimento e devem ir para o ativo, virando despesa só quando a receita acontece; a Lei 11.638/2007 permitiria registrar esses intangíveis.
+- **Outras fontes:** pela norma contábil brasileira, gastos com marcas, logomarcas e listas de clientes, comprados ou criados internamente, vão para o resultado quando acontecem, e propaganda e promoção não entram no custo de um ativo intangível ([CPC 04 (R1)](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_04_R1_rev_14.pdf), correlato à IAS 38). O próprio capítulo admite que a auditoria pediria o lançamento como despesa.
+- **Força:** norma contábil.
+- **Proposta:** no plugin, marketing é despesa do mês. "Investimento" só como linguagem de gestão, para mostrar o retorno ao longo dos meses.
+- **Decisão:** adotada em 09/12/2026.
+
+## D52. Lucro extra medido contra o ano anterior (Yanaze, cap. 21)
+
+- **Metodologia:** o exemplo mede o lucro extra do plano comparando o lucro do ano com o do ano anterior, sem as estratégias.
+- **Outras fontes:** raciocínio de causa e efeito: mudança de mercado, preço ou concorrência entre os dois anos entra na conta como se fosse efeito do plano. O próprio capítulo 22 pede critérios para isolar o efeito das ações de outros acontecimentos simultâneos.
+- **Força:** lógica, sem estudo específico.
+- **Proposta:** comparar com uma projeção do mesmo período sem o plano e chamar o resultado de estimado; quando houver como, testar com grupo de comparação (`acompanhamento`).
+- **Decisão:** adotada em 09/12/2026.
+
+## D53. Verba como percentual da receita (Yanaze, cap. 22)
+
+- **Metodologia:** o capítulo critica a verba imposta a partir do orçamento do ano anterior, mas o caso prático fixa a verba de comunicação e marketing como percentual da receita, como fazem muitas empresas.
+- **Outras fontes:** raciocínio de gestão: percentual da receita faz a verba cair quando a venda cai, quando talvez seja preciso o contrário, e não diz se as ações cabem.
+- **Força:** fraca; não há estudo comparando os métodos nesta pesquisa.
+- **Proposta:** montar a verba pelo custo das ações necessárias para os objetivos, mês a mês, e usar o percentual do setor só como conferência.
+- **Decisão:** adotada em 09/12/2026.
+
+## D54. Taxa de retorno do exemplo (Yanaze, cap. 22)
+
+- **Metodologia:** investimento de R$ 1 milhão, ganho de R$ 50 mil por mês e custo de capital de 1% ao mês: retorno em 23 meses (juros compostos) ou 22 (juros simples); taxa de retorno de 4,35% ao mês (compostos) ou 4,45% (simples).
+- **Outras fontes:** conta refeita: 20 meses sem juros e 23 meses descontados a 1% ao mês, com juros compostos ou simples; os 22 meses não se reproduzem. 4,35% é 1 dividido por 23, o inverso do prazo, e não taxa de retorno. A taxa verdadeira depende de quanto tempo o ganho dura: cerca de 1,5% ao mês se durar 24 meses, 3,6% em 36, 4,7% em 60 e 5% se fosse para sempre.
+- **Força:** conta verificada.
+- **Proposta:** o script calcula a taxa pelos meses informados e avisa que ela muda com a duração do efeito.
+- **Decisão:** não depende de escolha; já aplicada.
+
+## D55. Reforma tributária (Yanaze, cap. 22)
+
+- **Metodologia:** em 2019, a reforma tributária estava em discussão no Congresso; o capítulo usa ICMS, IPI, PIS, Cofins e ISS.
+- **Outras fontes:** a [Lei Complementar nº 214/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html) criou CBS, IBS e Imposto Seletivo. Segundo fontes secundárias, 2026 é ano de teste, a CBS substitui PIS e Cofins em 2027 e o IBS substitui ICMS e ISS aos poucos, de 2029 a 2033.
+- **Força:** lei; o cronograma foi conferido em fontes secundárias.
+- **Proposta:** alíquotas sempre pelo contador, ano a ano, e refazer a conta quando mudarem. Não usar percentuais de carga tributária do livro.
+- **Decisão:** não depende de escolha; já aplicada.
+
 ---
 
 Cobertura: os artigos lidos chegaram como resumo automático, não como o texto em si (o de Mitchell, até cerca de 93% da página; o de Jansen, a primeira parte da página; os números de Larson e Czerwinski, de uma cópia publicada em blog; o de Borah, até cerca de 91% da cópia do autor). Confira um número no original antes de reutilizá-lo.

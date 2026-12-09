@@ -16,6 +16,7 @@ O plano só vale se for adotado, acompanhado e revisto quando a realidade mudar.
 | Entregas do PEMD e a ficha do projeto | Base do resumo | Sim |
 | Indicadores e fichas de `kpis` | O que acompanhar | Sim |
 | Ações com responsável, prazo e custo | O que cobrar | Sim |
+| Resultado de `viabilidade` | Comparar previsto e realizado | Recomendado |
 | Quem decide, quem executa e quem precisa saber | Adaptar a conversa | Sim |
 
 Se faltar etapa, apresente como parcial e diga o que ficou sem base.
@@ -26,7 +27,7 @@ Curto, claro e voltado a decisões:
 
 1. Os principais achados e o que eles mudam.
 2. Objetivos e como serão medidos.
-3. O que será feito, por quem, quando e com quanto.
+3. O que será feito, por quem, quando e com quanto, e o retorno e o caixa esperados (`viabilidade`).
 4. O que **não** será feito.
 5. Riscos, premissas e dados que faltam (`Estimado` aparece como estimado).
 6. O que se pede para aprovar.
@@ -47,7 +48,7 @@ Use a versão resumida de `plano-tatico` e não leve dados pessoais para a apres
 | Ritmo | Olhar | Decidir |
 | --- | --- | --- |
 | Semanal | Ações atrasadas e problemas | O que destravar |
-| Mensal | Indicadores-chave contra a meta | Manter, ajustar ou parar táticas |
+| Mensal | Indicadores-chave contra a meta; venda extra e gasto previstos contra realizados | Manter, ajustar ou parar táticas |
 | Trimestral | Premissas, SWOT, concorrentes | O que do plano precisa ser refeito |
 
 Cada relatório diz **o que mudou, por que provavelmente mudou e o que será feito**. Número que não leva a decisão sai.

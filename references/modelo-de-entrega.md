@@ -92,7 +92,8 @@ PEMD/
     │   ├── 07-taticas-site
     │   ├── 08-taticas-redes-sociais
     │   ├── 09-taticas-midia-paga
-    │   └── 10-acompanhamento
+    │   ├── 10-viabilidade
+    │   └── 11-acompanhamento
     └── dados/          (exportações e planilhas recebidas)
 ```
 
