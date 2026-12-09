@@ -677,7 +677,11 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Referência | Cap. | Situação | Observação |
 | --- | --- | --- | --- |
 | Sterne, 2010 | 53 | Não verificada | Relevância leva as pessoas a ouvir e repassar |
-| Notas 139 a 145; Sarma, 2022; Lisboa, 2022 | Reflexões | Pendente | Martech, computação quântica, metaverso, alertas sobre IA |
+| Nota 140: [Sarma, 2022](https://mittechreview.com.br/o-alarde-sobre-a-computacao-quantica-e-um-problema/) | Reflexões | Consultada | Texto de opinião de um físico; o livro o resume corretamente |
+| Nota 141: [Lisboa, 2022](https://canaltech.com.br/rv-ra/nem-funcionarios-usam-o-metaverso-da-meta-afirma-documento-vazado-227010/) | Reflexões | Consultada | Diz que a equipe usava pouco, por hábito e falhas; "recusar-se" é mais forte que a fonte |
+| Nota 142, pelo assunto: [g1/France Presse, 2023](https://g1.globo.com/tecnologia/noticia/2023/03/29/musk-e-centenas-de-especialistas-pedem-pausa-no-avanco-de-sistemas-com-inteligencia-artificial.ghtml) | Reflexões | Consultada | Cita Musk, não Gates nem Harari. Harari [assinou a carta](https://siliconangle.com/2023/03/29/tech-executives-researchers-others-call-pause-cutting-edge-ai-model-development/); Gates [rejeitou a pausa](https://fortune.com/2023/04/05/bill-gates-microsoft-questions-elon-musk-plan-for-a-i-development-ban/), mas assinou depois [a declaração sobre risco de extinção](https://safe.ai/work/statement-on-ai-risk) |
+| Nota 145, pelo assunto: [Gualda, 2015](https://www.administradores.com.br/artigos/confira-5-tendencias-de-marketing-digital-para-2015) | Reflexões | Consultada | Mostra micro-vídeos como tendência para 2015; sozinha não mostra repetição ano a ano |
+| Notas 139, 143 e 144 | Reflexões | Pendente | Não recebidas |
 | Kotler sobre Marketing Digital e Neuromarketing | Reflexões | Não verificada | Entrevista sem fonte nas páginas recebidas |
 | Smidts, 2002 | Dica #18 | Não verificada | Origem do termo |
 | Zaltman | Dica #18 | Consultada | O texto o chama de médico; [a Harvard Business School](https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6579) registra doutorado em sociologia |
