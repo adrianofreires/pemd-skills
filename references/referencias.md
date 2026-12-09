@@ -694,3 +694,11 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Troll e outros, 2024 | Dica #18 | Citação confirmada | Só resumos; apoia o preço terminado em 99, com efeito pequeno |
 | Venkatraman e outros, 2015 | Dica #18 | Citação confirmada | Só resumos de terceiros |
 | LGPD, arts. 5º, II, e 11 | Dica #18 | Consultada | Legítimo interesse não está no art. 11 |
+
+## Complementos para a Etapa 3 (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills), Apache 2.0, versão de 08/12/2026 (65fdb89) | Mídia paga, crise, medição, regra de teste, registro de promessas | Consultada em parte | Ideias reescritas; nenhum texto ou código copiado |
+| [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 36 e 38 | Registro de promessas | Consultada | Guarda das provas e ônus da prova |
+| [Resolução CD/ANPD nº 15/2024](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024) | Crise | Citação por fontes secundárias | Prazo de 3 dias úteis, em dobro para pequeno porte; texto oficial não aberto |

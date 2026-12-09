@@ -52,11 +52,27 @@ Use a versão resumida de `plano-tatico` e não leve dados pessoais para a apres
 
 Cada relatório diz **o que mudou, por que provavelmente mudou e o que será feito**. Número que não leva a decisão sai.
 
-## 5. Saiba quando revisar
+## 5. Combine a regra antes de cada mudança
+
+*Complemento de fora do PEMD.* Preencha antes de começar:
+
+| O que muda | O que se espera | Indicador | Comparado com | Data de leitura | Regra para decidir | Quem decide |
+| --- | --- | --- | --- | --- | --- | --- |
+
+Na data, escolha uma saída:
+
+- **Manter:** cumpriu a regra.
+- **Seguir testando:** aponta na direção certa, mas ainda faltam dados. Marque nova data.
+- **Desfazer:** ficou pior pela mesma régua.
+- **Inconclusivo:** sem base de comparação, medição com falha ou outra coisa mudou junto.
+
+Mude uma coisa por vez, espere o tempo que o cliente leva para decidir e não escolha a data olhando o resultado. Para teste de duas versões de página, use `../taticas-site/scripts/teste_ab.py`. Ação sem comparação possível pode ser feita, mas o relatório não diz que ela causou o resultado.
+
+## 6. Saiba quando revisar
 
 Mudança de mercado, concorrente, lei, verba ou equipe; indicador fora do rumo em duas leituras seguidas; premissa que caiu. Refaça só a parte afetada, rodando a skill daquela etapa, e salve como nova versão.
 
-## 6. Antes de adotar uma novidade
+## 7. Antes de adotar uma novidade
 
 Primeiro o básico: atendimento, comunicação interna, processos, entrega, canais que já funcionam e os dados que a organização já tem (CRM, atendimento, e-mails). Depois, para a novidade:
 
@@ -64,8 +80,8 @@ Primeiro o básico: atendimento, comunicação interna, processos, entrega, cana
 - quanto custa em dinheiro e horas;
 - teste pequeno, com prazo e critério de saída.
 
-## 7. Entrega e pronto
+## 8. Entrega e pronto
 
-Siga o modelo de entrega, com o resumo, o registro de aprovação, o calendário de acompanhamento e a ficha do projeto atualizada.
+Siga o modelo de entrega, com o resumo, o registro de aprovação, o calendário de acompanhamento, o quadro de mudanças em teste e a ficha do projeto atualizada.
 
 Está pronto quando há aprovação registrada, data da primeira leitura e um responsável pelo acompanhamento.

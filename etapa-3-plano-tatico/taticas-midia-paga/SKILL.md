@@ -1,0 +1,105 @@
+---
+name: taticas-midia-paga
+description: Etapa 3 do PEMD, táticas de mídia paga (Ads). Use quando o usuário quiser planejar, montar, lançar, otimizar ou ampliar campanhas no Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads ou outra plataforma, definir verba, públicos, palavras-chave, criativos e lances, controlar o gasto, trocar anúncios cansados ou decidir se vale investir mais.
+---
+
+# Táticas de mídia paga (Etapa 3)
+
+Leia antes: `../../references/regras-das-skills.md`, `../../references/modelo-de-entrega.md` e [antes de lançar](../../references/antes-de-lancar.md).
+
+*Complemento de fora do PEMD:* o roteiro não vem do livro. Segue o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, orquestrar, ativar e escalar), reescrito aqui, sem depender daquele plugin.
+
+**Esta skill planeja e orienta.** Publicar anúncio, mudar verba ou lance e enviar lista de clientes só com autorização expressa de quem decide, para cada ação. Não peça senhas.
+
+## 1. Peça os dados
+
+| Dado | Para quê | Obrigatório |
+| --- | --- | --- |
+| Entrega de `plano-tatico`: objetivos, indicadores e públicos | Saber a que o anúncio serve | Sim |
+| Preço, margem de contribuição e, se houver dado, quanto o cliente compra ao longo do tempo | Limite de custo | Sim |
+| Quantos leads viram venda | Limite por lead | Sim, se vender por lead |
+| Verba por mês, impostos e custo de gestão e criação | O que cabe | Sim |
+| `auditoria-midia-paga`, se já anunciou | Partir do que aconteceu | Se houver |
+| Páginas de destino, quem atende os leads e em quanto tempo | Não pagar por visita perdida | Sim |
+| Quem é dono das contas, do pixel e do pagamento; quem aprova e quem pode pausar | Operação | Sim |
+
+## 2. Antes de tudo: vale anunciar agora?
+
+Calcule os limites e escreva as contas:
+
+- **Retorno mínimo:** ROAS de empate = 1 ÷ margem de contribuição.
+- **Máximo por cliente:** a margem que o cliente deixa, no prazo que a empresa aceita esperar.
+- **Máximo por lead:** máximo por cliente × parte dos leads que vira venda.
+
+Número sem dado entra como `Estimado`, e o primeiro ciclo serve para medi-lo.
+
+Resolva antes de gastar: medição testada, página que responde ao anúncio, quem atenda o lead rápido (veja `../taticas-site/scripts/tempo_resposta.py`) e capacidade de entregar o que for vendido.
+
+## 3. Pesquisar
+
+- **Procura:** há gente buscando? Use termos de pesquisa já registrados e o planejador de palavras da plataforma.
+- **Concorrentes:** ofertas, mensagens e destinos, nas bibliotecas de anúncios citadas em `auditoria-midia-paga`.
+- **Públicos:** separe quem não conhece a marca, quem já demonstrou interesse e quem já é cliente. Defina quem **não** deve ver o anúncio.
+- **Listas e remarketing:** só com base legal, aviso e respeito a quem recusou (LGPD). Sem direcionar publicidade a crianças e adolescentes por perfil ([Lei 15.211/2025, art. 22](https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15211.htm)).
+- **Categorias restritas:** confira a política atual da plataforma para o setor do cliente.
+
+## 4. Orquestrar
+
+**Onde anunciar**, pela situação do público:
+
+| Situação | Ponto de partida |
+| --- | --- |
+| Já procura a solução | Anúncios na busca |
+| Tem o problema, mas não procura | Redes sociais e vídeo |
+| Decide por cargo ou empresa | Segmentação profissional, como a do LinkedIn |
+| Já visitou ou comprou | Remarketing e listas, com os cuidados da seção 3 |
+
+- **Poucas campanhas.** Verba dividida demais não ensina nada. Um tema por grupo, sem campanhas disputando o mesmo termo ou público.
+- **Verba de teste:** custo esperado por resultado × quantidade de resultados necessária para julgar. Se não couber, teste menos coisas ou meça um passo anterior à venda, dizendo que é um substituto.
+- **Lances:** estratégias automáticas dependem de volume de conversões. Confira o que a plataforma pede hoje. A meta parte do custo já alcançado, não do desejado.
+- **Criativos:** ao menos dois ângulos diferentes (benefício, problema, prova, condição). Cada anúncio repete a promessa da página de destino e usa só o que está no registro de promessas.
+
+Registre antes de lançar a regra de cada teste, como em `acompanhamento`.
+
+## 5. Ativar
+
+- [ ] Conversão de teste conferida e links com UTM.
+- [ ] Promessas aprovadas e avisos obrigatórios.
+- [ ] Palavras negativas, locais, idioma e horários.
+- [ ] Redes parceiras e lugares onde o anúncio **não** pode aparecer.
+- [ ] Verba diária ou total, data de fim e alerta de gasto.
+- [ ] Conta, pixel e pagamento em nome do cliente.
+- [ ] Quem pode pausar, inclusive fora do expediente.
+- [ ] Aprovação registrada.
+
+## 6. Acompanhar e escalar
+
+| Quando | Olhar | Fazer |
+| --- | --- | --- |
+| Primeiros dias | Anúncio reprovado, gasto fora do previsto, conversão sem registro | Corrigir erro, não otimizar |
+| Semanal | Termos de pesquisa, lugares, ritmo do gasto, cansaço | Negativar, trocar peça, ajustar |
+| Mensal | Vendas da fonte única × plataforma, custo real | Manter, mudar ou parar |
+
+- **Aprendizado:** enquanto a plataforma indicar que a campanha está aprendendo, evite mudanças grandes e não julgue o resultado.
+- **Termos de pesquisa:** gasto relevante sem conversão vira candidato a negativa; termo que converte vira palavra-chave. Não decida só por cliques.
+- **Ritmo:** gasto até hoje ÷ gasto previsto até hoje.
+- **Cansaço:** compare com o começo da própria campanha. Frequência subindo com cliques e conversões caindo pede peça nova; alcance parado pede público maior. Antes, confirme que a medição não quebrou.
+- **Custo real e retorno:** use `../../etapa-1-diagnostico/auditoria-midia-paga/scripts/cac_roas.py`, como descrito em `auditoria-midia-paga`.
+- **Aumentar verba:** aos poucos, só se a última leitura ficou dentro do limite. Julgue quanto custou o resultado **a mais**, não apenas a média.
+- **O anúncio causou a venda?** O painel não prova. Quando a verba justificar, compare com um grupo ou região sem anúncio.
+
+## 7. Resuma por prazo e entregue
+
+| Público | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
+| --- | --- | --- | --- |
+
+Siga o modelo de entrega, com as contas de limite, a estrutura das campanhas, os públicos e exclusões, os criativos, a verba, a lista de ativação e a rotina. Cada ação também entra na tabela de `plano-tatico`.
+
+## 8. Pronto para avançar quando
+
+- Os limites de custo estão escritos, com a origem de cada número.
+- A medição foi testada, ou está registrado quem aceitou lançar sem ela.
+- Cada campanha tem objetivo, verba, regra de parada e responsável.
+- Quem decide aprovou.
+
+**Próximo passo:** `acompanhamento`.

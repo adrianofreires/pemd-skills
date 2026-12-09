@@ -91,7 +91,8 @@ PEMD/
     │   ├── 06-taticas-talentos
     │   ├── 07-taticas-site
     │   ├── 08-taticas-redes-sociais
-    │   └── 09-acompanhamento
+    │   ├── 09-taticas-midia-paga
+    │   └── 10-acompanhamento
     └── dados/          (exportações e planilhas recebidas)
 ```
 

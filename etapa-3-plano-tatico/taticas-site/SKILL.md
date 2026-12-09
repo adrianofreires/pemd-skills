@@ -5,7 +5,7 @@ description: Etapa 3 do PEMD, táticas para o site, o blog e as landing pages. U
 
 # Táticas para o site (Etapa 3)
 
-Leia antes: `../../references/regras-das-skills.md`, `../../references/modelo-de-entrega.md` e [ferramentas de melhoria](../../references/ferramentas-de-melhoria.md).
+Leia antes: `../../references/regras-das-skills.md`, `../../references/modelo-de-entrega.md` e [ferramentas de melhoria](../../references/ferramentas-de-melhoria.md). Antes de publicar página ou campanha, confira [medição e promessas](../../references/antes-de-lancar.md).
 
 O site e o que deriva dele (blog, landing pages) são o canal que a organização mais controla. Arrume-o antes de investir em trazer mais gente.
 

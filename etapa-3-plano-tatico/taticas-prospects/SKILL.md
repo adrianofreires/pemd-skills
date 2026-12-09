@@ -43,7 +43,7 @@ Tour virtual, fotos em 360º ou realidade aumentada ajudam a "provar" antes de i
 
 Buscam conversão direta: links patrocinados, rede de display, remarketing e anúncios em redes sociais. A conversão é a final da organização (venda, matrícula, adesão a uma causa). Nem todo anúncio é de performance: alguns servem para tornar a marca conhecida e se medem de outro modo.
 
-Antes de gastar: leia `auditoria-midia-paga`, confira se a conversão é medida e se a página responde às três perguntas. Remarketing usa dados de navegação: precisa de base legal e aviso (veja o guia de cookies da ANPD). A skill de tática de mídia paga ainda não foi criada.
+Para planejar as campanhas, use `taticas-midia-paga`. Antes de gastar: leia `auditoria-midia-paga`, confira se a conversão é medida e se a página responde às três perguntas. Remarketing usa dados de navegação: precisa de base legal e aviso (veja o guia de cookies da ANPD). A skill de tática de mídia paga ainda não foi criada.
 
 ## 6. Promoções, sorteios e concursos
 

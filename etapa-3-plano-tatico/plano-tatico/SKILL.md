@@ -65,7 +65,7 @@ Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confir
 - **Inteligência:** cada canal devolve dados que alguém lê.
 - Cabe nas horas e na verba disponíveis? Se não, corte canais antes de cortar qualidade.
 - E-mail e mensagens com base legal e forma de recusar ([contato direto](../../references/contato-direto.md)).
-- Se houver anúncios, leia antes o resultado de `auditoria-midia-paga`. A skill de tática de mídia paga ainda não foi criada.
+- Se houver anúncios, use `taticas-midia-paga`, partindo do resultado de `auditoria-midia-paga`.
 
 ## 5. Escolha como organizar o plano
 
@@ -97,7 +97,14 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 3. **Diferente dos concorrentes:** por que o público escolheria esta organização? A diferença precisa ser percebida e valorizada por ele, não só pela empresa.
 4. **Simples:** quem executa, aprova ou fornece entende o que se espera.
 
-## 8. Caminhos a evitar
+## 8. Antes de lançar
+
+*Complemento de fora do PEMD:* siga [antes de lançar](../../references/antes-de-lancar.md):
+
+- **Medição:** padrão de UTM, conversão de teste e uma fonte única para vendas e leads.
+- **Promessas:** cada afirmação com prova, validade e quem aprovou.
+
+## 9. Caminhos a evitar
 
 - **Basear o plano em ações em tempo real** (reagir a um acontecimento do momento). O efeito costuma durar pouco.
   *Ajuste de fora do PEMD:* podem ser aproveitadas como oportunidade quando o assunto combina com a marca e não é sensível (tragédia, conflito, dor de alguém), há quem aprove em poucas horas, há um limite de horas de trabalho e o resultado será medido além das curtidas. Humor sozinho não basta: o [estudo disponível](https://doi.org/10.1177/0022242919899383) só viu efeito quando vinha com rapidez ou surpresa, no Twitter e sem medir vendas.
@@ -111,19 +118,21 @@ Vale olhar bons exemplos de outros setores, perguntando sempre o que se aplica �
 
 Não use números de usuários de redes sociais de memória ou do livro: eles mudam. Consulte fonte atual, com data, e diga o que o número mede (alcance de anúncio e cadastro não são usuários ativos).
 
-## 9. Entrega
+## 10. Entrega
 
 Siga o modelo de entrega, com:
 
 - O foco escolhido e o que ficou de fora.
 - A avaliação do portfólio e a Matriz de Canal x Público.
 - As ações, organizadas por público ou por canal.
+- O padrão de UTM e o registro de promessas.
 - Uma **versão resumida** para comunicar o plano, com até 10 páginas ou 20 slides, que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores.
 
-## 10. Pronto para avançar quando
+## 11. Pronto para avançar quando
 
 - Todo objetivo tem ao menos uma ação, e toda ação tem objetivo e responsável.
 - A matriz cabe na equipe e na verba.
+- Há como medir o que será lançado, ou a lacuna está escrita.
 - Quem decide aprovou.
 
 **Próximo passo:** as táticas por público, começando por `taticas-cliente`.
