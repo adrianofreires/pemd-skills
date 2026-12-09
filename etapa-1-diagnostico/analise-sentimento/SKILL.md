@@ -66,7 +66,12 @@ A [evidência](https://doi.org/10.1073/pnas.2308950121) de bom desempenho não i
 
 ## 6. Quem reclama do concorrente
 
-O livro cita a chance de abordar quem se queixa de outra marca com uma oferta. *Ajuste de fora do PEMD:* **não aborde a pessoa**, nem em público nem por mensagem. Registre a dor como oportunidade e use-a, agregada, em oferta e conteúdo. Responda quando ela pedir indicação ou citar a sua marca, e não monte lista de reclamantes. Resposta não solicitada [tende a ser pior recebida](https://doi.org/10.1016/j.intmar.2011.07.001) (não lido na íntegra).
+O livro cita a chance de abordar quem se queixa de outra marca com uma oferta. *Ajuste de fora do PEMD (D29):*
+
+- Registre a dor como oportunidade e use-a, agregada, em oferta e conteúdo.
+- **Em público:** responda quando a pessoa pedir alternativas ou citar a sua marca, de forma útil, sem atacar o concorrente e sem empurrar venda.
+- **Por mensagem:** permitido dentro de [contato direto](../../references/contato-direto.md): base legal registrada (dado tornado público pela própria pessoa se usa conforme a finalidade e a boa-fé da publicação, [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), art. 7º, §§ 3º e 4º), só o dado necessário, identificação e forma fácil de recusar.
+- Resposta não solicitada de marca [tende a ser pior recebida](https://doi.org/10.1016/j.intmar.2011.07.001) (estudo sobre queixas contra a própria marca, não lido na íntegra): teste em poucos casos e veja a reação antes de virar rotina.
 
 ## 7. Escolher ferramenta de monitoramento
 

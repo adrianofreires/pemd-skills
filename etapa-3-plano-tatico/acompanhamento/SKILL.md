@@ -69,7 +69,7 @@ Na data, escolha uma saída:
 
 Mude uma coisa por vez, espere o tempo que o cliente leva para decidir e não escolha a data olhando o resultado. Para teste de duas versões de página, use `../taticas-site/scripts/teste_ab.py`. Ação sem comparação possível pode ser feita, mas o relatório não diz que ela causou o resultado.
 
-*Ajuste de fora do PEMD (D61):* em promoção de preço, leia o resultado também depois do fim, comparando com período ou região sem promoção. Venda abaixo do normal logo depois indica que parte da venda foi só antecipada.
+*Ajuste de fora do PEMD (D61):* em promoção de preço, leia o resultado também depois do fim, comparando com período ou região sem promoção. Venda abaixo do normal logo depois indica que parte da venda foi só antecipada. Em produto novo, acompanhe também a recompra de quem experimentou na promoção.
 
 ## 6. Saiba quando revisar
 

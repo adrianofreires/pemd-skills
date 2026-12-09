@@ -87,7 +87,7 @@ Classifique **cada** ameaça por probabilidade de ocorrer e tamanho do impacto.
 | **Impacto alto** | Acompanhar de perto e ter plano de contingência | Monitorar e ter contingência simples |
 | **Impacto baixo** | Monitorar | Em geral, ignorar |
 
-*Ajuste de fora do PEMD:* ameaça de impacto alto tem plano de contingência **mesmo sendo improvável**: o que dispara, quem decide e os primeiros passos. A matriz é só uma triagem, e [matrizes de risco podem classificar mal](https://doi.org/10.1111/j.1539-6924.2008.01030.x) (não lido na íntegra).
+*Ajuste de fora do PEMD, por precaução:* ameaça de impacto alto tem plano de contingência **mesmo sendo improvável**: o que dispara, quem decide e os primeiros passos. Não há estudo mostrando que isso melhora resultados; a regra existe porque a matriz é só uma triagem e [matrizes de risco podem classificar mal](https://doi.org/10.1111/j.1539-6924.2008.01030.x) (não lido na íntegra), e porque uma contingência simples custa pouco.
 
 Nas duas matrizes: *complemento*, combine antes o que é "alto" e "baixo" e registre o motivo, quem avaliou e a data. Não use só cor.
 

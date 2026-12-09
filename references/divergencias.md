@@ -218,18 +218,19 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 ## D29. Abordar quem reclama do concorrente (cap. 37)
 
 - **Metodologia:** monitorar queixas contra concorrentes e abordar a pessoa com uma oferta.
-- **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) condiciona o uso de dado público à finalidade e à boa-fé.
+- **Outras fontes:** num experimento, a resposta não solicitada de uma marca em espaço dos consumidores foi pior recebida que a resposta pedida ([Van Noort e Willemsen, 2012](https://doi.org/10.1016/j.intmar.2011.07.001), não lido na íntegra). Tratava de queixas sobre a própria marca. A [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) permite usar dado tornado público pela pessoa conforme a finalidade e a boa-fé da publicação (art. 7º, §§ 3º e 4º).
 - **Força:** indireta.
-- **Proposta:** não abordar individualmente; usar as queixas, agregadas, em oferta e conteúdo; responder quando a pessoa pedir indicação ou citar a marca.
-- **Decisão:** adotada em 08/12/2026.
+- **Proposta original (08/12/2026):** não abordar individualmente. Revista porque era mais rígida que a evidência e que a LGPD.
+- **Proposta atual:** usar as queixas, agregadas, em oferta e conteúdo; responder em público quando a pessoa pedir alternativas ou citar a marca, sem atacar o concorrente; contato privado dentro de `contato-direto` (base legal, dado mínimo, forma de recusar); testar em poucos casos antes de virar rotina.
+- **Decisão:** adotada em 08/12/2026; revista em 09/12/2026 para a proposta atual.
 
 ## D30. Ameaça improvável e grave (cap. 38)
 
 - **Metodologia:** ameaça de impacto alto e probabilidade baixa é apenas monitorada.
 - **Outras fontes:** matrizes de risco distinguem mal os riscos e podem dar nota maior a um risco menor ([Cox, 2008](https://doi.org/10.1111/j.1539-6924.2008.01030.x), não lido na íntegra).
-- **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing.
-- **Proposta:** ameaça de impacto grave recebe um plano de contingência simples, mesmo sendo improvável.
-- **Decisão:** adotada em 08/12/2026.
+- **Força:** crítica matemática a matrizes de risco em geral, sem teste em marketing. Nenhum estudo testa se ter contingência melhora resultados.
+- **Proposta:** por precaução, não por evidência, ameaça de impacto grave recebe um plano de contingência simples (o que dispara, quem decide, primeiros passos), mesmo sendo improvável.
+- **Decisão:** adotada em 08/12/2026; rotulada como precaução em 09/12/2026.
 
 ## D31. Resultado direto primeiro e a marca no fim da fila (cap. 40)
 
@@ -480,9 +481,10 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 
 - **Metodologia:** depois de uma promoção temporária, as vendas caem, mas se estabilizam acima do nível anterior.
 - **Outras fontes:** em 560 categorias de supermercados holandeses, em quatro anos, o efeito das promoções sobre a demanda da categoria se dissipou em cerca de dez semanas e raramente ficou permanente ([Nijs e outros, 2001](https://doi.org/10.1287/mksc.20.1.1.10197), não lido na íntegra). Em dados de painel de duas categorias, os efeitos permanentes sobre compra da categoria, escolha de marca e quantidade foram praticamente nulos ([Pauwels, Hanssens e Siddarth, 2002](https://doi.org/10.1509/jmkr.39.4.421.19114), não lido na íntegra).
-- **Força:** boa para bens de consumo em supermercado; não testado em serviços ou B2B.
+- **Força:** boa para bens de consumo em supermercado e categorias maduras; não testado em produto novo, serviços ou B2B.
 - **Proposta:** tratar a promoção como efeito temporário. Na `viabilidade`, contar só as semanas do efeito e descontar a venda que foi apenas antecipada; no `acompanhamento`, medir depois do fim, comparando com o período sem promoção.
-- **Decisão:** adotada em 09/12/2026.
+- **Ajuste (09/12/2026):** patamar maior depois da promoção só com evidência própria, como a recompra de quem experimentou o produto novo, marcado como `Estimado`.
+- **Decisão:** adotada em 09/12/2026; ajustada no mesmo dia.
 
 ## D62. Vantagem do pioneiro (Yanaze, cap. 8)
 

@@ -43,7 +43,7 @@ Se os dois resultados ficarem muito distantes, revise as premissas antes de segu
 
 *Ajuste de fora do PEMD (D52):* compare com uma projeção do mesmo período **sem o plano** (a tendência atual, a sazonalidade, o que o mercado está fazendo), não com o ano anterior. Mudança do mercado entre um ano e outro não é efeito do plano.
 
-*Ajuste de fora do PEMD (D61):* em **promoção de preço**, conte só as semanas em que o efeito dura e desconte a venda que foi apenas antecipada (quem compraria depois, ou fez estoque). Não projete as vendas num patamar mais alto depois do fim.
+*Ajuste de fora do PEMD (D61):* em **promoção de preço**, conte só as semanas em que o efeito dura e desconte a venda que foi apenas antecipada (quem compraria depois, ou fez estoque). Por padrão, não projete as vendas num patamar mais alto depois do fim. A exceção é ter evidência própria, como a recompra de quem experimentou o produto na promoção, comum em produto novo; nesse caso, marque a projeção como `Estimado`, com a premissa.
 
 Ações que não vendem diretamente (marca, patrocínio, imprensa, relacionamento) são medidas por indicadores ligados ao objetivo de comunicação definido em `kpis`. Não invente valor em reais para elas. Se houver dado que ligue o indicador à venda, use-o e diga de onde veio.
 
