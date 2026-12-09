@@ -341,7 +341,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Limites:** "menor" é relativo (média de 5 mil contra 161 mil seguidores); na base principal, custo e alcance foram estimados; o custo de administrar muitos perfis não entrou na conta; para tornar a marca conhecida, os autores admitem que perfis grandes provavelmente ainda fazem sentido.
 - **Força:** estudos revisados por pares, sobre publicações pagas, não sobre eventos nem imprensa.
 - **Proposta:** escolher pelo objetivo, depois da aderência ao público. Para alcance, olhar seguidores e engajamento. Para venda, começar por perfis menores, testar com cupom ou link e comparar o custo por venda, incluindo as horas da equipe.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D45. O fim do press release (cap. 48)
 
@@ -349,7 +349,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** em 2026, 66% de cerca de 1.900 jornalistas disseram usar material de relações públicas, como releases, sugestões de pauta e kits, para ter ideias; 72% disseram que menos de um quarto das sugestões é relevante ([Cision, 2026](https://www.cision.com/about/press-releases/2026-press-releases/pr-emerges-as-the-primary-source-for-journalists-in-high-pressure-newsrooms-302770936/)).
 - **Força:** pesquisa de mercado internacional, de empresa que vende distribuição de releases; não é específica do Brasil.
 - **Proposta:** manter o release como material-base na sala de imprensa e enviar a quem cobre o assunto, com mensagem própria.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D46. Seleção por jogos (cap. 50 e Dica PEMD #16)
 
@@ -357,6 +357,22 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** uma revisão de 34 estudos concluiu que avaliações em forma de jogo não oferecem vantagem suficiente para serem recomendadas no lugar dos métodos convencionais, embora a reação dos candidatos tenda a ser um pouco melhor ([Ramos-Villagrasa e outros, 2022](https://doi.org/10.3389/fpsyg.2022.952002)). Numa meta-análise de métodos de seleção, a entrevista estruturada ficou em primeiro lugar na previsão do desempenho ([Sackett e outros, 2022](https://doi.org/10.1037/apl0000994), não lido na íntegra).
 - **Força:** revisão sistemática e meta-análise; os estudos sobre jogos são poucos e muitos com estudantes. O caso do livro mostra inscritos, não a qualidade das contratações.
 - **Proposta:** usar jogos para atrair e mostrar o trabalho, e decidir a contratação por critérios do cargo, com entrevista estruturada e amostra de trabalho.
+- **Decisão:** adotada em 08/12/2026.
+
+## D47. Mais landing pages, mais leads (cap. 52, Quadro 55)
+
+- **Metodologia:** com apoio em pesquisa da HubSpot, passar de 10 para 15 páginas, com pequenas variações, pode aumentar os leads em 55%.
+- **Outras fontes:** o [texto da HubSpot](https://blog.hubspot.com/marketing/screw-up-landing-page-list) compara empresas com quantidades diferentes de páginas; ele mesmo informa que de 1 a 5 para 6 a 10 a maioria não teve aumento. O Google trata páginas quase iguais feitas para a busca como [spam](https://developers.google.com/search/docs/essentials/spam-policies).
+- **Força:** comparação entre empresas feita por quem vende a ferramenta, não experimento: quem tem mais páginas pode ter mais verba, equipe e visitas.
+- **Proposta:** criar uma página quando houver oferta, público ou origem de visita que peça outra mensagem, medir cada uma e não usar 55% como promessa.
+- **Decisão:** pendente.
+
+## D48. SEO antes dos anúncios quando a verba é curta (Dica PEMD #17)
+
+- **Metodologia:** com verba muito limitada, o SEO deve ter prioridade sobre links patrocinados e outras formas de publicidade paga.
+- **Outras fontes:** o [Google informa](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) que mudanças podem levar de horas a vários meses para fazer efeito, e que nem toda mudança traz diferença visível. Em dados de 900 adultos dos EUA, quem viu resumo de IA clicou num resultado comum em 8% das visitas, contra 15% sem resumo ([Pew, 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)).
+- **Força:** documentação da própria plataforma e estudo de navegação dos EUA (só trechos vistos). Nada disso compara o retorno de SEO e anúncios.
+- **Proposta:** manter o básico de SEO sempre; escolher o restante pelo prazo do objetivo. Se é preciso vender em poucos meses ou o site é novo, testar anúncios em pequena escala, com conversão medida, enquanto o SEO amadurece.
 - **Decisão:** pendente.
 
 ---

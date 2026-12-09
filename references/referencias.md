@@ -644,3 +644,27 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | MPT, nota técnica GT de Raça 001/2018 | 50 | Consultada | Só trechos exibidos na busca |
 | Lei 12.288/2010, art. 39 | 50 | Consultada | Só trechos exibidos na busca |
 | Leis 8.213/1991, art. 93; 9.029/1995; 13.146/2015 | 50 | Conhecida, não conferida | Percentuais da cota citados de memória |
+
+## Capítulos 51 e 52 e Dica PEMD #17
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Sterne, 2010 | 51 | Não verificada | Ouvir antes de responder |
+| Depoimento de executivo do Marriott | 51 | Não verificada | Relato do autor |
+| Matriz de Avaliação do Portfólio de Canais | 51 | Da própria metodologia | |
+| Diretrizes da HubSpot, CXL, Rez, Renaux e Politi | 52 | Não verificada | Fontes do quadro de pontos do site |
+| Krug, nota 132 | 52 | Pendente | "Não me faça pensar" |
+| Notas 133 a 138 | 52 | Pendente | Blogs e e-book do autor |
+| Rodrigues, 2014; Medeiros e outros, 2014; Rez, 2018 | 52 | Não verificada | Blogs e landing pages |
+| Pesquisa HubSpot sobre quantidade de landing pages | 52 | Consultada | Texto no blog da HubSpot, trechos |
+| Casos próprios do autor (cor de botão, ligação em até 60 minutos) | 52 | Não verificada | Sem dados do teste |
+
+### Fontes de contraponto ou complemento (não citadas nas páginas recebidas)
+
+| Referência | Cap. | Situação | Observação |
+| --- | --- | --- | --- |
+| Oldroyd, McElheran e Elkington, 2011, Harvard Business Review | 52 | Citação confirmada | Resumos de terceiros |
+| Google, políticas de spam e guia inicial de SEO | 52, Dica #17 | Consultada | |
+| Pew Research Center, 2025 | Dica #17 | Consultada | Trechos exibidos na busca |
+| Microsoft Clarity, exigência de consentimento | Dica #17 | Consultada | Páginas de terceiros |
+| Adobe XD em modo de manutenção | Dica #17 | Consultada | The Register, 2024, e páginas de terceiros |

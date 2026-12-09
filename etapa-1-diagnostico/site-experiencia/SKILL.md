@@ -195,4 +195,4 @@ Use o modelo de entrega, com:
 - Desempenho e código foram testados nas mesmas páginas para todas as marcas.
 - O verificador e o roteiro manual foram aplicados, e está escrito o que não foi testado.
 
-**Próximo passo:** `site-seo`.
+**Próximo passo:** `site-seo`. As melhorias entram depois em `taticas-site`.

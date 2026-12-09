@@ -1,6 +1,6 @@
 ---
 name: plano-tatico
-description: Etapa 3 do PEMD, ponto de partida do plano tático. Use quando o usuário quiser começar o plano tático ou o plano de ações, escolher canais para cada público, montar a Matriz de Canal x Público, delimitar o foco de produtos, públicos e canais, revisar táticas antes de executar ou preparar a versão resumida do plano.
+description: Etapa 3 do PEMD, ponto de partida do plano tático. Use quando o usuário quiser começar o plano tático ou o plano de ações, escolher canais para cada público, decidir quais canais manter, testar, investir ou descartar, montar a Matriz de Canal x Público, delimitar o foco de produtos, públicos e canais, revisar táticas antes de executar ou preparar a versão resumida do plano.
 ---
 
 # Plano tático: ponto de partida (Etapa 3)
@@ -33,7 +33,20 @@ O livro recomenda não tentar resolver tudo de uma vez:
 
 Em negócio pequeno, os números podem ser menores. Registre o que ficou de fora e por quê.
 
-## 3. Monte a Matriz de Canal x Público
+## 3. Avalie o portfólio de canais
+
+Para cada canal do levantamento (pode incluir SMS, WhatsApp, webinários, imprensa, eventos, atendimento e mídia fora da internet), responda: quanto a organização o valoriza **hoje** e quanto ele importa para o que ela **vai precisar**?
+
+| Hoje | Futuro | Caminho |
+| --- | --- | --- |
+| Baixa | Baixa | **Descartar.** Na dúvida, deixe de lado e reavalie em alguns meses |
+| Alta | Baixa | **Questionar.** Teste se ainda cumpre um objetivo |
+| Baixa | Alta | **Investir.** Está subutilizado |
+| Alta | Alta | **Atacar.** Concentre ações e recursos |
+
+Mostre a matriz a quem decide para discutir. *Complemento de fora do PEMD:* apoie cada nota em números (contatos, vendas, custo, horas) ou marque como `Estimado`. Ao fechar um canal, avise o público, aponte para onde ir e não abandone o perfil a ponto de alguém se passar pela marca.
+
+## 4. Monte a Matriz de Canal x Público
 
 Canais nas linhas, públicos nas colunas. Marque onde cada público será trabalhado, só com base no que o diagnóstico mostrou.
 
@@ -54,11 +67,13 @@ Os nomes acima são exemplo; use os públicos e canais do cliente. Depois confir
 - E-mail e mensagens com base legal e forma de recusar ([contato direto](../../references/contato-direto.md)).
 - Se houver anúncios, leia antes o resultado de `auditoria-midia-paga`. A skill de tática de mídia paga ainda não foi criada.
 
-## 4. Escolha como organizar o plano
+## 5. Escolha como organizar o plano
 
-**Por público** ou **por canal**: as duas formas valem. Pergunte qual a equipe acompanha melhor. Em qualquer uma, toda ação indica público, canal e objetivo.
+**Por público** ou **por canal**: as duas formas valem. Pergunte qual a equipe acompanha melhor. Em qualquer uma, toda ação indica público, canal e objetivo. O canal é desdobramento da estratégia: o centro continua sendo o público.
 
-## 5. Escreva cada ação
+Organizando por canal, faça um quadro para cada um, com os públicos nas linhas e os três prazos nas colunas.
+
+## 6. Escreva cada ação
 
 | Ação | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Responsável | Prazo | Custo e horas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,7 +85,7 @@ Para comunicar, resuma **um quadro por público**:
 
 Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. Preencha também a coluna de táticas da árvore montada em `kpis`.
 
-## 6. Passe pelos quatro testes
+## 7. Passe pelos quatro testes
 
 1. **Segmentado:** diz para qual público e qual oferta.
 2. **Boa experiência para o cliente:**
@@ -82,10 +97,11 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 3. **Diferente dos concorrentes:** por que o público escolheria esta organização? A diferença precisa ser percebida e valorizada por ele, não só pela empresa.
 4. **Simples:** quem executa, aprova ou fornece entende o que se espera.
 
-## 7. Caminhos a evitar
+## 8. Caminhos a evitar
 
 - **Basear o plano em ações em tempo real** (reagir a um acontecimento do momento). O efeito costuma durar pouco.
   *Ajuste de fora do PEMD:* podem ser aproveitadas como oportunidade quando o assunto combina com a marca e não é sensível (tragédia, conflito, dor de alguém), há quem aprove em poucas horas, há um limite de horas de trabalho e o resultado será medido além das curtidas. Humor sozinho não basta: o [estudo disponível](https://doi.org/10.1177/0022242919899383) só viu efeito quando vinha com rapidez ou surpresa, no Twitter e sem medir vendas.
+- **Atender primeiro quem reclama só porque está numa rede social.** A ordem segue a gravidade, o prazo prometido e o cliente, não o canal.
 - **Insistir em rede social que não funciona.** Pergunte se a organização precisa estar ali. Julgue cada canal pelo objetivo dele (canal de marca ou relacionamento não se julga só por venda direta), pelo custo e pelas horas.
 - **Produzir conteúdo e esperar que o achem.** Planeje onde e como será entregue; faça menos e melhor.
 - **Relatórios que ninguém usa.** Relate o que mostra se os indicadores-chave avançam.
@@ -94,16 +110,16 @@ Vale olhar bons exemplos de outros setores, perguntando sempre o que se aplica �
 
 Não use números de usuários de redes sociais de memória ou do livro: eles mudam. Consulte fonte atual, com data, e diga o que o número mede (alcance de anúncio e cadastro não são usuários ativos).
 
-## 8. Entrega
+## 9. Entrega
 
 Siga o modelo de entrega, com:
 
 - O foco escolhido e o que ficou de fora.
-- A Matriz de Canal x Público.
+- A avaliação do portfólio e a Matriz de Canal x Público.
 - As ações, organizadas por público ou por canal.
 - Uma **versão resumida** para comunicar o plano, com até 10 páginas ou 20 slides, que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores.
 
-## 9. Pronto para avançar quando
+## 10. Pronto para avançar quando
 
 - Todo objetivo tem ao menos uma ação, e toda ação tem objetivo e responsável.
 - A matriz cabe na equipe e na verba.

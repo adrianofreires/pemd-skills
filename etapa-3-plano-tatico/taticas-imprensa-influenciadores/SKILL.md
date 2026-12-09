@@ -47,14 +47,24 @@ Deixe a sala **aberta**, sem login para ver o conteúdo, e fácil de achar pela 
 
 ## 5. Releases e abordagem
 
-A sala funciona junto com a otimização para busca. Escreva o material para ser achado e compartilhado, e envie a quem cobre o assunto, com uma mensagem própria para a pessoa.
+A sala funciona junto com a otimização para busca. Escreva o material para ser achado e compartilhado.
+
+*Ajuste de fora do PEMD* (o livro aponta a rejeição ao release tradicional): mantenha o release como material-base na sala e envie **só a quem cobre o assunto**, com uma mensagem própria para a pessoa. Sem notícia de verdade, não envie.
 
 ## 6. Escolha os influenciadores
 
-- Parta do público e do nicho, não da fama.
-- Olhe o engajamento (compartilhamentos, marcações, comentários e respostas), não só o número de seguidores.
-- Considere nomes locais, mesmo para oferta nacional.
-- *Complemento de fora do PEMD:* confira o histórico da pessoa, sinais de seguidores falsos e parcerias com concorrentes. Para venda, use cupom ou link próprio e compare o custo por venda.
+Primeiro, a aderência: o público e o nicho, não a fama. Considere nomes locais, mesmo para oferta nacional. Depois, escolha pelo objetivo.
+
+*Ajuste de fora do PEMD* (o livro diz que o engajamento define a influência, não os seguidores):
+
+| Objetivo | O que olhar | Como medir |
+| --- | --- | --- |
+| Tornar a marca conhecida | Seguidores e engajamento (compartilhamentos, marcações, comentários e respostas) | Alcance e custo por pessoa alcançada |
+| Vender | Comece por perfis menores, vários deles, em teste | Cupom ou link próprio; custo por venda, **incluindo as horas da equipe** |
+
+Os estudos que sustentam isso tratam de publicações pagas e de venda direta ao consumidor ([Beichert e outros, 2024](https://doi.org/10.1177/00222429231217471)): confirme com um teste no caso do cliente.
+
+*Complemento:* confira o histórico da pessoa, sinais de seguidores falsos e parcerias com concorrentes.
 
 ## 7. Eventos e experiências
 

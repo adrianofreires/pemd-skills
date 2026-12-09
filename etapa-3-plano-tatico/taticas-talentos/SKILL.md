@@ -43,6 +43,8 @@ Sem site, uma página simples ou o perfil em rede profissional já atende.
 
 Um desafio pode atrair, mostrar o trabalho na prática e reconhecer participantes. Antes de lançar, defina o que ele avalia, como pesa na decisão, as regras e como quem tem deficiência participa. Considere o custo: um aplicativo próprio raramente cabe em equipe pequena.
 
+*Ajuste de fora do PEMD* (o livro apresenta o jogo como substituto de avaliações ultrapassadas): use o desafio para **atrair e mostrar o trabalho**, não para decidir sozinho. Decida por critérios do cargo, com entrevista estruturada (mesmas perguntas e mesma régua para todos) e amostra de trabalho. A evidência sobre jogos na seleção ainda não mostra vantagem sobre os métodos convencionais ([Ramos-Villagrasa e outros, 2022](https://doi.org/10.3389/fpsyg.2022.952002)).
+
 ## 6. Dentro da lei
 
 *Complemento de fora do PEMD.* Confirme com o jurídico.
@@ -71,4 +73,4 @@ Siga o modelo de entrega. Currículos e dados de candidatos ficam fora de reposi
 - As obrigações legais foram conferidas.
 - Quem decide aprovou.
 
-**Próximo passo:** as demais táticas do plano (skills ainda não criadas).
+**Próximo passo:** `taticas-site`.
