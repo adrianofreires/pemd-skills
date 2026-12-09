@@ -1,4 +1,4 @@
-# Antes de lançar: medição e promessas
+# Antes de lançar: medição, promessas e público
 
 *Complemento de fora do PEMD.* Vale para anúncios, site, e-mail, redes e parcerias. Em negócio pequeno, duas abas de uma planilha bastam.
 
@@ -39,5 +39,12 @@ Entra aqui todo número, comparação, "o melhor", garantia, prazo, preço, desc
 - O fornecedor deve guardar os dados que sustentam a publicidade, e cabe a quem a patrocina provar que é verdadeira ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 36, parágrafo único, e art. 38). Publicidade enganosa é proibida (art. 37).
 - Sem prova, não publique. Se a prova vale menos que a frase (um período, uma região, uma amostra), reduza a frase.
 - Oferta que venceu sai de todos os lugares: anúncio, página, e-mail agendado e publicação fixada.
+- **Escassez e prazo** ("últimas vagas", "só hoje", contador regressivo) só se forem verdade, com a quantidade ou a data registradas aqui. Falsos, são publicidade enganosa (art. 37).
+- **Preço diferente por forma ou prazo de pagamento** é permitido, desde que o desconto seja informado em lugar visível ([Lei nº 13.455/2017](https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm)). Há projeto para revogá-la: confira se continua em vigor.
 - Setores regulados (saúde, crédito, bebidas, ensino, profissões com conselho) têm regras próprias: confira as vigentes.
 - A agência pede a prova ao cliente por escrito e guarda a resposta.
+
+## 3. Público
+
+- **Crianças:** não dirija publicidade a crianças nem peça que elas convençam os pais. Publicidade que se aproveita da falta de julgamento e experiência da criança é abusiva ([Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 37, § 2º; [Resolução Conanda nº 163/2014](https://www.santos.sp.gov.br/static/files_www/conselhos/CMDCA/2014-03-13_resoluo_conanda_n163.pdf)). Anúncio para menores de 18 anos por perfil é proibido ([Lei nº 15.211/2025](https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15211.htm), art. 22).
+- **Dados sensíveis:** origem racial ou étnica, religião, opinião política, saúde, vida sexual, dado genético ou biométrico de uma pessoa só podem ser tratados nas hipóteses do art. 11 da [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), e legítimo interesse não serve. Para segmentar por esses temas, use pesquisas e dados agregados, não listas de pessoas. As plataformas de anúncios também restringem esse tipo de público.

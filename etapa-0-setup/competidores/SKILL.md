@@ -47,6 +47,8 @@ Se o cliente usa CRM, sugira um campo de motivo de ganho e perda nos leads.
 | Alerta vermelho | Nenhuma vantagem clara ou durável |
 | Desvantagem | Perde no que importa: rever o negócio antes de investir em divulgação |
 
+**Imitar concorrente** (*complemento de fora do PEMD*): ideias, formatos e preços podem ser seguidos; marca, nome, embalagem, desenho registrado, patente e textos de outra empresa, não. Falsificar ou confundir o cliente com a marca alheia é crime e concorrência desleal ([Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm), arts. 189 a 195).
+
 ## 3. Entrega
 
 Use o modelo de entrega, com:
