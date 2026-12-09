@@ -48,4 +48,29 @@ Ao terminar o conjunto de análises, consolide os principais achados e os rumos 
 
 ## Onde guardar
 
-Peça ao usuário que guarde cada entrega numa pasta do cliente, fora deste repositório, por exemplo `pemd-cliente/0-setup/01-marca-alvo.md`. A skill seguinte pede essa entrega como entrada.
+Quem usa pode nunca ter ligado uma pasta ao Claude. Não presuma: veja o que você consegue fazer nesta conversa e explique em linguagem simples só o caso que vale.
+
+```
+PEMD/
+└── nome-do-cliente/
+    ├── ficha-do-projeto.md
+    ├── 0-setup/
+    ├── 1-diagnostico/
+    └── dados/          (exportações e planilhas recebidas)
+```
+
+**Caso 1: há uma pasta conectada.** Crie você mesmo a estrutura que faltar e grave os arquivos. Diga onde ficaram.
+
+**Caso 2: a pessoa usa o Claude no computador, mas não conectou a pasta.** Com plano pago e o aplicativo Claude para computador, peça que ela:
+
+1. Crie uma pasta chamada `PEMD` em Documentos. Uma só serve para todos os clientes.
+2. Na conversa, clique em **+**, escolha **Add folder** (adicionar pasta) e selecione a pasta `PEMD`.
+
+Se numa conversa nova a pasta não aparecer para você, peça para repetir o passo 2.
+
+**Caso 3: sem acesso a pasta** (navegador, celular ou plano gratuito). Entregue a ficha e cada entrega como arquivos para baixar. Se não puder criar arquivos, entregue o texto para copiar. Peça que a pessoa:
+
+1. Guarde os arquivos numa pasta por cliente.
+2. Na próxima conversa, anexe a `ficha-do-projeto.md` e as entregas que a skill pedir.
+
+Só diga que salvou o que de fato gravou. Dados de clientes nunca vão para o repositório do plugin.

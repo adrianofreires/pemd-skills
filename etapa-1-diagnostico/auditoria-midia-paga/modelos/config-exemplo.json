@@ -1,0 +1,29 @@
+{
+  "midia": {
+    "arquivo": "midia.csv",
+    "plataforma": "plataforma",
+    "campanha": "campanha",
+    "data": "data",
+    "gasto": "gasto",
+    "conversoes": "conversoes",
+    "valor_conversoes": "valor_conversoes"
+  },
+  "vendas": {
+    "arquivo": "vendas.csv",
+    "id": "id",
+    "data": "data",
+    "origem": "origem",
+    "status": "status",
+    "valor": "valor",
+    "novo_cliente": "novo_cliente"
+  },
+  "status_venda": ["ganho"],
+  "origens": {
+    "Meta": ["facebook ads", "instagram ads"],
+    "Google": ["google ads"]
+  },
+  "acrescimo_percentual": { "Meta": 12.15 },
+  "custos_extras": 500,
+  "margem": 40,
+  "periodo": { "de": "2026-11-01", "ate": "2026-11-30" }
+}
