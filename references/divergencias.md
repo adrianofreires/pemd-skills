@@ -168,6 +168,7 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** num painel de 900 adultos dos EUA, o clique em resultado tradicional ocorreu em 8% das visitas com resumo de IA e em 15% sem ele ([Pew Research, março de 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)). O Search Console tem um [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en) (cliques, impressões e CTR em AI Overviews e AI Mode, sem as consultas).
 - **Força:** moderada para o efeito nos cliques (observacional, só EUA); alta para a existência do relatório.
 - **Proposta:** acrescentar à `site-seo` um passo: ler esse relatório para o próprio site e testar um conjunto fixo de perguntas sobre a marca e a categoria no Google e em assistentes de IA, anotando data, quem é citado, com qual fonte e se há erro. As respostas variam, então é amostra, não ranking.
+- **Atualização (08/12/2026):** um experimento com sorteio nos EUA, preliminar e sem revisão por pares, confirmou a queda de cliques orgânicos onde o resumo de IA aparece (veja D48).
 - **Decisão:** adotada em 08/12/2026.
 
 ## D23. Leitura do Google Trends (cap. 35)
@@ -365,15 +366,19 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Outras fontes:** o [texto da HubSpot](https://blog.hubspot.com/marketing/screw-up-landing-page-list) compara empresas com quantidades diferentes de páginas; ele mesmo informa que de 1 a 5 para 6 a 10 a maioria não teve aumento. O Google trata páginas quase iguais feitas para a busca como [spam](https://developers.google.com/search/docs/essentials/spam-policies).
 - **Força:** comparação entre empresas feita por quem vende a ferramenta, não experimento: quem tem mais páginas pode ter mais verba, equipe e visitas.
 - **Proposta:** criar uma página quando houver oferta, público ou origem de visita que peça outra mensagem, medir cada uma e não usar 55% como promessa.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ## D48. SEO antes dos anúncios quando a verba é curta (Dica PEMD #17)
 
 - **Metodologia:** com verba muito limitada, o SEO deve ter prioridade sobre links patrocinados e outras formas de publicidade paga.
-- **Outras fontes:** o [Google informa](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) que mudanças podem levar de horas a vários meses para fazer efeito, e que nem toda mudança traz diferença visível. Em dados de 900 adultos dos EUA, quem viu resumo de IA clicou num resultado comum em 8% das visitas, contra 15% sem resumo ([Pew, 2025](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)).
-- **Força:** documentação da própria plataforma e estudo de navegação dos EUA (só trechos vistos). Nada disso compara o retorno de SEO e anúncios.
+- **Outras fontes:**
+  - O [Google informa](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) que mudanças podem levar de horas a vários meses para fazer efeito.
+  - Num experimento com sorteio, 1.065 pessoas nos EUA, no computador: onde o resumo de IA aparecia, os cliques em resultados orgânicos caíram cerca de 38%, e os cliques em anúncios quase não mudaram ([Agarwal e Sen, 2026](https://www.tse-fr.eu/sites/default/files/TSE/documents/sem2026/eco_platforms/agarwal_google_search_aio.pdf), versão preliminar sem revisão por pares).
+  - Em experimentos no eBay, anúncios no nome da própria marca não mostraram ganho de curto prazo; nos demais termos, influenciaram quem era novo ou comprava pouco, com retorno médio negativo ([Blake e outros, 2015](https://doi.org/10.3982/ECTA12423), não lido na íntegra).
+  - Resultados orgânicos e anúncios da mesma empresa podem se reforçar ([Yang e Ghose, 2010](https://doi.org/10.1287/mksc.1090.0552), não lido na íntegra).
+- **Força:** nada disso compara, para uma empresa pequena, o retorno de SEO e de anúncios com a mesma verba. Por isso a regra é decidir pelo prazo e medir.
 - **Proposta:** manter o básico de SEO sempre; escolher o restante pelo prazo do objetivo. Se é preciso vender em poucos meses ou o site é novo, testar anúncios em pequena escala, com conversão medida, enquanto o SEO amadurece.
-- **Decisão:** pendente.
+- **Decisão:** adotada em 08/12/2026.
 
 ---
 

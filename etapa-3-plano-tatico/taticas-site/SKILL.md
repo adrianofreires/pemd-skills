@@ -56,7 +56,7 @@ Só crie se houver quem escreva com regularidade. Diga para que serve (informar,
 - A página diz o mesmo que o anúncio, e-mail ou publicação que levou até ela.
 - O tamanho acompanha o risco da decisão: compra cara ou séria pede mais informação e provas.
 - Formulário só com o necessário, com aviso de uso dos dados ([contato direto](../../references/contato-direto.md)).
-- Crie páginas próprias para ofertas e públicos que pedem mensagens diferentes e meça cada uma. *Complemento:* cópias quase iguais feitas para a busca contrariam as [políticas de spam do Google](https://developers.google.com/search/docs/essentials/spam-policies).
+- *Ajuste de fora do PEMD* (o livro sugere multiplicar páginas com pequenas variações): crie uma página quando a **oferta, o público ou a origem da visita** pedirem outra mensagem, meça cada uma e não prometa aumento por quantidade de páginas. Cópias quase iguais feitas para a busca contrariam as [políticas de spam do Google](https://developers.google.com/search/docs/essentials/spam-policies).
 - **Antes de divulgar, faça a conversão inteira** no celular (Android e iPhone) e no computador, até o contato chegar a quem atende.
 
 ## 6. Responda rápido
@@ -77,7 +77,11 @@ Texto e cor de botão, chamada principal e campos do formulário podem ser testa
 
 ## 8. Busca e anúncios
 
-Trate o SEO como parte do site, com especialista se a busca pesar no negócio. Com verba muito curta, o livro o prioriza sobre os anúncios; avise que o efeito [pode levar meses](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
+Trate o SEO como parte do site, com especialista se a busca pesar no negócio.
+
+*Ajuste de fora do PEMD* (com verba muito curta, o livro prioriza o SEO sobre os anúncios): mantenha o básico de SEO sempre e escolha o restante **pelo prazo do objetivo**. O efeito do SEO [pode levar meses](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). Se é preciso vender em poucos meses ou o site é novo, teste anúncios em pequena escala, com a conversão medida, enquanto o SEO amadurece.
+
+*Complemento:* os anúncios tendem a pesar mais em quem ainda não conhece ou compra pouco. Anúncio no próprio nome da marca pode só pagar por quem já chegaria: teste antes de manter ([Blake e outros, 2015](https://doi.org/10.3982/ECTA12423), experimento numa empresa muito conhecida, não lido na íntegra).
 
 ## 9. Resuma por prazo e entregue
 

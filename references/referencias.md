@@ -668,3 +668,6 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Pew Research Center, 2025 | Dica #17 | Consultada | Trechos exibidos na busca |
 | Microsoft Clarity, exigência de consentimento | Dica #17 | Consultada | Páginas de terceiros |
 | Adobe XD em modo de manutenção | Dica #17 | Consultada | The Register, 2024, e páginas de terceiros |
+| Agarwal e Sen, 2026 | Dica #17 | Consultada | Versão preliminar no site da Toulouse School of Economics |
+| Blake, Nosko e Tadelis, 2015 | Dica #17 | Citação confirmada | Só resumos |
+| Yang e Ghose, 2010 | Dica #17 | Citação confirmada | Só resumos |
