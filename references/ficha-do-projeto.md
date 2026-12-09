@@ -1,6 +1,6 @@
 # Modelo da ficha do projeto
 
-Uma ficha por cliente, no arquivo `ficha-do-projeto.md`. É o que permite retomar o trabalho em outra conversa sem repetir perguntas. Copie o modelo abaixo e preencha só o que se sabe; o resto fica como `Lacuna`.
+Uma ficha por cliente, com o nome `ficha-do-projeto` (arquivo `.md` no computador, Documento no Google Drive). É o que permite retomar o trabalho em outra conversa sem repetir perguntas. Copie o modelo abaixo e preencha só o que se sabe; o resto fica como `Lacuna`.
 
 Não registre senhas, nem nome, telefone, e-mail ou documento de clientes do cliente.
 
@@ -19,6 +19,7 @@ Atualizada em: [data] por [quem]
 | Horizonte do plano | |
 | Patrocinador executivo | |
 | Quem conduz | |
+| Onde o projeto fica (computador, Google Drive ou arquivos baixados) | |
 
 ## Onde estamos
 

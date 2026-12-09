@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.11.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
+Versão 0.12.0: as Etapas 0 (Setup) e 1 (Diagnóstico) estão completas e prontas para teste. As Etapas 2 (Direcionamento) e 3 (Plano Tático) ainda não têm skills.
 
 Previsto para a Etapa 3: tática de mídia paga, tendo como referência o ciclo de anúncios do [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (pesquisar, montar, conferir antes de gastar e escalar), sem depender dele.
 
@@ -22,9 +22,15 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 ## Como começar
 
 1. Instale o plugin (acima) e deixe ligada a execução de código nas configurações do Claude.
-2. **No aplicativo para computador, com plano pago:** crie uma pasta `PEMD` em Documentos e conecte-a na conversa pelo botão **+**, em **Add folder**. O Claude cria as subpastas de cada cliente.
-3. **No navegador, no celular ou no plano gratuito:** o Claude entrega os arquivos para baixar. Guarde-os por cliente e anexe a ficha do projeto na conversa seguinte.
-4. Digite `/pemd:iniciar`. Ele explica o resto.
+2. Digite `/pemd:iniciar`. Ele pergunta onde guardar o projeto e explica o resto.
+
+| Onde guardar | Como ligar | Requisito |
+| --- | --- | --- |
+| Computador (inclusive pasta sincronizada do Drive, OneDrive ou Dropbox) | Crie uma pasta `PEMD` e conecte-a pelo botão **+**, em **Add folder** | Aplicativo para computador e plano pago |
+| Google Drive | Botão **+**, em **Connectors**, ative o Google Drive | Conta Google; em conta de empresa, pode precisar de liberação |
+| Nenhum dos dois | O Claude entrega os arquivos; anexe a ficha na conversa seguinte | Nenhum |
+
+Em qualquer caso, cada cliente tem sua pasta, com uma ficha do projeto e os arquivos em nomes padronizados.
 
 Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CRM ou planilha. Há [planilhas-modelo](etapa-1-diagnostico/auditoria-midia-paga/modelos/).
 
