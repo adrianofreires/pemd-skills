@@ -16,10 +16,11 @@ Atualizada em: [data] por [quem]
 | Campo | Informação |
 | --- | --- |
 | Objeto do PEMD (marca, produto, unidade) | |
+| Vende serviço? (tipo, contato, capacidade fixa) | |
 | Horizonte do plano | |
 | Patrocinador executivo | |
 | Quem conduz | |
-| Onde o projeto fica (computador, Google Drive ou arquivos baixados) | |
+| Onde o projeto fica (computador, Google Drive ou arquivos baixados) e caminho da pasta do cliente | |
 
 ## Onde estamos
 

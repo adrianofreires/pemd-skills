@@ -33,7 +33,7 @@ Calcule os limites e escreva as contas:
 
 Número sem dado entra como `Estimado`, e o primeiro ciclo serve para medi-lo.
 
-Resolva antes de gastar: medição testada, página que responde ao anúncio, quem atenda o lead rápido (veja `../taticas-site/scripts/tempo_resposta.py`) e capacidade de entregar o que for vendido.
+Resolva antes de gastar: medição testada, página que responde ao anúncio, quem atenda o lead rápido (veja `../taticas-site/scripts/tempo_resposta.py`) e capacidade de entregar o que for vendido. Em serviço com agenda, confira a agenda e use anúncios para preencher horários vazios, não para lotar o que já está cheio ([serviços](../../references/servicos.md), seção 7).
 
 ## 3. Pesquisar
 
@@ -61,6 +61,8 @@ Resolva antes de gastar: medição testada, página que responde ao anúncio, qu
 - **Frequência pela situação.** *Ajuste de fora do PEMD (D65):* não fixe número mínimo de exposições. Marca conhecida, mensagem simples e compra frequente: priorize alcance no público certo e presença contínua. Marca ou produto novo, mensagem complexa ou decisão longa: planeje mais exposições, espaçadas. Use o limite de frequência da plataforma, leia os sinais de cansaço e, quando a verba permitir, teste duas frequências entre regiões ou públicos.
 
 **Mensagem.** *Complemento de fora do PEMD (Yanaze, cap. 18, com estudos):*
+
+- **Serviço:** mostre o atendimento acontecendo, números documentados, credenciais e o passo a passo, e reduza o risco percebido ([serviços](../../references/servicos.md), seção 9).
 
 - **Admitir um limite verdadeiro** (preço maior, prazo, para quem não serve) tende a aumentar a credibilidade. O efeito sobre a atitude em relação à marca sobe com um pouco de informação negativa e cai com muita ([Eisend, 2006](https://doi.org/10.1016/j.ijresmar.2005.11.001), não lido na íntegra); a dose certa não está definida, então teste.
 - **Medo só com saída.** Apelos ao medo mudaram atitudes, intenções e comportamentos, com mais efeito quando a mensagem dizia o que fazer e mostrava que a pessoa consegue fazer ([Tannenbaum e outros, 2015](https://doi.org/10.1037/a0039729), não lido na íntegra). O risco citado precisa ser real e provado.

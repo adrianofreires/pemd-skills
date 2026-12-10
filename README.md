@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.29.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
+Versão 0.34.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
 
 Próximo passo do projeto: testar o método completo com um cliente real.
 
@@ -27,7 +27,7 @@ No Claude, em **Plugins**, adicione o marketplace `adrianofreires/pemd-skills` e
 | Onde guardar | Como ligar | Requisito |
 | --- | --- | --- |
 | Computador (inclusive pasta sincronizada do Drive, OneDrive ou Dropbox) | Crie uma pasta `PEMD` e conecte-a pelo botão **+**, em **Add folder** | Aplicativo para computador e plano pago |
-| Google Drive | Botão **+**, em **Connectors**, ative o Google Drive | Conta Google; em conta de empresa, pode precisar de liberação |
+| Google Drive | Botão **+**, em **Connectors**, ative o Google Drive e o Google Docs (o Docs permite atualizar os documentos em vez de criar cópias) | Conta Google; em conta de empresa, pode precisar de liberação |
 | Nenhum dos dois | O Claude entrega os arquivos; anexe a ficha na conversa seguinte | Nenhum |
 
 Em qualquer caso, cada cliente tem sua pasta, com uma ficha do projeto e os arquivos em nomes padronizados.
@@ -98,6 +98,7 @@ A viabilidade econômica e financeira parte de Mitsuru Higuchi Yanaze, *Gestão 
 - [Controle de referências](references/referencias.md)
 - [Divergências com outras fontes](references/divergencias.md)
 - [Pesquisa com clientes e públicos](references/pesquisa.md)
+- [Quando a marca vende serviço](references/servicos.md)
 
 ## Licença
 

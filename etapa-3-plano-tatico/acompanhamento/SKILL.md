@@ -51,7 +51,7 @@ Use a versão resumida de `plano-tatico` e não leve dados pessoais para a apres
 | Mensal | Indicadores-chave contra a meta; venda extra e gasto previstos contra realizados | Manter, ajustar ou parar táticas |
 | Trimestral | Premissas, SWOT, concorrentes | O que do plano precisa ser refeito |
 
-Cada relatório diz **o que mudou, por que provavelmente mudou e o que será feito**. Número que não leva a decisão sai.
+Em serviço, a leitura mensal inclui faltas, espera e falhas mais frequentes ([serviços](../../references/servicos.md), seção 12). Cada relatório diz **o que mudou, por que provavelmente mudou e o que será feito**. Número que não leva a decisão sai.
 
 ## 5. Combine a regra antes de cada mudança
 

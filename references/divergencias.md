@@ -558,6 +558,42 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** antes de usar sustentabilidade como diferencial, confirmar em `competidores` se o atributo pesa na escolha; em categoria que valoriza desempenho, mostrar prova de desempenho junto. Não tratar intenção declarada como compra.
 - **Decisão:** adotada em 09/12/2026.
 
+## D71. Qualidade medida pela diferença entre expectativa e percepção (Wirtz e Lovelock, cap. 2)
+
+- **Metodologia:** o livro apresenta o SERVQUAL, que pergunta a expectativa e depois a percepção em cinco dimensões e lê a diferença.
+- **Outras fontes:** a crítica clássica concluiu que uma medida só de desempenho pode melhorar a medição da qualidade de serviço ([Cronin e Taylor, 1992](https://doi.org/10.1177/002224299205600304), não lido na íntegra). O próprio livro registra que a maioria dos pesquisadores adapta a lista de itens e que as dimensões nem sempre se repetem.
+- **Força:** boa.
+- **Proposta:** perguntar a percepção de desempenho em itens adaptados ao setor, sem calcular a diferença; usar o modelo de lacunas só para achar a causa de um problema.
+- **Decisão:** adotada em 10/12/2026.
+
+## D72. Só os muito satisfeitos são leais (Wirtz e Lovelock, cap. 12)
+
+- **Metodologia:** a relação entre satisfação e lealdade tem zonas de deserção, indiferença e afeição; só quem está muito satisfeito é leal de verdade (a partir de Jones e Sasser, 1995, artigo da *Harvard Business Review* sobre dados da Xerox).
+- **Outras fontes:** com mais de 100 mil clientes de automóveis, grupos diferentes tiveram limiares diferentes, e num deles a nota alta não teve relação com a recompra; a relação é curva e muda conforme se mede intenção ou compra real ([Mittal e Kamakura, 2001](https://doi.org/10.1509/jmkr.38.1.131.18832), não lido na íntegra).
+- **Força:** boa, num setor só.
+- **Proposta:** não usar limiar fixo; cruzar a satisfação com a recompra real no CRM, por segmento.
+- **Decisão:** adotada em 10/12/2026.
+
+## D73. Ordem da experiência (Wirtz e Lovelock, cap. 8)
+
+- **Metodologia:** começar forte, melhorar aos poucos, criar um pico e terminar forte; um momento sensacional e o resto apenas adequado.
+- **Outras fontes:** numa meta-análise de 174 efeitos, o pico e o fim pesaram muito e de forma robusta na lembrança da experiência, mais que o começo e a tendência, e de forma comparável à média geral ([Alaybek e outros, 2022](https://doi.org/10.1016/j.obhdp.2022.104149), não lido; conclusões lidas em resumos de terceiros).
+- **Força:** boa.
+- **Proposta:** cuidar do pico e do fim sem descuidar das outras etapas, porque a média pesa tanto quanto eles; começar forte importa menos do que o livro sugere; concentrar as partes desagradáveis no começo.
+- **Decisão:** adotada em 10/12/2026.
+
+## D74. Equipe satisfeita gera cliente satisfeito (Wirtz e Lovelock, cap. 11)
+
+- **Metodologia:** o ciclo do sucesso parte de funcionários satisfeitos e produtivos, que geram clientes satisfeitos e leais.
+- **Outras fontes:** uma meta-análise confirmou todos os elos da cadeia serviço-lucro, com efeitos que variam por tipo de serviço, e mostrou que a qualidade interna melhora o resultado por vários caminhos além da satisfação da equipe, questionando maximizar sempre essa satisfação ([Hogreve e outros, 2017](https://doi.org/10.1509/jm.15.0395), não lido na íntegra).
+- **Força:** boa.
+- **Proposta:** priorizar o que a equipe precisa para atender bem (ferramentas, informação, treinamento, autonomia com limites), sem tratar a satisfação da equipe como único caminho.
+- **Decisão:** adotada em 10/12/2026.
+
+---
+
+Cobertura (D71 a D74 e `servicos.md`): o livro foi lido pelos resumos dos 15 capítulos e por trechos, num PDF convertido de e-book. Os estudos, só pelo resumo; os de Orsingher e de Alaybek, por resumos de terceiros, porque o índice não trazia o resumo; os de Wirtz e Kum e de Jones e Sasser, só o registro. Leis do CDC citadas (arts. 6º, 39 e 50) conferidas no texto do Planalto, por resumo automático.
+
 ---
 
 Cobertura (D63 a D70): os estudos citados foram lidos só pelo resumo; a revisão do CONAR, por resumo de escritório de advocacia, porque o código não foi aberto; a situação do 0303 e do Não Me Perturbe, por notícias e páginas de operadoras.
