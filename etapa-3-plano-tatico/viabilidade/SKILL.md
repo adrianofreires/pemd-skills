@@ -38,6 +38,7 @@ Conte só o que **não aconteceria sem o plano**.
 
 - **De cima:** tamanho do mercado × participação esperada × preço. Para o tamanho, afunile (Yanaze, cap. 9): mercado total → quem tem a necessidade → quem pode comprar agora (renda, região, acesso) → quem o produto, o preço, a distribuição e a comunicação de fato alcançam.
 - **De baixo:** leads extras × conversão em venda × ticket médio.
+- **Por cliente:** quando a venda se repete, use o valor do cliente e do prospect do [dicionário de métricas](../../references/metricas.md), seção 3 (`python3 scripts/metricas.py cliente`).
 
 Se os dois resultados ficarem muito distantes, revise as premissas antes de seguir. Registre de onde veio cada número e marque como `Estimado`.
 
@@ -56,6 +57,7 @@ Ações que não vendem diretamente (marca, patrocínio, imprensa, relacionament
 - **Formas de pagamento:** taxas de cartão, parcelamento e antecipação entram no custo variável. Preço diferente por forma ou prazo de pagamento é permitido, com o desconto informado em lugar visível (D59).
 - **Sensibilidade a preço:** teste mudando o preço numa região, canal ou período e comparando com onde não mudou, como no `acompanhamento`. Perguntar "quanto você pagaria" costuma errar para os dois lados. Se as vendas variam mais, em porcentagem, que o preço, o cliente é sensível a preço.
 - O concorrente dá a faixa de referência; valor de marca, atendimento e garantia explicam cobrar acima dela.
+- **Contas:** margem × markup, empate e elasticidade entre dois preços testados com `python3 scripts/metricas.py` (`margem`, `empate`, `elasticidade`). Definições e cuidados no [dicionário de métricas](../../references/metricas.md), seção 2. *Complemento de fora do PEMD (Farris e outros).*
 - **Serviço:** custos do cliente além do preço, preço por horário com regras claras, preço total desde o primeiro contato e valor do cliente ao longo do tempo ([serviços](../../references/servicos.md), seção 8).
 
 ## 5. Rode a conta
@@ -81,6 +83,7 @@ Também mostra o ponto de equilíbrio, o mês em que o dinheiro volta (simples e
 - **Prazo de retorno** é quando o resultado acumulado volta a zero. Com a taxa do capital, ele demora mais.
 - **Taxa de retorno** depende de quanto tempo o efeito dura. No exemplo do livro (R$ 1 milhão que gera R$ 50 mil por mês, a 1% ao mês), o dinheiro volta em 23 meses, descontado. A taxa ao mês fica em cerca de 1,5% se o ganho durar 24 meses e de 4,7% se durar 60. Não use 1 dividido pelo prazo de volta como taxa (D54).
 - Compare a taxa com o custo do capital da empresa ou com uma aplicação segura, nunca com juros de cheque especial.
+- Retorno sobre o investimento em marketing usa a margem de contribuição incremental, não a receita: (margem incremental − gasto) ÷ gasto. ROAS é outra coisa (receita ÷ gasto).
 - Se o cenário 30% pior der prejuízo ou faltar caixa, diga isso no resumo e proponha um começo menor ou um teste antes.
 
 ## 7. Impostos e contabilidade

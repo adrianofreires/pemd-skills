@@ -145,6 +145,7 @@ Propaganda feita pelo parceiro com dinheiro ou apoio da marca.
 | Compras × vendas ao cliente final, estoque | Dados do parceiro ou amostra | Mensal ou trimestral |
 | Execução no ponto de venda | Visita, foto, site | A cada campanha |
 | Repasse de promoções | `scripts/rede.py --repasse` | A cada promoção |
+| Distribuição numérica e ponderada; cascata de preço | Faturamento, visitas, [dicionário de métricas](../../references/metricas.md), seção 4 | Trimestral |
 | Leads atendidos no prazo e convertidos | CRM | Mensal |
 | Satisfação econômica e de relação; saídas e motivos | Pesquisa curta, cadastro | Semestral |
 
