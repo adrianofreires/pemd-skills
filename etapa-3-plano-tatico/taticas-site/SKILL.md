@@ -73,7 +73,7 @@ O livro relata ganho grande ao ligar em até uma hora, e um estudo observacional
 
 Texto e cor de botão, chamada principal e campos do formulário podem ser testados.
 
-*Complemento de fora do PEMD:* antes, calcule se há visitas suficientes: `python3 scripts/teste_ab.py tamanho --taxa 3 --melhora 20 --visitas-dia 200`. Defina a duração antes e não pare quando o resultado agradar. Depois: `python3 scripts/teste_ab.py resultado --a VISITAS CONVERSOES --b VISITAS CONVERSOES`. Com pouco tráfego, observe pessoas usando a página e teste mudanças maiores. Não use percentuais de ganho de outros casos como meta.
+*Complemento de fora do PEMD:* antes, calcule se há visitas suficientes: `python3 scripts/teste_ab.py tamanho --taxa 3 --melhora 20 --visitas-dia 200`. Defina a duração antes e não pare quando o resultado agradar. Depois: `python3 scripts/teste_ab.py resultado --a VISITAS CONVERSOES --b VISITAS CONVERSOES`. O script confere antes se a divisão do tráfego saiu como planejado; se avisar que não saiu, o teste está quebrado. Com pouco tráfego, observe pessoas usando a página e teste mudanças maiores. Não use percentuais de ganho de outros casos como meta. Regras de indicador, duração e registro: seção 5 de `acompanhamento`.
 
 ## 8. Busca e anúncios
 

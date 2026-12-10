@@ -57,8 +57,17 @@ Venda incremental, linha de base e aumento da promoção seguem o [dicionário d
 
 *Complemento de fora do PEMD.* Preencha antes de começar:
 
-| O que muda | O que se espera | Indicador | Comparado com | Data de leitura | Regra para decidir | Quem decide |
-| --- | --- | --- | --- | --- | --- | --- |
+| O que muda | O que se espera | Indicador principal | Indicadores de proteção | Menor ganho que paga a mudança | Comparado com | Data de leitura | Regra para decidir | Quem decide |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+*Complemento de fora do PEMD (Kohavi, Tang e Xu, *Trustworthy Online Controlled Experiments*):*
+
+- **Um indicador principal, escolhido antes.** Os de proteção (devoluções, descadastros, reclamações, velocidade da página) só podem piorar dentro de um limite combinado. Não troque de indicador nem procure, depois, o subgrupo em que deu certo.
+- **Resultado surpreendente pede conferir a medição** antes de comemorar: número bom demais costuma ser erro.
+- **Semanas inteiras**, e veja o efeito semana a semana: novidade atrai no começo e pode sumir; mudança que exige costume pode demorar a aparecer.
+- **Liberação gradual:** em mudança de site ou de campanha com risco, comece com uma parte pequena do público por um ou dois dias para pegar erros; depois divida como planejado.
+- **Combine a expectativa com o cliente:** a maior parte das ideias testadas não melhora o indicador. Teste sem ganho também é aprendizado, e entra no registro de testes da ficha.
+
 
 Na data, escolha uma saída:
 
@@ -67,7 +76,14 @@ Na data, escolha uma saída:
 - **Desfazer:** ficou pior pela mesma régua.
 - **Inconclusivo:** sem base de comparação, medição com falha ou outra coisa mudou junto.
 
-Mude uma coisa por vez, espere o tempo que o cliente leva para decidir e não escolha a data olhando o resultado. Para teste de duas versões de página, use `../taticas-site/scripts/teste_ab.py`. Ação sem comparação possível pode ser feita, mas o relatório não diz que ela causou o resultado.
+Mude uma coisa por vez, espere o tempo que o cliente leva para decidir e não escolha a data olhando o resultado. Para teste de duas versões de página, use `../taticas-site/scripts/teste_ab.py`; ele confere primeiro se a divisão do tráfego saiu como planejado. Antes do primeiro teste com uma ferramenta nova, rode um teste A/A (duas versões iguais) para conferir a ferramenta e a medição.
+
+**Sem tráfego para sortear grupos** (*complemento*, mesma fonte): o livro recomenda ao menos milhares de pessoas por teste. Com menos, use um destes, sabendo que são mais fracos que o sorteio:
+
+- **Comparação entre regiões ao longo do tempo:** escolha a região de comparação antes de começar, confira que as duas andavam juntas nos meses anteriores e que nada mais mudou numa delas (loja nova, concorrente, mídia local). O efeito é a diferença entre o quanto cada uma mudou.
+- **Série antes e depois:** várias medições antes da mudança, para projetar o que aconteceria sem ela, e várias depois. Sazonalidade e mudanças de mercado no mesmo período confundem a leitura.
+
+Ação sem nenhuma comparação possível pode ser feita, mas o relatório não diz que ela causou o resultado.
 
 *Ajuste de fora do PEMD (D61):* em promoção de preço, leia o resultado também depois do fim, comparando com período ou região sem promoção. Venda abaixo do normal logo depois indica que parte da venda foi só antecipada. Em produto novo, acompanhe também a recompra de quem experimentou na promoção.
 

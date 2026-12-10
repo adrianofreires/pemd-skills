@@ -70,6 +70,11 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | Data | Decisão | Quem decidiu | Motivo |
 | --- | --- | --- | --- |
 
+## Registro de testes
+
+| Data | O que mudou | Indicador principal | Resultado (inclusive sem ganho) | Decisão |
+| --- | --- | --- | --- | --- |
+
 ## Lacunas e pendências
 
 | O que falta | Quem pode fornecer | Afeta qual entrega |
