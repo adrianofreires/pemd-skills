@@ -11,7 +11,7 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 
 Pergunte qual é o cliente. Procure a `ficha-do-projeto` dele na pasta, nos anexos ou no Google Drive.
 
-- **Há ficha:** leia, resuma em poucas linhas onde o trabalho parou e confirme o próximo passo. Não repita perguntas já respondidas.
+- **Há ficha:** leia, resuma em poucas linhas onde o trabalho parou e confirme o próximo passo. Não repita perguntas já respondidas. Faça a conferência da ficha do modelo de entrega: liste a pasta do cliente, acerte os nomes dos arquivos e acrescente as linhas e seções que o modelo atual tiver e a ficha não. Diga em uma linha o que acertou.
 - **Não há ficha e o projeto é novo:** antes de pedir qualquer dado, pergunte se a pessoa quer guardar no computador ou no Google Drive, siga "Onde guardar" do modelo de entrega, crie a pasta `PEMD/nome-do-cliente` e, dentro dela, a ficha pelo [modelo](../../references/ficha-do-projeto.md).
 - **Não há ficha, mas há entregas:** crie a ficha a partir delas e peça que a pessoa confira.
 
@@ -43,7 +43,7 @@ Nos dados digitais, qualidade importa mais que volume.
 
 ## 4. Indique o próximo passo
 
-Siga a ordem das etapas. Se o usuário pedir algo adiantado (uma SWOT, um plano de ações), mostre o que falta antes. Se insistir, faça deixando claro que é um rascunho sem as etapas anteriores.
+Siga a ordem das etapas. Antes da Etapa 1, confira se o Objeto do PEMD está aprovado na ficha (regra 18). Se o usuário pedir algo adiantado (uma SWOT, um plano de ações), mostre o que falta antes. Se insistir, faça deixando claro que é um rascunho sem as etapas anteriores.
 
 Para as etapas sem skill, diga que ainda não foram criadas. Não improvise um roteiro apresentando-o como PEMD.
 

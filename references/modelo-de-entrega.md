@@ -56,7 +56,7 @@ Quem usa pode nunca ter ligado uma pasta ou um serviço de nuvem ao Claude. Expl
 
 Use sempre estes nomes. O número é fixo, mesmo que uma entrega seja pulada ou feita fora de ordem. A pasta do cliente usa minúsculas, sem acentos, com hífens.
 
-**Pasta do cliente primeiro.** Antes de criar qualquer documento, confirme o nome do cliente e encontre ou crie `PEMD/nome-do-cliente`. A ficha, as pastas das etapas e `dados/` ficam sempre dentro dela, nunca direto em `PEMD`. Anote o caminho na ficha. Se encontrar entregas soltas em `PEMD` (sem a pasta do cliente), avise e pergunte se pode movê-las para a pasta do cliente.
+**Pasta do cliente primeiro.** Antes de criar qualquer documento, confirme o nome do cliente e encontre ou crie `PEMD/nome-do-cliente`. A ficha, as pastas das etapas e `dados/` ficam sempre dentro dela, nunca direto em `PEMD`. Anote o caminho na ficha. Se a pessoa já guarda tudo do cliente numa pasta própria e quer o PEMD dentro dela (`nome-do-cliente/PEMD`), use essa: ali, a pasta `PEMD` faz o papel da pasta do cliente. Se encontrar entregas soltas numa pasta `PEMD` que serve a vários clientes, avise e pergunte se pode movê-las para a pasta do cliente.
 
 ```
 PEMD/
@@ -105,8 +105,10 @@ No computador, as entregas e a ficha são arquivos `.md`. No Google Drive, são 
 ### Versões
 
 - Rascunho em andamento e a ficha são atualizados no mesmo arquivo. Não crie `-v2` só para corrigir ou completar um rascunho.
-- Para refazer uma entrega concluída ou validada, crie outra com `-v2`, `-v3` e assim por diante. Não apague nem escreva por cima da anterior.
-- A ficha aponta sempre para a versão mais nova.
+- **No Google Drive, com o conector Google Docs:** os nomes não levam número de versão. Para refazer uma entrega concluída ou validada, edite o mesmo documento: o histórico de versões do Google guarda o estado anterior. Registre no fim do documento, em uma linha, a data e o que mudou.
+- **No computador, ou no Drive sem o conector Google Docs:** para refazer uma entrega concluída ou validada, crie outra com `-v2`, `-v3` e assim por diante. Não apague nem escreva por cima da anterior.
+- **Conteúdo novo em entrega validada** (uma seção, uma planilha nova, uma análise a mais) volta a situação da entrega para `rascunho` na ficha, com a nota do que entrou, até a pessoa validar de novo. Corrigir erro de digitação não conta.
+- A ficha aponta sempre para o arquivo que vale, com o nome que ele tem na pasta.
 
 ### No computador
 
@@ -122,7 +124,8 @@ Se você não tiver as ferramentas do Drive, peça que a pessoa clique em **+**,
 - Antes de criar a pasta `PEMD` ou a do cliente, procure se já existe, para não duplicar.
 - **Trabalhe só dentro da pasta `PEMD`.** O conector enxerga mais que isso: não busque nem abra outros arquivos sem a pessoa pedir.
 - Crie documentos com títulos e tabelas formatados e confira, depois de criar, se ficaram legíveis.
-- **Para editar documentos, use o conector Google Docs.** O conector do Google Drive cria e lê documentos, mas não altera o conteúdo. Se você não tiver as ferramentas do Google Docs, peça uma vez, no começo, que a pessoa ative o conector **Google Docs** em **+** > **Connectors**. Com ele, atualize a ficha e os rascunhos no mesmo documento.
+- **Para editar documentos, use o conector Google Docs.** O conector do Google Drive cria e lê documentos, mas não altera o conteúdo. **Antes de criar o primeiro documento,** confira se você tem as ferramentas do Google Docs. Se não tiver, peça que a pessoa ative o conector **Google Docs** em **+** > **Connectors** e espere a resposta: sem ele, cada correção vira uma cópia. Com ele, atualize a ficha e os rascunhos no mesmo documento.
+- A pessoa pode renomear ou apagar arquivos no Drive. Antes de atualizar a ficha, liste a pasta do cliente e use os nomes que estão lá.
 - Só sem o conector Google Docs: crie uma nova versão (inclusive da ficha, valendo a de número maior), diga que a anterior pode ser apagada pela própria pessoa e lembre que o conector evitaria as cópias. Nunca mande a versão anterior para a lixeira.
 - Não compartilhe arquivos, não mude permissões e não mova nada para a lixeira sem a pessoa pedir.
 - Para calcular CAC e ROAS, baixe o arquivo inteiro de `dados/` para executar o script. Se só conseguir ler um trecho, peça que a pessoa anexe o arquivo.
@@ -130,6 +133,19 @@ Se você não tiver as ferramentas do Drive, peça que a pessoa clique em **+**,
 ### Sem pasta e sem Drive
 
 Entregue a ficha e cada entrega como arquivos para baixar. Se não puder criar arquivos, entregue o texto para copiar. Peça que a pessoa guarde os arquivos numa pasta por cliente e, na próxima conversa, anexe a ficha mais nova e as entregas que a skill pedir.
+
+### Conferência da ficha
+
+Ao terminar cada skill, antes de dizer que acabou, confira a ficha (*complemento de fora do PEMD*):
+
+- **Coerência:** "Onde estamos", Entregas, Decisões e Lacunas dizem a mesma coisa. Nada aparece aprovado num lugar e pendente em outro.
+- **Arquivos:** cada arquivo citado em Entregas existe na pasta com esse nome.
+- **Lacunas:** as lacunas abertas da entrega estão também na ficha; as resolvidas ficam marcadas como fechadas, com a data.
+- **Tabela:** uma linha por skill, sem juntar várias numa célula.
+- **Quem decidiu:** registre quem decidiu de fato. Proposta do Claude aceita pela pessoa fica como "[pessoa], por proposta do Claude".
+- **Modelo:** se faltar alguma linha ou seção do [modelo da ficha](ficha-do-projeto.md) atual, acrescente sem apagar nada.
+
+Corrija o que achar e diga em uma linha o que mudou.
 
 ### Sempre
 

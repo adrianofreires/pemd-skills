@@ -1,6 +1,6 @@
 # Modelo da ficha do projeto
 
-Uma ficha por cliente, com o nome `ficha-do-projeto` (arquivo `.md` no computador, Documento no Google Drive). É o que permite retomar o trabalho em outra conversa sem repetir perguntas. Copie o modelo abaixo e preencha só o que se sabe; o resto fica como `Lacuna`.
+Uma ficha por cliente, com o nome `ficha-do-projeto` (arquivo `.md` no computador, Documento no Google Drive). É o que permite retomar o trabalho em outra conversa sem repetir perguntas. Copie o modelo abaixo e preencha só o que se sabe; o resto fica como `Lacuna`. Numa ficha criada com um modelo mais antigo, acrescente as linhas e seções que faltarem, sem apagar nada.
 
 Não registre senhas, nem nome, telefone, e-mail ou documento de clientes do cliente.
 
@@ -19,6 +19,7 @@ Atualizada em: [data] por [quem]
 | Vende serviço? (tipo, contato, capacidade fixa) | |
 | Horizonte do plano | |
 | Patrocinador executivo | |
+| Objeto do PEMD aprovado por (nome, papel e data; se não for o patrocinador, em nome de quem) | Pendente |
 | Quem conduz | |
 | Onde o projeto fica (computador, Google Drive ou arquivos baixados) e caminho da pasta do cliente | |
 
