@@ -95,6 +95,7 @@ Escreva a identificação no acordo e acompanhe as publicações: a marca també
 - **Imprensa:** publicações, exatidão, presença da mensagem e visitas geradas.
 - **Influenciadores:** alcance, engajamento, conversões por cupom ou link e custo.
 - **Relacionamento:** quem responde, quem volta e o que sugeriu.
+- *Ajuste de fora do PEMD (D75):* **não apresente valor de mídia equivalente** (quanto custaria a exposição como anúncio) como resultado. Relate resultado no público certo e custo por resultado. Se o cliente pedir esse valor, mostre-o só como comparação de custo, não como valor gerado.
 
 ## 10. Resuma por prazo e entregue
 

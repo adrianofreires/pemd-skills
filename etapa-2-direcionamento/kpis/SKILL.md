@@ -45,7 +45,7 @@ O livro recomenda concentrar o plano em **cinco a nove indicadores-chave**. Os d
 | Campo | O que registrar |
 | --- | --- |
 | Indicador e objetivos | Nome e a quais O serve |
-| Definição e fórmula | Como se calcula, na definição da ferramenta usada |
+| Definição e fórmula | Como se calcula, na definição da ferramenta usada; confira no [dicionário de métricas](../../references/metricas.md) |
 | Fonte | Onde o número é lido |
 | Linha de base | Valor, período e data |
 | Meta e prazo | Quanto e até quando; diga se a variação é em % ou em pontos percentuais |

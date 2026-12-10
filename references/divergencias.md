@@ -590,6 +590,18 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** priorizar o que a equipe precisa para atender bem (ferramentas, informação, treinamento, autonomia com limites), sem tratar a satisfação da equipe como único caminho.
 - **Decisão:** adotada em 10/12/2026.
 
+## D75. Valor de mídia equivalente (Farris e outros, *Marketing Metrics*, cap. 10.9)
+
+- **Metodologia:** para valorar um patrocínio, estima quanto custaria comprar como anúncio a exposição obtida, com a ressalva de que nem toda exposição vale o mesmo.
+- **Outras fontes:** os Princípios de Barcelona, padrão de medição de comunicação da AMEC, dizem desde 2010 que esse equivalente não é o valor da comunicação; a versão 4.0, apresentada em 2025, manda não usar medidas inválidas como essa e julgar a contribuição pelo resultado e pelo impacto (consultados por resumos de terceiros, não no texto da AMEC).
+- **Força:** norma profissional, sem estudo.
+- **Proposta:** em imprensa, influenciadores e patrocínio, relatar resultado no público certo (alcance qualificado, mudança de atitude, visitas, vendas) e custo por resultado. Se o cliente pedir o valor equivalente, mostrar só como comparação de custo, não como valor gerado.
+- **Decisão:** adotada em 10/12/2026.
+
+---
+
+Cobertura (D75 e `metricas.md`): o livro foi lido pelos resumos de seção, pelas definições e pelos trechos de cuidados de cada um dos 14 capítulos, em PDFs salvos da O'Reilly, com fórmulas achatadas (conferidas pelos exemplos numéricos). Os estudos, só pelo resumo; os Princípios de Barcelona, por resumos de terceiros.
+
 ---
 
 Cobertura (D71 a D74 e `servicos.md`): o livro foi lido pelos resumos dos 15 capítulos e por trechos, num PDF convertido de e-book. Os estudos, só pelo resumo; os de Orsingher e de Alaybek, por resumos de terceiros, porque o índice não trazia o resumo; os de Wirtz e Kum e de Jones e Sasser, só o registro. Leis do CDC citadas (arts. 6º, 39 e 50) conferidas no texto do Planalto, por resumo automático.

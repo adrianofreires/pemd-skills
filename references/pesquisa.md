@@ -12,6 +12,16 @@ Escreva a decisão que a pesquisa vai apoiar e a pergunta, em uma ou duas frases
 
 Se a decisão não mudaria com nenhuma resposta possível, não pesquise.
 
+**Quanto vale pesquisar.** *Complemento de fora do PEMD (Farris e outros, cap. 13).* Antes de uma pesquisa cara, faça a conta:
+
+1. Liste as opções de decisão e os cenários possíveis, com a chance de cada um (estimada, marcada como `Estimado`).
+2. Estime o resultado de cada opção em cada cenário.
+3. **Sem pesquisa:** escolha a opção de maior média ponderada pelas chances.
+4. **Com a resposta certa:** em cada cenário, fique com a melhor opção daquele cenário e faça a média ponderada.
+5. A diferença entre 4 e 3 é o máximo que faz sentido pagar por uma pesquisa perfeita. Pesquisa real erra, então vale menos que isso.
+
+Exemplo ilustrativo: duas campanhas. A ousada rende R$ 100 mil se o público aceitar (60% de chance) e perde R$ 50 mil se rejeitar; a segura rende R$ 30 mil nos dois casos. Sem pesquisa, a ousada vale em média R$ 40 mil (0,6 × 100 − 0,4 × 50) e é a escolhida. Sabendo a resposta, escolhe-se a ousada quando aceitam e a segura quando rejeitam: 0,6 × 100 + 0,4 × 30 = R$ 72 mil. A informação perfeita vale até R$ 32 mil.
+
 ## 2. Escolha o tipo pela pergunta
 
 | Pergunta | Tipo | Como |

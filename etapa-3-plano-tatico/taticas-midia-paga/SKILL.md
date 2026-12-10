@@ -57,6 +57,7 @@ Resolva antes de gastar: medição testada, página que responde ao anúncio, qu
 - **Poucas campanhas.** Verba dividida demais não ensina nada. Um tema por grupo, sem campanhas disputando o mesmo termo ou público.
 - **Verba de teste:** custo esperado por resultado × quantidade de resultados necessária para julgar. Se não couber, teste menos coisas ou meça um passo anterior à venda, dizendo que é um substituto.
 - **Lances:** estratégias automáticas dependem de volume de conversões. Confira o que a plataforma pede hoje. A meta parte do custo já alcançado, não do desejado.
+- **Verba para criar e testar:** reserve uma parte da verba para produzir e testar versões, e não só para veicular a primeira peça. *Complemento de fora do PEMD (Farris e outros, cap. 13):* uma aplicação do modelo de Gross com dados de anúncios de produto concluiu que tirar uma parcela considerável da mídia para criar alternativas pode compensar, porque poucas peças rendem muito mais que as outras ([O'Connor, Willemain e MacLachlan, 1996](https://doi.org/10.1080/00913367.1996.10673495), não lido na íntegra); o livro cita de 20% a 30% como regra de bolso. Use como ponto de partida e ajuste pelo tamanho da verba.
 - **Criativos:** ao menos dois ângulos diferentes (benefício, problema, prova, condição). Cada anúncio repete a promessa da página de destino e usa só o que está no registro de promessas.
 - **Frequência pela situação.** *Ajuste de fora do PEMD (D65):* não fixe número mínimo de exposições. Marca conhecida, mensagem simples e compra frequente: priorize alcance no público certo e presença contínua. Marca ou produto novo, mensagem complexa ou decisão longa: planeje mais exposições, espaçadas. Use o limite de frequência da plataforma, leia os sinais de cansaço e, quando a verba permitir, teste duas frequências entre regiões ou públicos.
 
@@ -94,7 +95,7 @@ Registre antes de lançar a regra de cada teste, como em `acompanhamento`.
 - **Termos de pesquisa:** gasto relevante sem conversão vira candidato a negativa; termo que converte vira palavra-chave. Não decida só por cliques.
 - **Ritmo:** gasto até hoje ÷ gasto previsto até hoje.
 - **Cansaço:** compare com o começo da própria campanha. Frequência subindo com cliques e conversões caindo pede peça nova; alcance parado pede público maior. Antes, confirme que a medição não quebrou.
-- **Custo real e retorno:** use `../../etapa-1-diagnostico/auditoria-midia-paga/scripts/cac_roas.py`, como descrito em `auditoria-midia-paga`.
+- **Custo real e retorno:** use `../../etapa-1-diagnostico/auditoria-midia-paga/scripts/cac_roas.py`, como descrito em `auditoria-midia-paga`. Separe o ROAS atribuído pela plataforma do incremental, medido com grupo de comparação ([dicionário de métricas](../../references/metricas.md), seção 5).
 - **Aumentar verba:** aos poucos, só se a última leitura ficou dentro do limite. Julgue quanto custou o resultado **a mais**, não apenas a média.
 - **O anúncio causou a venda?** O painel não prova. Quando a verba justificar, compare com um grupo ou região sem anúncio.
 

@@ -770,3 +770,13 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [Dorotic, Bijmolt e Verhoef, 2011](https://doi.org/10.1111/j.1468-2370.2011.00314.x) | `servicos.md` (programas de fidelidade) | Consultada | Só o resumo |
 | [Schmitt, Skiera e Van den Bulte, 2011](https://doi.org/10.1509/jm.75.1.46) | `servicos.md` (indicação) | Consultada | Só o resumo |
 | [CDC](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 6º, III; 39, II e IX; 50 | `servicos.md` | Consultada | Resumo automático do texto no Planalto |
+
+## Complementos de métricas (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| Farris, Bendle, Pfeifer e Reibstein, *Marketing Metrics*, 4ª ed., Pearson FT Press, 2020 (© 2021; ISBN 9780136717133) | `metricas.md`; `metricas.py`; D75 | Lida em parte | 14 capítulos pelos resumos de seção, definições e cuidados; fórmulas achatadas no PDF |
+| [Bijmolt, van Heerde e Pieters, 2005](https://doi.org/10.1509/jmkr.42.2.141.62296) | `metricas.md` (faixas de referência) | Consultada | Só o resumo |
+| [Sethuraman, Tellis e Briesch, 2011](https://doi.org/10.1509/jmkr.48.3.457) | `metricas.md` (faixas de referência) | Consultada | Só o resumo |
+| [O'Connor, Willemain e MacLachlan, 1996](https://doi.org/10.1080/00913367.1996.10673495) | `taticas-midia-paga` (verba para criar e testar) | Consultada | Só o resumo; a faixa de 20% a 30% vem do livro |
+| Princípios de Barcelona (AMEC), versões 3.0 (2020) e 4.0 (2025) | D75 | Citação por fontes secundárias | Resumos em sites de terceiros; o texto da AMEC não foi aberto |
