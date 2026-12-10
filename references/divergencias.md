@@ -598,6 +598,14 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** em imprensa, influenciadores e patrocínio, relatar resultado no público certo (alcance qualificado, mudança de atitude, visitas, vendas) e custo por resultado. Se o cliente pedir o valor equivalente, mostrar só como comparação de custo, não como valor gerado.
 - **Decisão:** adotada em 10/12/2026.
 
+## D76. Teste de preço por região na internet (complemento de `viabilidade` e `pesquisa`)
+
+- **Metodologia:** o plugin sugere testar preço numa região, canal ou período.
+- **Outras fontes:** órgãos de defesa do consumidor multaram a Decolar por preços diferentes para o mesmo serviço conforme a localização do usuário (geopricing), com base no CDC, inclusive no art. 39; a empresa negou a prática. São decisões administrativas, lidas por notícias.
+- **Força:** decisão administrativa, sem sentença judicial conhecida.
+- **Proposta:** na internet, testar preço por período ou em lojas e canais com preço público, sem mostrar preços diferentes ao mesmo tempo conforme a localização ou o perfil de quem visita.
+- **Decisão:** não adotada em 10/12/2026, por decisão do dono do projeto. As skills seguem como estavam.
+
 ---
 
 Cobertura (D75 e `metricas.md`): o livro foi lido pelos resumos de seção, pelas definições e pelos trechos de cuidados de cada um dos 14 capítulos, em PDFs salvos da O'Reilly, com fórmulas achatadas (conferidas pelos exemplos numéricos). Os estudos, só pelo resumo; os Princípios de Barcelona, por resumos de terceiros.

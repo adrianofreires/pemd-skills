@@ -780,3 +780,9 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [Sethuraman, Tellis e Briesch, 2011](https://doi.org/10.1509/jmkr.48.3.457) | `metricas.md` (faixas de referência) | Consultada | Só o resumo |
 | [O'Connor, Willemain e MacLachlan, 1996](https://doi.org/10.1080/00913367.1996.10673495) | `taticas-midia-paga` (verba para criar e testar) | Consultada | Só o resumo; a faixa de 20% a 30% vem do livro |
 | Princípios de Barcelona (AMEC), versões 3.0 (2020) e 4.0 (2025) | D75 | Citação por fontes secundárias | Resumos em sites de terceiros; o texto da AMEC não foi aberto |
+
+## Complementos de testes (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| Kohavi, Tang e Xu, *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing*, Cambridge University Press, 2020 (ISBN 9781108724265) | `acompanhamento` (regra de teste, métodos sem sorteio); `taticas-site` e `teste_ab.py` (divisão do tráfego, teste A/A); ficha (registro de testes) | Lida em parte | Caps. 1 a 3, 6, 7, 9, 11, 19, 21 e 23 e buscas nos demais |
