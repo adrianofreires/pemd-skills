@@ -606,6 +606,34 @@ Quando uma fonte mais bem sustentada contradiz a metodologia, o ponto fica aqui.
 - **Proposta:** na internet, testar preço por período ou em lojas e canais com preço público, sem mostrar preços diferentes ao mesmo tempo conforme a localização ou o perfil de quem visita.
 - **Decisão:** não adotada em 10/12/2026, por decisão do dono do projeto. As skills seguem como estavam.
 
+## D77. Diferenciação e distintividade (Sharp, *How Brands Grow*, cap. 8)
+
+- **Metodologia:** registrar por que o segmento escolheria a organização (diferenciação) e como quer ser lembrada.
+- **Outras fontes:** com dados de muitas categorias em dois países, a diferenciação percebida foi baixa entre marcas concorrentes, que mesmo assim seguiam vendendo; os autores propõem que a distintividade (ser fácil de identificar) pode importar mais ([Romaniuk, Sharp e Ehrenberg, 2007](https://doi.org/10.1016/s1441-3582%2807%2970042-3), não lido na íntegra). Em sentido contrário, mudanças na diferenciação percebida sinalizaram desempenho contábil futuro em dados de marcas e bolsa ([Mizik e Jacobson, 2008](https://doi.org/10.1509/jmkr.45.1.15), não lido na íntegra), e a vantagem do produto pesa em lançamentos (Henard e Szymanski, 2001).
+- **Força:** mista.
+- **Proposta:** manter a diferenciação com evidência; acrescentar ativos distintivos usados de forma consistente e uma checagem das razões para não comprar; não esperar que o cliente veja a marca como única.
+- **Decisão:** adotada em 10/12/2026.
+
+## D78. Segmento da marca (Sharp, cap. 5)
+
+- **Metodologia:** definir o segmento que a marca quer atender.
+- **Outras fontes:** em painel internacional de mais de 20 categorias de supermercado, os perfis dos compradores de marcas concorrentes diferiram pouco ([Hammond, Ehrenberg e Goodhardt, 1996](https://doi.org/10.1108/03090569610153291), não lido na íntegra).
+- **Força:** boa para bens de consumo; pouco testada em B2B e serviços.
+- **Proposta:** segmentar a categoria (necessidade, ocasião, faixa de preço, região), não esperar clientela própria da marca, não excluir compradores leves e não compradores; perfil destoante pede checar falha de alcance antes de mirar nele.
+- **Decisão:** adotada em 10/12/2026.
+
+## D79. Crescer por mais compradores (Sharp, caps. 2 a 4)
+
+- **Metodologia:** fidelizar aparece como objetivo de comunicação, sem relação com o tamanho da marca.
+- **Outras fontes:** marcas menores têm muito menos compradores, e esses são só um pouco menos fiéis (dupla penalidade: [Ehrenberg, Goodhardt e Barwise, 1990](https://doi.org/10.1177/002224299005400307), não lido na íntegra). Sobre o peso dos maiores clientes, o livro fala em cerca de 60% das vendas vindas dos 20% maiores; com dados de mais de 100 mil famílias em 22 categorias, foram 73% ([Kim, Singh e Winer, 2017](https://doi.org/10.1007/s11002-017-9442-5), conclusão lida em resumo de terceiros), e o número muda com o período analisado.
+- **Força:** boa para o padrão geral em compra repetida; números exatos variam.
+- **Proposta:** objetivos de crescimento principalmente em mais compradores; metas de fidelidade compatíveis com o tamanho da marca, comparadas com marcas de tamanho parecido; programas de fidelidade medidos com grupo de comparação. Reforça a D33.
+- **Decisão:** adotada em 10/12/2026.
+
+---
+
+Cobertura (D77 a D79): o livro foi lido pelos capítulos 5, 8 e 10 a 13, pelas conclusões dos demais e pelas perguntas frequentes, num e-book convertido. Os estudos, só pelo resumo; o de Kim e outros, por resumos de terceiros; o de Sharp e Sharp (1997), sobre programas de fidelidade, sem resumo disponível.
+
 ---
 
 Cobertura (D75 e `metricas.md`): o livro foi lido pelos resumos de seção, pelas definições e pelos trechos de cuidados de cada um dos 14 capítulos, em PDFs salvos da O'Reilly, com fórmulas achatadas (conferidas pelos exemplos numéricos). Os estudos, só pelo resumo; os Princípios de Barcelona, por resumos de terceiros.

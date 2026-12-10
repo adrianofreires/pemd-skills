@@ -786,3 +786,15 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | Referência | Onde entra | Situação | Observação |
 | --- | --- | --- | --- |
 | Kohavi, Tang e Xu, *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing*, Cambridge University Press, 2020 (ISBN 9781108724265) | `acompanhamento` (regra de teste, métodos sem sorteio); `taticas-site` e `teste_ab.py` (divisão do tráfego, teste A/A); ficha (registro de testes) | Lida em parte | Caps. 1 a 3, 6, 7, 9, 11, 19, 21 e 23 e buscas nos demais |
+
+## Complementos de Sharp (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| Sharp, *How Brands Grow: What Marketers Don't Know*, Oxford University Press, 2010 (e-book revisado de 2014; ISBN 9780195573565) | D77 a D79; `competidores`, `kpis`, `pesquisa`, `taticas-midia-paga`, `taticas-revendedores` | Lida em parte | Caps. 5, 8 e 10 a 14 e conclusões dos demais |
+| [Romaniuk, Sharp e Ehrenberg, 2007](https://doi.org/10.1016/s1441-3582%2807%2970042-3) | D77 | Consultada | Só o resumo |
+| [Mizik e Jacobson, 2008](https://doi.org/10.1509/jmkr.45.1.15) | D77 | Consultada | Só o resumo |
+| [Hammond, Ehrenberg e Goodhardt, 1996](https://doi.org/10.1108/03090569610153291) | D78 | Consultada | Só o resumo |
+| [Ehrenberg, Goodhardt e Barwise, 1990](https://doi.org/10.1177/002224299005400307) | D79 | Não lida | Só o registro |
+| [Kim, Singh e Winer, 2017](https://doi.org/10.1007/s11002-017-9442-5) | D79 | Citação por fontes secundárias | Resultado de 73% em artigos que a citam |
+| [Bird, Channon e Ehrenberg, 1970](https://doi.org/10.2307/3150287) | `competidores`, `kpis`, `pesquisa` | Não lida | Só o registro |

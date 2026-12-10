@@ -39,7 +39,7 @@ Resolva antes de gastar: medição testada, página que responde ao anúncio, qu
 
 - **Procura:** há gente buscando? Use termos de pesquisa já registrados e o planejador de palavras da plataforma.
 - **Concorrentes:** ofertas, mensagens e destinos, nas bibliotecas de anúncios citadas em `auditoria-midia-paga`.
-- **Públicos:** separe quem não conhece a marca, quem já demonstrou interesse e quem já é cliente. Defina quem **não** deve ver o anúncio.
+- **Públicos:** separe quem não conhece a marca, quem já demonstrou interesse e quem já é cliente. Defina quem **não** deve ver o anúncio. *Ajuste de fora do PEMD (D78):* não estreite demais: quem compra pouco ou ainda não compra da categoria é onde está boa parte do crescimento.
 - **Listas e remarketing:** só com base legal, aviso e respeito a quem recusou (LGPD). Sem direcionar publicidade a crianças e adolescentes por perfil ([Lei 15.211/2025, art. 22](https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15211.htm)).
 - **Categorias restritas:** confira a política atual da plataforma para o setor do cliente.
 
@@ -63,6 +63,7 @@ Resolva antes de gastar: medição testada, página que responde ao anúncio, qu
 
 **Mensagem.** *Complemento de fora do PEMD (Yanaze, cap. 18, com estudos):*
 
+- **Marca reconhecível:** a marca aparece cedo e com seus ativos distintivos (veja `orientacoes-estrategicas`); evite sumir do ar por longos períodos, mesmo com verba menor (*complemento de fora do PEMD*, Sharp).
 - **Serviço:** mostre o atendimento acontecendo, números documentados, credenciais e o passo a passo, e reduza o risco percebido ([serviços](../../references/servicos.md), seção 9).
 
 - **Admitir um limite verdadeiro** (preço maior, prazo, para quem não serve) tende a aumentar a credibilidade. O efeito sobre a atitude em relação à marca sobe com um pouco de informação negativa e cai com muita ([Eisend, 2006](https://doi.org/10.1016/j.ijresmar.2005.11.001), não lido na íntegra); a dose certa não está definida, então teste.

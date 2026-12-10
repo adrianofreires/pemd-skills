@@ -58,6 +58,8 @@ Newsletter é qualquer envio regular aos clientes, mesmo promocional ou quase s�
 
 Use o que o diagnóstico mostrou (atendimento, site, redes). Não limite o plano a e-mail e área exclusiva.
 
+*Ajuste de fora do PEMD (D79):* a meta de fidelidade acompanha o tamanho da marca; não prometa fidelidade muito acima da de concorrentes de tamanho parecido. **Programa de fidelidade** tende a atrair quem já compra muito: meça o efeito comparando com um grupo ou período sem o programa, e não só pela compra de quem aderiu.
+
 Se a marca vende serviço (*complemento de fora do PEMD*): fidelidade em três passos, indicação, lembretes contra faltas, reparação e garantia, em [serviços](../../references/servicos.md), seções 5, 7, 10 e 13.
 
 ## 6. Resuma por prazo

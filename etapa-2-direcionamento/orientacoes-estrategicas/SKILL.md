@@ -47,6 +47,13 @@ Registre, em frases curtas e com evidência:
 
 *Ajuste de fora do PEMD:* avalie a diferenciação no produto **e** no serviço, pedindo evidência de que o cliente percebe e valoriza. Não descarte o produto de antemão: a vantagem do produto pesa no sucesso de lançamentos ([Henard e Szymanski, 2001](https://doi.org/10.1509/jmkr.38.3.362.18861), não lido na íntegra).
 
+*Ajuste de fora do PEMD (D78):* segmente a **categoria** (necessidade, ocasião de uso, faixa de preço, região), não a clientela da marca. Em mais de 20 categorias de supermercado, marcas concorrentes atraíram tipos parecidos de pessoas ([Hammond, Ehrenberg e Goodhardt, 1996](https://doi.org/10.1108/03090569610153291), não lido na íntegra). Não exclua quem compra pouco ou ainda não compra da categoria. Se o perfil dos clientes da marca destoar do da categoria, investigue primeiro se é falha de alcance antes de mirar nesse perfil. Em B2B e em serviços isso foi pouco testado: confirme com os dados do cliente.
+
+*Ajuste de fora do PEMD (D77):* não espere que o cliente veja a marca como única; a diferenciação percebida costuma ser baixa entre concorrentes, que mesmo assim seguem vendendo ([Romaniuk, Sharp e Ehrenberg, 2007](https://doi.org/10.1016/s1441-3582%2807%2970042-3), não lido na íntegra). Registre também:
+
+- **Ativos distintivos:** o que faz a marca ser reconhecida de relance (cor, logo, personagem, som, frase, formato). Use-os em toda peça, de forma consistente, e não troque sem motivo forte; mudança confunde quem compra pouco.
+- **Razões para não comprar:** preço fora do mercado, tamanho ou versão que falta, site ou atendimento ruim, ponto de venda difícil. Tirar barreiras costuma pesar tanto quanto dar motivos para comprar.
+
 O que a equipe imagina sobre o cliente é hipótese até ser confirmado.
 
 ## 4. Escolha o direcionador
@@ -108,7 +115,7 @@ Canal, campanha, post e ferramenta ficam anotados para a Etapa 3. Registre tamb�
 
 ## 8. Entrega
 
-Siga o modelo de entrega. Inclua o caminho de crescimento, segmento, diferenciação e posicionamento, o direcionador escolhido com o motivo, as orientações por objetivo, a rotina de inteligência, o que fica de fora e as ideias de tática guardadas.
+Siga o modelo de entrega. Inclua o caminho de crescimento, segmento, diferenciação, ativos distintivos, razões para não comprar e posicionamento, o direcionador escolhido com o motivo, as orientações por objetivo, a rotina de inteligência, o que fica de fora e as ideias de tática guardadas.
 
 ## 9. Pronto para avançar quando
 
