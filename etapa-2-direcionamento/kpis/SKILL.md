@@ -30,7 +30,7 @@ Para cada objetivo, levante quantos indicadores forem úteis, quantitativos e qu
 | Conversão e finanças | Vendas, receita, margem, ticket, custo de aquisição, retorno sobre anúncios, custo de atendimento, casos resolvidos no autoatendimento |
 | Causa ou serviço público | Adoção do serviço, mudança de atitude medida por pesquisa, apoio ativo |
 
-- Objetivo de marca pede pesquisa com o público certo, repetida do mesmo jeito.
+- Objetivo de marca pede pesquisa com o público certo, repetida do mesmo jeito. Ao comparar imagem entre marcas, compare usuários com usuários: marcas grandes pontuam melhor só por terem mais usuários (veja `competidores`).
 - *Complemento de fora do PEMD (Yanaze, cap. 17):* meça pelo ponto da decisão em que o objetivo de comunicação atua. Conhecer e preferir: pesquisa de lembrança e preferência, repetida com as mesmas perguntas e o mesmo tipo de amostra ([pesquisa](../../references/pesquisa.md)). Comprar: vendas e conversão. Satisfação, fidelidade e recomendação: recompra, perda de clientes e indicações. Não cobre venda de ação feita para tornar a marca conhecida, nem lembrança de ação de venda direta.
 - Objetivo de aprendizado tem como indicador o que precisa ser descoberto e a data.
 - Recomendação (NPS) não é indicador único. Curtidas e seguidores não medem retenção.

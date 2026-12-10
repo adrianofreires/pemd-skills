@@ -29,7 +29,7 @@ Exemplo ilustrativo: duas campanhas. A ousada rende R$ 100 mil se o público ace
 | Não sei como escolhem, compram e usam | Qualitativa | Entrevistas individuais; grupo só se o tema puder ser discutido entre estranhos |
 | Quero saber quanto cada motivo pesa | Quantitativa | Questionário com ordenação ou distribuição de 100 pontos (veja `competidores`) |
 | Quantos segmentos existem e de que tamanho | Quantitativa | Dados de comportamento do CRM primeiro; questionário só para o que falta |
-| Como a marca é vista ao lado das outras | Qualitativa, depois quantitativa | Entrevistas para descobrir os atributos; questionário para medir |
+| Como a marca é vista ao lado das outras | Qualitativa, depois quantitativa | Entrevistas para descobrir os atributos; questionário para medir, comparando usuários de cada marca entre si, porque quem usa avalia melhor |
 | A marca melhora com o tempo? | Quantitativa repetida | Mesmas perguntas, mesmo tipo de amostra e mesma época do ano, ligadas a `kpis` |
 | O atendimento segue o combinado? | Observação | Cliente oculto, como em `atendimento-relacionamento` |
 | O que dizem em público | Análise de conversas | `analise-sentimento` |

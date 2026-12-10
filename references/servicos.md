@@ -86,7 +86,7 @@ Ensine o uso, teste com poucos clientes e acompanhe. Um experimento de campo ach
 Siga a ordem:
 
 1. **Base:** atender o público certo para o que a marca faz bem e manter a satisfação. *Ajuste de fora do PEMD (D72):* não use um limiar fixo ("só quem dá nota máxima volta"); cruze a satisfação com a recompra real no CRM, por segmento.
-2. **Vínculos:** aprofundar a relação (pacotes, serviços complementares), recompensas, reconhecimento e personalização. Programas de fidelidade costumam aumentar compras ao longo do tempo, mas o efeito muda conforme o público e o mercado ([Dorotic, Bijmolt e Verhoef, 2011](https://doi.org/10.1111/j.1468-2370.2011.00314.x), não lido na íntegra): teste antes de escalar.
+2. **Vínculos:** aprofundar a relação (pacotes, serviços complementares), recompensas, reconhecimento e personalização. Programas de fidelidade costumam aumentar compras ao longo do tempo, mas o efeito muda conforme o público e o mercado ([Dorotic, Bijmolt e Verhoef, 2011](https://doi.org/10.1111/j.1468-2370.2011.00314.x), não lido na íntegra): teste antes de escalar, comparando com um grupo ou período sem o programa, porque ele tende a atrair quem já compra muito (D79).
 3. **Perdas:** liste por que os clientes saem (falha, preço que parece injusto, inconveniência, reclamação mal resolvida, concorrente melhor) e ataque os principais.
 
 **Indicação.** Num banco alemão, clientes indicados valeram pelo menos 16% mais que os outros e ficaram mais tempo; a vantagem de margem diminuiu com o tempo ([Schmitt, Skiera e Van den Bulte, 2011](https://doi.org/10.1509/jm.75.1.46), não lido na íntegra). Dê ao cliente um link ou código para o amigo procurar a marca. Não peça os dados do amigo para abordá-lo.

@@ -85,6 +85,8 @@ Exemplo ilustrativo: aumentar a receita (negócio) → conquistar alunos em Camp
 
 O objetivo de comunicação diz em que ponto da decisão a ação atua: tornar conhecido, fazer preferir, levar à compra, manter satisfeito, fidelizar ou gerar recomendação. A ordem desses pontos muda com o produto e com o envolvimento do cliente: não presuma uma escada fixa ([Vakratsas e Ambler, 1999](https://doi.org/10.1177/002224299906300103), não lido na íntegra).
 
+*Ajuste de fora do PEMD (D79):* crescer costuma vir de **mais compradores**. Marcas menores têm muito menos compradores, e esses compradores são só um pouco menos fiéis ([Ehrenberg, Goodhardt e Barwise, 1990](https://doi.org/10.1177/002224299005400307), não lido na íntegra); fidelidade só sobe muito junto com a base. Escreva objetivos de crescimento principalmente em compradores novos ou que voltam, e metas de fidelidade compatíveis com o tamanho da marca, comparadas com marcas de tamanho parecido. Os maiores clientes continuam importando: não planeje só para eles nem os abandone.
+
 ## 6. Teste cada objetivo
 
 1. **Tem "como" dentro?** "Por meio de", "via", "usando os canais", "com influenciadores": corte. Canal, mídia paga, site novo, evento e conteúdo são decisões do Plano Tático.
