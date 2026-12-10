@@ -22,7 +22,7 @@ O macroambiente reúne o que a organização não controla e que afeta todo o se
 | Vendas, custos e sazonalidade por período | Ver efeitos externos nos números | Opcional |
 | Tempo disponível | Ajustar a profundidade | Sim |
 
-Sem a Etapa 0, avise que o resultado é rascunho.
+Sem a Etapa 0, avise que o resultado é rascunho. Se a Etapa 0 existe mas a ficha não registra a aprovação do Objeto, siga a regra 18.
 
 ## 2. Fontes
 
@@ -33,11 +33,13 @@ Use dados atuais, com fonte e data. Ordem de preferência (*complemento de fora 
 3. Imprensa especializada, inclusive em inglês.
 4. Blogs e sites de avaliação, só como pista a confirmar.
 
+Toda variável com dado pesquisado tem sua fonte e data na lista de fontes do documento. Use as palavras da fonte: não chame de recorde, inédito ou o maior o que a fonte não chamou. Antes de marcar como lacuna um dado com data marcada para sair (decisão do Copom, índice do mês), procure de novo: pode já ter saído.
+
 ## 3. Passo a passo
 
 ### 3.1 Lista longa
 
-Levante de 8 a 12 variáveis por fator, priorizando o que toca o digital.
+Levante de 8 a 12 variáveis por fator, priorizando o que toca o digital. Se um fator ficar com menos, registre o motivo.
 
 | Fator | O que olhar |
 | --- | --- |
@@ -81,7 +83,7 @@ Separe as mudanças que permitem agir já, sem esperar o plano tático.
 ## 4. Cuidados
 
 - **Lei muda.** Confira o texto vigente na data do trabalho. Não use listas de agências ou tecnologias copiadas de livros.
-- **Proteção de dados (LGPD):** avisar o titular não basta; todo tratamento precisa de uma das bases legais da lei. O teto de multa por infração não limita a indenização por danos. Agentes de pequeno porte podem ser dispensados de nomear encarregado, mas precisam de um canal para os titulares. Se o público inclui crianças ou adolescentes, confira também o ECA Digital. Isto não é parecer jurídico.
+- **Proteção de dados (LGPD):** avisar o titular não basta; todo tratamento precisa de uma das bases legais da lei. O teto de multa por infração não limita a indenização por danos. Agentes de pequeno porte podem ser dispensados de nomear encarregado, mas precisam de um canal para os titulares. Se a marca oferece produto ou serviço digital usado por crianças ou adolescentes, ou dirige anúncios a eles, confira também o ECA Digital. Anúncio dirigido aos pais não entra nesse caso. Isto não é parecer jurídico.
 - **Tecnologia da moda:** "todo mundo está lá" não é motivo para investir. Procure evidência de uso pelo público do cliente. Curvas como o Hype Cycle do Gartner servem de termômetro das expectativas, não de medida de adoção nem de previsão (*complemento de fora do PEMD*).
 - **Setor muito regulado:** garanta apoio da direção, aloque processos e recursos, trabalhe junto com o jurídico, conte com mais prazo e planeje como distribuir o conteúdo.
 - **Neutralidade:** descreva fatores políticos sem tomar partido e não acuse empresas sem fonte.

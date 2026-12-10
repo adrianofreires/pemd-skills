@@ -44,6 +44,6 @@ Mais os links, a data da coleta, o inventário interno e os alertas.
 
 ## 5. Fechar o setup
 
-Monte uma página "Objeto do PEMD" com: marca-alvo e escopo, públicos focais, concorrentes e benchmarks, e canais a estudar. Peça a aprovação do patrocinador antes da Etapa 1.
+Monte uma página "Objeto do PEMD" com: marca-alvo e escopo, públicos focais, concorrentes e benchmarks, e canais a estudar. Peça a aprovação do patrocinador antes da Etapa 1. Registre na página e na ficha o nome, o papel e a data de quem aprovou; se não for o patrocinador, em nome de quem. Enquanto não houver aprovação, a página e a ficha dizem "pendente" nos mesmos termos.
 
 **Próximo passo:** Etapa 1, Diagnóstico, começando por `macro-peste`.
