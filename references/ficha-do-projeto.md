@@ -16,6 +16,7 @@ Atualizada em: [data] por [quem]
 | Campo | Informação |
 | --- | --- |
 | Objeto do PEMD (marca, produto, unidade) | |
+| Vende serviço? (tipo, contato, capacidade fixa) | |
 | Horizonte do plano | |
 | Patrocinador executivo | |
 | Quem conduz | |

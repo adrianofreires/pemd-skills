@@ -54,6 +54,7 @@ Ouça também quem está insatisfeito ou discorda: costuma revelar obstáculos. 
 **Equipe**
 - Quantas pessoas, com que distribuição e senioridade?
 - Quais competências existem, faltam ou são fracas? Há domínio das tecnologias usadas?
+- Em serviço, olhe também a linha de frente: treino, autonomia e rotatividade ([serviços](../../references/servicos.md), seção 11).
 
 **Orçamento**
 - Qual a verba de Marketing e quanto vai para o Digital?

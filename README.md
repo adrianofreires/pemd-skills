@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.29.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
+Versão 0.34.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
 
 Próximo passo do projeto: testar o método completo com um cliente real.
 
@@ -98,6 +98,7 @@ A viabilidade econômica e financeira parte de Mitsuru Higuchi Yanaze, *Gestão 
 - [Controle de referências](references/referencias.md)
 - [Divergências com outras fontes](references/divergencias.md)
 - [Pesquisa com clientes e públicos](references/pesquisa.md)
+- [Quando a marca vende serviço](references/servicos.md)
 
 ## Licença
 

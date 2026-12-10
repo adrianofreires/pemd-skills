@@ -103,6 +103,7 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 
 - **Medição:** padrão de UTM, conversão de teste e uma fonte única para vendas e leads.
 - **Promessas:** cada afirmação com prova, validade e quem aprovou.
+- **Capacidade:** em serviço com agenda ou vagas, a ação cabe na capacidade e mira os horários vazios ([serviços](../../references/servicos.md), seção 7).
 
 ### Brief para quem executa
 

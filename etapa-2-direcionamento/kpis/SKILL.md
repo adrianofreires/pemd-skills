@@ -63,6 +63,8 @@ Indicador e meta ficam em campos separados. Se ajudar a comunicar, escreva tamb�
 
 Número de plataforma de anúncios é atribuição, não prova de que a venda veio do anúncio.
 
+Em serviço, junte medidas concretas (espera, faltas, falhas) às de percepção, sem medir a diferença entre expectativa e percepção ([serviços](../../references/servicos.md), seção 12; D71).
+
 ## 6. Oficina de indicadores
 
 É uma conversa separada da dos objetivos, com marketing e as áreas próximas (vendas, atendimento, tecnologia, finanças). Roteiro: rever os objetivos, listar, priorizar, preencher as fichas e combinar a rotina de leitura.

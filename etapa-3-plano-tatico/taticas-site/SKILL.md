@@ -61,7 +61,7 @@ Só crie se houver quem escreva com regularidade. Diga para que serve (informar,
 
 ## 6. Responda rápido
 
-Defina o prazo do primeiro contato, quem faz e o que acontece fora do expediente. Mensagem automática confirma o recebimento, não é atendimento.
+Defina o prazo do primeiro contato, quem faz e o que acontece fora do expediente. Mensagem automática confirma o recebimento, não é atendimento. Antes de propor agendamento on-line ou robô, passe pelas três perguntas de [serviços](../../references/servicos.md), seção 6.
 
 Para saber como está hoje, peça a exportação dos leads com data e hora de entrada e do primeiro contato e rode:
 

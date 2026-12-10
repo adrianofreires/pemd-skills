@@ -95,6 +95,7 @@ Junção nossa de pontos de outros capítulos e complementos:
 - **Rotina real:** no histórico de tickets, tempo de primeira resposta, parcela de casos resolvidos, tempo até resolver e casos reabertos.
 - **CRM:** como está o uso operacional (registro), analítico (aprendizado) e colaborativo (áreas juntas).
 - **Relacionamento:** recompra, cancelamento, limpeza da base e como são atendidos os pedidos sobre dados pessoais.
+- **Se a marca vende serviço** (*complemento de fora do PEMD*): mapa do serviço, espera, reclamação e reparação, autoatendimento e ordem da experiência, em [serviços](../../references/servicos.md), seções 3 a 6 e 13. Para clientes com local físico, inclua fotos e observação do ambiente.
 - **Reclamações públicas:** Consumidor.gov.br e sites de reputação. No Consumidor.gov.br, o índice de solução também conta reclamações não avaliadas; leia o método antes de comparar.
 
 ## 5. Entrega

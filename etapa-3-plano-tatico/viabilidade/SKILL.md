@@ -56,6 +56,7 @@ Ações que não vendem diretamente (marca, patrocínio, imprensa, relacionament
 - **Formas de pagamento:** taxas de cartão, parcelamento e antecipação entram no custo variável. Preço diferente por forma ou prazo de pagamento é permitido, com o desconto informado em lugar visível (D59).
 - **Sensibilidade a preço:** teste mudando o preço numa região, canal ou período e comparando com onde não mudou, como no `acompanhamento`. Perguntar "quanto você pagaria" costuma errar para os dois lados. Se as vendas variam mais, em porcentagem, que o preço, o cliente é sensível a preço.
 - O concorrente dá a faixa de referência; valor de marca, atendimento e garantia explicam cobrar acima dela.
+- **Serviço:** custos do cliente além do preço, preço por horário com regras claras, preço total desde o primeiro contato e valor do cliente ao longo do tempo ([serviços](../../references/servicos.md), seção 8).
 
 ## 5. Rode a conta
 

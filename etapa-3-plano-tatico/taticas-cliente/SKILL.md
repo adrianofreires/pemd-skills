@@ -58,6 +58,8 @@ Newsletter é qualquer envio regular aos clientes, mesmo promocional ou quase s�
 
 Use o que o diagnóstico mostrou (atendimento, site, redes). Não limite o plano a e-mail e área exclusiva.
 
+Se a marca vende serviço (*complemento de fora do PEMD*): fidelidade em três passos, indicação, lembretes contra faltas, reparação e garantia, em [serviços](../../references/servicos.md), seções 5, 7, 10 e 13.
+
 ## 6. Resuma por prazo
 
 | Canal | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |

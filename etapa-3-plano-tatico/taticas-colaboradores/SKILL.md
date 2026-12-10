@@ -27,6 +27,8 @@ Há três lados: o **marketing externo** faz a promessa, o **interativo** a cump
 
 **Regra:** a equipe conhece a campanha antes do público.
 
+Em serviço, defina também a autonomia da linha de frente, como quanto pode compensar sem pedir autorização, e priorize o que ela precisa para atender bem ([serviços](../../references/servicos.md), seção 11; D74).
+
 ## 3. Escreva as orientações
 
 Dois documentos curtos, que podem ser um só em organização pequena:

@@ -748,3 +748,25 @@ Referências citadas pelo autor, na ordem em que os capítulos são processados.
 | [Resolução Conanda nº 163/2014](https://www.santos.sp.gov.br/static/files_www/conselhos/CMDCA/2014-03-13_resoluo_conanda_n163.pdf) | D56 | Citação por fontes secundárias | Cópia em site municipal |
 | [Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm), arts. 189 a 195 | D60 | Consultada | Resumo automático do texto no Planalto |
 | [Yanaze e Crepaldi, 2005](https://revistas.usp.br/organicom/pt_BR/article/download/138885/134233/269952), *Organicom* | Objetivos de comunicação | Consultada | Resumo automático; numeração vai de 1 a 14 sem o item 7 |
+
+## Complementos de serviços (fora do livro)
+
+| Referência | Onde entra | Situação | Observação |
+| --- | --- | --- | --- |
+| Wirtz e Lovelock, *Services Marketing: People, Technology, Strategy*, 8ª ed., World Scientific, 2016 (ISBN 9781944659004) | `servicos.md`; D71 a D74 | Lida em parte | Resumos dos 15 capítulos e trechos, em PDF convertido de e-book (páginas não batem com o impresso) |
+| [Cronin e Taylor, 1992](https://doi.org/10.1177/002224299205600304) | D71 | Consultada | Só o resumo |
+| [Mittal e Kamakura, 2001](https://doi.org/10.1509/jmkr.38.1.131.18832) | D72 | Consultada | Só o resumo |
+| Jones e Sasser, 1995, *Harvard Business Review* | D72 | Não lida | Citada pelo livro |
+| [Alaybek e outros, 2022](https://doi.org/10.1016/j.obhdp.2022.104149) | D73 | Citação por fontes secundárias | Resumos em catálogos de bibliotecas |
+| [Hogreve e outros, 2017](https://doi.org/10.1509/jm.15.0395) | D74 | Consultada | Só o resumo |
+| [Munichor e Rafaeli, 2007](https://doi.org/10.1037/0021-9010.92.2.511) | `servicos.md` (espera) | Consultada | Só o resumo |
+| [Orsingher e outros, 2009](https://doi.org/10.1007/s11747-009-0155-z) | `servicos.md` (reclamação) | Citação por fontes secundárias | Conclusão em resumo de repositório |
+| [Gelbrich, Gäthke e Grégoire, 2014](https://doi.org/10.1177/1094670514543149) | `servicos.md` (compensação) | Consultada | Só o resumo |
+| [de Matos, Henrique e Rossi, 2007](https://doi.org/10.1177/1094670507303012) | `servicos.md` (paradoxo da reparação) | Consultada | Só o resumo |
+| [Wirtz e Kum, 2004](https://doi.org/10.1177/0092070303261416) | `servicos.md` (garantia) | Não lida | Só o registro |
+| [Luo e outros, 2019](https://doi.org/10.1287/mksc.2019.1192) | `servicos.md` (robôs) | Consultada | Só o resumo |
+| [Guy e outros, 2011](https://doi.org/10.1111/j.1475-6773.2011.01342.x) | `servicos.md` (faltas) | Consultada | Só o resumo |
+| [Blake e outros, 2021](https://doi.org/10.1287/mksc.2020.1261) | `servicos.md` (taxas) | Consultada | Só o resumo |
+| [Dorotic, Bijmolt e Verhoef, 2011](https://doi.org/10.1111/j.1468-2370.2011.00314.x) | `servicos.md` (programas de fidelidade) | Consultada | Só o resumo |
+| [Schmitt, Skiera e Van den Bulte, 2011](https://doi.org/10.1509/jm.75.1.46) | `servicos.md` (indicação) | Consultada | Só o resumo |
+| [CDC](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), arts. 6º, III; 39, II e IX; 50 | `servicos.md` | Consultada | Resumo automático do texto no Planalto |

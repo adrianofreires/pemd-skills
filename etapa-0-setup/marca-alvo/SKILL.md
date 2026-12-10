@@ -31,6 +31,7 @@ Mostre esta lista, aproveite o que o usuário já informou e pergunte só o que 
 3. Se o foco for amplo, abra cada linha incluída. Públicos e concorrentes mudam de linha para linha e serão levantados para cada uma.
 4. Escreva o que **entra** e o que **fica de fora**.
 5. Registre o peso do digital com a evidência. Se for baixo, diga isso claramente: o plano não deve forçar canais digitais.
+6. Diga se o objeto é um serviço. *Complemento de fora do PEMD (Wirtz e Lovelock):* se for, registre sobre o que ele age, quanto contato há e se a capacidade é fixa ([serviços](../../references/servicos.md), seção 1). As skills seguintes usam essa marcação para abrir os trechos de serviço.
 
 ## 3. Entrega
 
@@ -45,6 +46,7 @@ Use o modelo de entrega, com:
 | Patrocinador | Nome, cargo, decisões, ritmo |
 | Horizonte e revisões | Meses e datas |
 | Peso do digital | Alto, médio ou baixo, com evidência |
+| Serviço | Não, ou sim com tipo, contato e capacidade |
 
 ## 4. Pronto para avançar quando
 
