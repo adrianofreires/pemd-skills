@@ -26,14 +26,16 @@ Sem a Etapa 0, avise que o resultado é rascunho. Se a Etapa 0 existe mas a fich
 
 ## 2. Fontes
 
-Use dados atuais, com fonte e data. Ordem de preferência (*complemento de fora do PEMD*):
+Esta análise pesa sobre toda a estratégia. Antes da primeira busca, leia [fontes.md](../../references/fontes.md) e siga as regras dele. As que mais pesam aqui (*complemento de fora do PEMD*):
 
-1. Oficiais: texto da lei, sites das agências, IBGE, Banco Central.
-2. Pesquisas setoriais com método declarado.
-3. Imprensa especializada, inclusive em inglês.
-4. Blogs e sites de avaliação, só como pista a confirmar.
-
-Toda variável com dado pesquisado tem sua fonte e data na lista de fontes do documento. Use as palavras da fonte: não chame de recorde, inédito ou o maior o que a fonte não chamou. Antes de marcar como lacuna um dado com data marcada para sair (decisão do Copom, índice do mês), procure de novo: pode já ter saído.
+- **Comece pelas fontes primárias** da tabela por fator do fontes.md. Imprensa só depois, e sempre indo à origem do dado que ela cita.
+- **Classifique cada fonte** (oficial, técnica, produtor, imprensa, interessada, opinião, pista) e declare as interessadas, com o nome de quem vende ou pagou.
+- **Variável priorizada só com base forte:** fonte oficial, técnica ou produtora, ou duas fontes independentes. Sem isso, ela fica marcada como fraca ou volta para a lista longa.
+- **Previsão com dono** (quem previu, quando, qual faixa) e **pesquisa com ficha** (quem fez, quem pagou, amostra, pergunta).
+- **Procure a evidência contrária** de cada variável priorizada e registre o que achou.
+- **Use as palavras da fonte:** não chame de recorde, inédito ou o maior o que a fonte não chamou.
+- **Antes de marcar como lacuna um dado com data marcada para sair** (decisão do Copom, índice do mês), procure de novo: pode já ter saído.
+- **Sem fonte forte, lacuna.** Não preencha com fonte fraca.
 
 ## 3. Passo a passo
 
@@ -90,12 +92,13 @@ Separe as mudanças que permitem agir já, sem esperar o plano tático.
 
 ## 5. Entrega
 
-Use o modelo de entrega, com: lista completa por fator; variáveis priorizadas e a tabela 3.4; cenários; ações imediatas; temas repassados a outras áreas.
+Use o modelo de entrega, com: lista completa por fator; variáveis priorizadas e a tabela 3.4; cenários; ações imediatas; temas repassados a outras áreas; tabela de fontes com tipo, datas e linha de cobertura; lista das variáveis priorizadas com o link da fonte principal, para a pessoa conferir antes de validar (seções 4 e 5 do fontes.md).
 
 ## 6. Pronto para avançar quando
 
 - Os cinco fatores foram analisados, ou a ausência está justificada.
-- Cada variável priorizada tem evidência, data e classificação.
+- Cada variável priorizada tem evidência, data e classificação, apoiada em fonte oficial, técnica ou produtora, ou em duas fontes independentes, com a busca pela evidência contrária registrada.
+- A pessoa conferiu os links das variáveis priorizadas, ou a entrega diz que não foram conferidos.
 - O que é legal e relevante foi validado por quem entende, ou está marcado como pendente.
 
 **Próximo passo:** auditorias do microambiente, começando por `capacidades-internas`.

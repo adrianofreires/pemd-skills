@@ -1,7 +1,7 @@
 # Regras comuns a todas as skills
 
 1. **Dados primeiro.** A skill começa listando exatamente o que precisa, o motivo de cada dado e se é obrigatório.
-2. **Nada inventado.** O que faltar fica marcado como lacuna. Cada dado é classificado como `Informado` (pelo usuário), `Pesquisado` (com fonte e data) ou `Estimado` (com a premissa).
+2. **Nada inventado.** O que faltar fica marcado como lacuna. Cada dado é classificado como `Informado` (pelo usuário), `Pesquisado` (com fonte e data, seguindo [fontes.md](fontes.md)) ou `Estimado` (com a premissa).
 3. **Cliente no centro.** Toda entrega diz a qual público e a qual necessidade atende.
 4. **Dados atuais.** Estatísticas de mercado e a situação de leis são pesquisadas no momento do uso, nunca tiradas de memória ou de edições antigas.
 5. **Método identificado.** Conceitos que venham de outra fonte, e não da metodologia PEMD, são identificados como tal.

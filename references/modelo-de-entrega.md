@@ -25,7 +25,7 @@ Tabelas, listas, gráficos e capturas de tela, ainda sem interpretar. Toda figur
 Cada informação leva uma marca:
 
 - `Informado`: veio do usuário ou do cliente.
-- `Pesquisado`: com fonte e data.
+- `Pesquisado`: com fonte e data, seguindo as regras de [fontes.md](fontes.md).
 - `Estimado`: com a premissa usada.
 
 O que não foi obtido aparece como `Lacuna`. Nunca preencha uma lacuna com suposição sem marca.
