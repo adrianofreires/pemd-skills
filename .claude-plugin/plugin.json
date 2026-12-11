@@ -1,7 +1,7 @@
 {
   "name": "pemd",
   "displayName": "PEMD",
-  "version": "0.40.0",
+  "version": "0.40.1",
   "description": "Planejamento Estratégico de Marketing na Era Digital (PEMD), etapa por etapa: setup, diagnóstico, direcionamento, plano tático, viabilidade e acompanhamento. Cada skill pede os dados antes de entregar, marca o que é estimado e segue a LGPD e o Código de Defesa do Consumidor. Projeto independente e não oficial.",
   "author": {
     "name": "Adriano Freires",
