@@ -25,7 +25,7 @@ Tabelas, listas, gráficos e capturas de tela, ainda sem interpretar. Toda figur
 Cada informação leva uma marca:
 
 - `Informado`: veio do usuário ou do cliente.
-- `Pesquisado`: com fonte e data.
+- `Pesquisado`: com fonte e data, seguindo as regras de [fontes.md](fontes.md).
 - `Estimado`: com a premissa usada.
 
 O que não foi obtido aparece como `Lacuna`. Nunca preencha uma lacuna com suposição sem marca.
@@ -106,6 +106,7 @@ No computador, as entregas e a ficha são arquivos `.md`. No Google Drive, são 
 
 - Rascunho em andamento e a ficha são atualizados no mesmo arquivo. Não crie `-v2` só para corrigir ou completar um rascunho.
 - **No Google Drive, com o conector Google Docs:** os nomes não levam número de versão. Para refazer uma entrega concluída ou validada, edite o mesmo documento: o histórico de versões do Google guarda o estado anterior. Registre no fim do documento, em uma linha, a data e o que mudou.
+- **Comentários antes de reescrever:** antes de reescrever boa parte de um documento que tem comentários abertos, leia os comentários, responda cada um no próprio comentário e incorpore o que eles trazem. O texto reescrito solta os comentários do trecho em que estavam, e a pessoa perde a ligação entre o que perguntou e onde a resposta foi parar. Na entrega, diga onde cada comentário foi atendido.
 - **No computador, ou no Drive sem o conector Google Docs:** para refazer uma entrega concluída ou validada, crie outra com `-v2`, `-v3` e assim por diante. Não apague nem escreva por cima da anterior.
 - **Conteúdo novo em entrega validada** (uma seção, uma planilha nova, uma análise a mais) volta a situação da entrega para `rascunho` na ficha, com a nota do que entrou, até a pessoa validar de novo. Corrigir erro de digitação não conta.
 - A ficha aponta sempre para o arquivo que vale, com o nome que ele tem na pasta.

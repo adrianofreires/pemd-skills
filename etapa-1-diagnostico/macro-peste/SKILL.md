@@ -26,14 +26,18 @@ Sem a Etapa 0, avise que o resultado é rascunho. Se a Etapa 0 existe mas a fich
 
 ## 2. Fontes
 
-Use dados atuais, com fonte e data. Ordem de preferência (*complemento de fora do PEMD*):
+Esta análise pesa sobre toda a estratégia. Antes da primeira busca, leia [fontes.md](../../references/fontes.md) e siga as regras dele. As que mais pesam aqui (*complemento de fora do PEMD*):
 
-1. Oficiais: texto da lei, sites das agências, IBGE, Banco Central.
-2. Pesquisas setoriais com método declarado.
-3. Imprensa especializada, inclusive em inglês.
-4. Blogs e sites de avaliação, só como pista a confirmar.
+- **Comece pelas fontes primárias** da tabela por fator do fontes.md. Imprensa só depois, e sempre indo à origem do dado que ela cita.
+- **Classifique cada fonte** (oficial, técnica, produtor, imprensa, interessada, opinião, pista) e declare as interessadas, com o nome de quem vende ou pagou.
+- **Variável priorizada só com base forte:** fonte oficial, técnica ou produtora, ou duas fontes independentes. Sem isso, ela fica marcada como fraca ou volta para a lista longa.
+- **Previsão com dono** (quem previu, quando, qual faixa) e **pesquisa com ficha** (quem fez, quem pagou, amostra, pergunta).
+- **Procure a evidência contrária** de cada variável priorizada e registre o que achou.
+- **Use as palavras da fonte:** não chame de recorde, inédito ou o maior o que a fonte não chamou.
+- **Antes de marcar como lacuna um dado com data marcada para sair** (decisão do Copom, índice do mês), procure de novo: pode já ter saído.
+- **Sem fonte forte, lacuna.** Não preencha com fonte fraca.
 
-Toda variável com dado pesquisado tem sua fonte e data na lista de fontes do documento. Use as palavras da fonte: não chame de recorde, inédito ou o maior o que a fonte não chamou. Antes de marcar como lacuna um dado com data marcada para sair (decisão do Copom, índice do mês), procure de novo: pode já ter saído.
+Fonte boa não basta: interprete com as armadilhas da seção 5 do fontes.md, sobretudo ao usar dados internos do cliente.
 
 ## 3. Passo a passo
 
@@ -57,28 +61,46 @@ Políticos e legais ficam juntos; separe se fizer sentido para o cliente.
 - O que for relevante mas fora da alçada do Marketing vai para o responsável, com o registro de quem recebeu.
 - Ligue os fatores entre si: uma mudança tecnológica costuma mexer em leis, costumes e economia.
 
-### 3.3 Priorize
+### 3.3 Pergunte o contexto local
+
+Antes de priorizar, mostre à pessoa a lista longa com a leitura provisória de cada variável e faça, numa mensagem só, as perguntas que a pesquisa não responde (*complemento de fora do PEMD*):
+
+- **Calendário:** a cidade ou a região tem temporada (turismo, safra, festas, férias) ou eventos que mudam a procura?
+- **Economia local:** quem são os grandes empregadores e o que mudou há pouco (abertura ou fechamento de empresa, obra, demissões)?
+- **Presença da marca:** há algo atípico, como ficha errada no Google, perfil novo, conta bloqueada, mudança de endereço ou campanha parada?
+- **Números internos:** os números que vou usar têm alguma explicação conhecida (pouco tempo de vida, mudança de registro, sistema novo)?
+- **O que já é feito:** das ações que parecem óbvias (lembrete, retorno, pedido de avaliação), quais já existem e como estão indo?
+- **Público real:** de onde vêm os clientes, quem paga (particular, convênio, empresa) e que perfil de renda a equipe percebe?
+- **O que não bate:** alguma leitura provisória contradiz o que vocês veem no dia a dia?
+
+Registre as respostas como `Informado`, com quem respondeu. O que ficar sem resposta vira lacuna, e a variável que depende dela não sobe para priorizada com base forte.
+
+### 3.4 Priorize
 
 Reconheça todas as variáveis, mas detalhe de 3 a 5 por fator. Para escolher, dê notas de 1 a 5 para o impacto e para a chance de acontecer dentro do horizonte (*complemento de fora do PEMD*). Em microempresas, reduza a quantidade e registre o corte.
 
-### 3.4 Crenças, implicações e o que fazer
+### 3.5 Crenças, implicações e o que fazer
 
 Para cada variável priorizada:
 
-| Crença (o que deve acontecer no horizonte) | Implicações para a organização e o mercado | O que precisa estar na estratégia | Evidência | Sinal a acompanhar |
-| --- | --- | --- | --- | --- |
+| Crença (o que deve acontecer no horizonte) | Implicações para a organização e o mercado | O que precisa estar na estratégia | Evidência | Evidência contrária e explicações alternativas | Sinal a acompanhar |
+| --- | --- | --- | --- | --- | --- |
 
 Crença sem evidência não entra. Toda crença é uma estimativa, com premissa. A coluna de sinal e a data de revisão são *complemento de fora do PEMD*.
 
-### 3.5 Cenários (recomendado)
+### 3.6 Cenários (recomendado)
 
 Monte ao menos três: **pessimista**, **realista** (o mais provável) e **otimista**. Comece os extremos juntando as hipóteses ruins e as boas e depois ajuste: cada cenário precisa ser plausível e coerente, ou seja, as hipóteses podem acontecer juntas dentro do horizonte. Para cada um, diga o que muda para a marca e quais sinais mostram que ele está se aproximando. Cenário é estimativa, não previsão.
 
 A exigência de plausibilidade, coerência e sinais é *complemento de fora do PEMD* ([Schoemaker, 1995](https://sloanreview.mit.edu/wp-content/uploads/1995/01/bb0aeaa3ab.pdf)).
 
-### 3.6 Ações imediatas
+### 3.7 Ações imediatas
 
-Separe as mudanças que permitem agir já, sem esperar o plano tático.
+Separe as mudanças que permitem agir já, sem esperar o plano tático. Não proponha o que a empresa já faz; se já faz e não funciona, diga isso.
+
+### 3.8 Revisão
+
+Antes de entregar, faça as duas revisões da seção 6 do fontes.md: um revisor independente e a leitura de quem conhece o lugar. Corrija o que for aceito e registre o resto.
 
 ## 4. Cuidados
 
@@ -90,12 +112,15 @@ Separe as mudanças que permitem agir já, sem esperar o plano tático.
 
 ## 5. Entrega
 
-Use o modelo de entrega, com: lista completa por fator; variáveis priorizadas e a tabela 3.4; cenários; ações imediatas; temas repassados a outras áreas.
+Use o modelo de entrega, com: lista completa por fator; variáveis priorizadas e a tabela 3.5; cenários; ações imediatas; temas repassados a outras áreas; respostas de contexto local (3.3); tabela de fontes com tipo, datas e linha de cobertura; registro das revisões, com o que mudou; lista das variáveis priorizadas com o link da fonte principal, para a pessoa conferir antes de validar (seções 4, 6 e 7 do fontes.md).
 
 ## 6. Pronto para avançar quando
 
 - Os cinco fatores foram analisados, ou a ausência está justificada.
-- Cada variável priorizada tem evidência, data e classificação.
+- Cada variável priorizada tem evidência, data e classificação, apoiada em fonte oficial, técnica ou produtora, ou em duas fontes independentes, com a busca pela evidência contrária registrada.
+- O contexto local foi perguntado e as respostas estão registradas.
+- A revisão independente e a leitura de quem conhece o lugar foram feitas, e o que mudou está registrado.
+- A pessoa conferiu os links das variáveis priorizadas, ou a entrega diz que não foram conferidos.
 - O que é legal e relevante foi validado por quem entende, ou está marcado como pendente.
 
 **Próximo passo:** auditorias do microambiente, começando por `capacidades-internas`.

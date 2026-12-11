@@ -1,7 +1,7 @@
 # Regras comuns a todas as skills
 
 1. **Dados primeiro.** A skill começa listando exatamente o que precisa, o motivo de cada dado e se é obrigatório.
-2. **Nada inventado.** O que faltar fica marcado como lacuna. Cada dado é classificado como `Informado` (pelo usuário), `Pesquisado` (com fonte e data) ou `Estimado` (com a premissa).
+2. **Nada inventado.** O que faltar fica marcado como lacuna. Cada dado é classificado como `Informado` (pelo usuário), `Pesquisado` (com fonte e data, seguindo [fontes.md](fontes.md)) ou `Estimado` (com a premissa).
 3. **Cliente no centro.** Toda entrega diz a qual público e a qual necessidade atende.
 4. **Dados atuais.** Estatísticas de mercado e a situação de leis são pesquisadas no momento do uso, nunca tiradas de memória ou de edições antigas.
 5. **Método identificado.** Conceitos que venham de outra fonte, e não da metodologia PEMD, são identificados como tal.
@@ -18,3 +18,4 @@
 16. **Cliente se confirma perguntando.** O que a equipe imagina que o cliente pensa, quer ou valoriza é hipótese (`Estimado`) até ser confirmado com clientes ou com dados de comportamento deles.
 17. **Ficha do projeto.** Antes de pedir dados, procure a `ficha-do-projeto` do cliente, dentro de `PEMD/nome-do-cliente` (na pasta, nos anexos ou no Google Drive; havendo versões, vale a de número maior) e não pergunte o que já está lá; confirme só o que pode ter mudado. Ao terminar, atualize a ficha (entrega, decisões, lacunas, dados recebidos e próximo passo) e faça a conferência descrita no modelo de entrega. Se não houver ficha, crie uma pelo [modelo](ficha-do-projeto.md). Onde guardar, os nomes dos arquivos e as versões estão no [modelo de entrega](modelo-de-entrega.md). Nunca misture clientes: com mais de uma ficha à vista, confirme de qual se trata.
 18. **Objeto aprovado antes do Diagnóstico.** A Etapa 1 só começa com o Objeto do PEMD aprovado pelo patrocinador, ou por quem ele autorizou, com nome e data na ficha. Sem isso, pergunte se a aprovação já houve. Se a pessoa decidir seguir assim mesmo, registre a decisão na ficha e marque cada entrega da Etapa 1 como rascunho feito sem o Objeto aprovado.
+19. **Interpretação com cuidado.** Antes de tirar conclusão de um número, inclusive dos dados internos do cliente, passe pelas armadilhas de interpretação de [fontes.md](fontes.md) (seção 5). Dado interno mede a marca, não o mercado; quem informa também tem interesse.
