@@ -135,6 +135,7 @@ Teste a página inicial e as páginas-chave, com as mesmas configurações para 
 - Leia a nota geral (A a F) e as recomendações de maior impacto primeiro.
 - Métricas atuais do Google ([Core Web Vitals](https://web.dev/articles/vitals)): **LCP** até 2,5 s, **INP** até 200 ms e **CLS** até 0,1, em 75% das visitas reais, celular e computador separados.
 - GTmetrix é teste de laboratório: mostra **TBT**, que aproxima o INP, e usa limites próprios. Não apresente laboratório como experiência real; quando houver dados de usuários reais (PageSpeed Insights), use-os.
+- *Complemento de fora do PEMD:* a nota de laboratório muda de uma medição para outra, mesmo sem mudança no site. Meça cada página de 3 a 5 vezes, nas mesmas condições, e use a mediana ([Lighthouse](https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md)). Não ordene marcas por diferença de poucos pontos e diga qual métrica sustenta cada comparação (nota de desempenho, LCP ou outra).
 - Causas comuns: muita animação, mídia sem compressão, muitas chamadas ao servidor e ao banco.
 - Vídeo e áudio precisam de transcrição.
 

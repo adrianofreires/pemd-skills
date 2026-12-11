@@ -35,7 +35,7 @@ Se você não conseguir abrir uma ferramenta, peça a exportação ou a captura 
 - Acessos da equipe e testes estão separados.
 - As conversões são registradas de ponta a ponta (por exemplo, um envio do formulário web-to-lead aparece no analytics e no Perfex).
 - Links de campanha usam UTM.
-- O aviso de cookies muda o que é medido? Registre.
+- O aviso de cookies muda o que é medido? Registre. Para dizer se o site precisa pedir consentimento, siga a regra 20 de [regras das skills](../../references/regras-das-skills.md). O [guia da ANPD sobre cookies](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf) admite o legítimo interesse para medir audiência em certos contextos (dados agregados, sem formar perfil) e trata o banner como boa prática; ferramentas que gravam sessões ou servem a anúncios pedem mais cuidado. Confira a versão vigente.
 
 Falha de medição é achado e entra nas correções urgentes.
 
@@ -62,6 +62,7 @@ Métricas mínimas, mesmo em empresa pequena. Acrescente as que a empresa valori
 - Opções gratuitas ou com plano grátis: SimilarWeb (preferência do autor; pode não mostrar sites muito pequenos), Semrush, Ubersuggest, SpyFu, WooRank, Website Grader, Nibbler, Sitechecker. Paga: Comscore. Ferramentas mudam: confirme que existem e o que o plano mostra.
 - Google Trends não serve para comparar audiência (use na auditoria de SEO).
 - Todo número de concorrente é `Estimado`.
+- *Complemento de fora do PEMD:* zero numa ferramenta de estimativa quer dizer que ela não enxerga o site, o que é comum em sites pequenos e locais. Escreva "sem dado", não "sem tráfego". Para saber se um concorrente anuncia, não use o tráfego pago estimado: consulte o [Centro de Transparência de Anúncios do Google](https://adstransparency.google.com) e a [Biblioteca de Anúncios da Meta](https://www.facebook.com/ads/library), ou pesquise na cidade, pelo celular.
 - Ordene as marcas só por **visitas e visitantes** estimados: aí a posição relativa tende a se manter.
 - Rejeição e duração de concorrentes são pista fraca: se mostrar, não conclua quem é melhor. *Ajuste de fora do PEMD:* nessas duas, as estimativas acompanham bem menos o Google Analytics do próprio site ([Jansen et al., 2022](https://doi.org/10.1371/journal.pone.0268212)).
 - Compare com sites do mesmo tipo: loja virtual, portal de notícias e site institucional têm padrões diferentes.
