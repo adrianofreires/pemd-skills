@@ -5,7 +5,7 @@ description: Etapa 1 do PEMD, auditoria das capacidades internas de Marketing. U
 
 # Capacidades internas (Etapa 1)
 
-Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
+Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`. Para qualquer afirmação sobre lei, conselho de classe ou regra de plataforma, e para os dados de concorrentes, siga também [fontes.md](../../references/fontes.md).
 
 É a primeira auditoria do microambiente. A pergunta central: a organização está preparada para tocar o Marketing no ambiente digital? Como? O resultado são forças e fraquezas com evidência, que alimentam a SWOT e o plano tático.
 
@@ -69,6 +69,8 @@ Ouça também quem está insatisfeito ou discorda: costuma revelar obstáculos. 
 Desenhe os fluxos principais (etapa, responsável, entrada, prazo, onde trava). Quando uma área diz que entregou o insumo e o Marketing diz que não recebeu, o problema é de processo: registre o que foi pedido, quando e o que chegou.
 
 *Complemento de fora do PEMD:* se houver CRM ou gestor de tarefas (como o Perfex), use uma exportação sem dados pessoais de tarefas, tickets e projetos para medir prazos e retrabalho. Compare o que os dados mostram com o que foi dito.
+
+**Afirmação legal só com o texto oficial** (*complemento de fora do PEMD*). Documentos de trabalho do cliente ou da agência (calendários, playbooks, checklists) mostram a regra que a equipe segue, não a regra que vale. Antes de apontar um risco legal ou ético, confira o texto oficial vigente (lei, resolução do conselho, política da plataforma) e cite-o. Se não conseguir abrir o texto oficial, diga que a afirmação vem do documento interno e não foi conferida. Isto não é parecer jurídico.
 
 ## 4. Visão de conjunto
 
