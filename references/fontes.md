@@ -1,6 +1,6 @@
 # Fontes: como pesquisar e o que aceitar
 
-Vale para toda skill que pesquisa dados (macro-peste, competidores, kpis, pesquisa e as auditorias). O diagnóstico sustenta toda a estratégia: um dado errado aqui contamina objetivos, orientações e táticas. Na dúvida, fique com a fonte mais forte e deixe a lacuna aberta, em vez de preencher com uma fonte fraca.
+Vale para toda skill que pesquisa dados (macro-peste, competidores, kpis, pesquisa e as auditorias). As seções 5 e 6 valem também para dados internos do cliente, em qualquer skill. O diagnóstico sustenta toda a estratégia: um dado errado aqui contamina objetivos, orientações e táticas. Na dúvida, fique com a fonte mais forte e deixe a lacuna aberta, em vez de preencher com uma fonte fraca.
 
 Todo este arquivo é *complemento de fora do PEMD*.
 
@@ -60,6 +60,33 @@ A lista de fontes vira uma tabela:
 
 No topo da lista, uma linha de cobertura: quantas fontes são oficiais, técnicas ou produtoras, e quais variáveis priorizadas se apoiam só em imprensa, fonte interessada ou leitura não confirmada.
 
-## 5. Conferência humana
+## 5. Armadilhas de interpretação
+
+Uma fonte boa não garante uma leitura boa. Antes de tirar conclusão de um número, passe por estas perguntas:
+
+1. **Dado interno mede a marca, não o mercado.** Um número da própria empresa (origem dos clientes, faltas, vendas por canal) mostra o desempenho atual dela. Antes de usá-lo como evidência sobre o público, pergunte o que mais explica o número: tempo de vida da marca, posição no canal, concorrente ocupando o espaço, forma de registro, quanto já se investiu ali. Canal que traz pouco pode estar mal ocupado, não ser irrelevante.
+2. **Quem informa também tem interesse.** O relato de um sócio, gestor ou funcionário sobre a causa de um problema é hipótese. Procure também a explicação que não culpa terceiros (o cliente, o mercado, a economia).
+3. **Duas explicações alternativas.** Antes de aceitar uma causa, escreva ao menos duas outras que expliquem o mesmo número e diga o que as separaria.
+4. **A faixa inteira.** Quando um número tem faixa (de 20% a 42%), mostre a faixa. Nunca escolha o extremo que confirma a tese.
+5. **Média esconde distribuição.** Renda média baixa não prova que falta público de topo. Procure sinais do topo, como um concorrente caro que se sustenta.
+6. **Base de comparação certa.** Compare com similares (mesma região, mesmo porte), não com uma média puxada por extremos, como o estado puxado pela capital. PIB per capita não é renda das famílias.
+7. **Dado velho em área que muda depressa** subestima a mudança. Diga a idade do dado e a direção provável.
+8. **Contexto local antes do padrão genérico.** Calendário, turismo, safra, economia e eventos da cidade mudam a leitura. Pergunte à pessoa antes de aplicar um padrão nacional.
+9. **Amostra pequena.** Com menos de 30 casos, mostre contagens ("2 de 14"), não porcentagens, e não defina metas ou limiares a partir delas (regra prática).
+10. **O que já é feito.** Antes de chamar uma ação de alavanca, pergunte se a empresa já faz e como está indo.
+11. **História coerente não é prova.** Quando todos os dados encaixam numa mesma história, procure o dado que a quebraria.
+
+Registre na entrega qual armadilha mudou alguma leitura.
+
+## 6. Revisão por quem não fez o trabalho
+
+O autor tende a confirmar o que escreveu. Antes de entregar uma análise com variáveis priorizadas, faça duas revisões (*complemento de fora do PEMD*):
+
+1. **Revisor independente.** Se você puder abrir um subagente, passe a ele o briefing de [revisao-independente.md](revisao-independente.md), com o material que ele pede, e nada da sua conversa. Sem subagente, releia como revisor cético, item por item, com as armadilhas da seção 5, e diga na entrega que a revisão foi do próprio autor.
+2. **Quem conhece o lugar.** Mostre à pessoa a leitura de cada variável priorizada e pergunte se ela bate com o que ela e o cliente veem. Essa revisão vem junto com a conferência dos links (seção 7).
+
+Registre na entrega o que cada revisão apontou, o que foi aceito, o que não foi e por quê.
+
+## 7. Conferência humana
 
 No fim, liste as variáveis priorizadas com o link da fonte principal de cada uma e peça que a pessoa confira esses links antes de validar. Registre na entrega quem conferiu e quando. A ferramenta de busca favorece portais e marketing de conteúdo, e a leitura automática pode errar; a conferência das variáveis que mudam a estratégia é o que fecha essa brecha.
