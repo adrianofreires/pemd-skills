@@ -142,6 +142,7 @@ Ao terminar cada skill, antes de dizer que acabou, confira a ficha (*complemento
 - **Coerência:** "Onde estamos", Entregas, Decisões e Lacunas dizem a mesma coisa. Nada aparece aprovado num lugar e pendente em outro.
 - **Arquivos:** cada arquivo citado em Entregas existe na pasta com esse nome.
 - **Lacunas:** as lacunas abertas da entrega estão também na ficha; as resolvidas ficam marcadas como fechadas, com a data.
+- **Regras conferidas:** toda afirmação legal da entrega bate com a seção Regras conferidas da ficha, e as regras novas foram registradas lá.
 - **Tabela:** uma linha por skill, sem juntar várias numa célula.
 - **Quem decidiu:** registre quem decidiu de fato. Proposta do Claude aceita pela pessoa fica como "[pessoa], por proposta do Claude".
 - **Modelo:** se faltar alguma linha ou seção do [modelo da ficha](ficha-do-projeto.md) atual, acrescente sem apagar nada.

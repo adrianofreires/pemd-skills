@@ -71,6 +71,13 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 | Data | Decisão | Quem decidiu | Motivo |
 | --- | --- | --- | --- |
 
+## Regras conferidas
+
+Toda norma (lei, resolução de conselho profissional, política de plataforma) que uma entrega usar. Situação: `vale`; `pergunta ao órgão` (não afirme como regra); `mudou` ou `revogada`.
+
+| Regra (o que diz, com artigo) | Texto oficial (link e versão) | Conferida em | Situação | Usada em |
+| --- | --- | --- | --- | --- |
+
 ## Registro de testes
 
 | Data | O que mudou | Indicador principal | Resultado (inclusive sem ganho) | Decisão |

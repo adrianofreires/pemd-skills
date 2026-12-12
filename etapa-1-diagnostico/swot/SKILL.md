@@ -33,6 +33,15 @@ Liste as entregas que faltam. Se o usuário quiser seguir assim, marque a SWOT c
 - *Complemento:* plano ou intenção não é força.
 - Se aparecer algo que não está no diagnóstico, volte ao diagnóstico.
 
+**Coerência entre as entregas** (*complemento de fora do PEMD*). Antes de fechar a lista, leia a versão atual de cada entrega, não um resumo, e procure:
+
+- o mesmo dado com valores diferentes em duas entregas (contagem, verba, taxa);
+- um achado mais novo que desmente outro mais antigo;
+- itens que se contradizem, como uma oportunidade que outra entrega mostra como ameaça, ou uma força desmentida por uma fraqueza;
+- afirmações legais diferentes da seção Regras conferidas da ficha.
+
+Fique com a fonte mais direta e mais nova (dado medido vale mais que estimativa) e leve para o item a marca da evidência (`Estimado`, amostra pequena). Liste as divergências e a decisão de cada uma numa tabela da entrega, e registre na ficha, como pendência, cada entrega anterior que precisa ser corrigida.
+
 ## 3. Reduza o viés
 
 - Quem está animado com a empresa tende a ver forças; quem está frustrado, fraquezas. *Ajuste de fora do PEMD:* não force equilíbrio. Desequilíbrio grande pede conferir o viés e o diagnóstico; nenhum item é criado ou cortado para igualar.
@@ -98,6 +107,7 @@ Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), 
 ## 10. Pronto para avançar quando
 
 - Todo item aponta para uma evidência do diagnóstico.
+- As divergências entre entregas foram resolvidas ou registradas.
 - Toda oportunidade e toda ameaça está numa matriz.
 - Cada quadrante tem prioridades marcadas, e toda ameaça de impacto alto tem contingência.
 - A TOWS tem ações nos quatro cruzamentos, ou o motivo de não ter.
