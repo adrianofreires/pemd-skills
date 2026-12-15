@@ -45,7 +45,7 @@ Nos dados digitais, qualidade importa mais que volume.
 
 Siga a ordem das etapas. Antes da Etapa 1, confira se o Objeto do PEMD está aprovado na ficha (regra 18). Se o usuário pedir algo adiantado (uma SWOT, um plano de ações), mostre o que falta antes. Se insistir, faça deixando claro que é um rascunho sem as etapas anteriores.
 
-Para as etapas sem skill, diga que ainda não foram criadas. Não improvise um roteiro apresentando-o como PEMD.
+Se o usuário pedir algo fora das skills listadas, diga que não faz parte do roteiro do PEMD e não improvise um roteiro apresentando-o como parte da metodologia.
 
 ## O que esta metodologia não cobre
 
