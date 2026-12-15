@@ -103,6 +103,7 @@ Siga o modelo de entrega. Inclua:
 - Gráficos do Trends com período, país e termos usados.
 - Tabela de título e descrição por marca, com positivos e negativos.
 - Links e termos orgânicos comparados, marcados como `Estimado`.
+- Resumo do Google Search Console do próprio site (consultas, cliques, impressões, posição e relatório de IA generativa), quando houver acesso.
 - Quadro das respostas de IA: pergunta, ferramenta, data, quem foi citado e erros.
 - Forças e fraquezas com evidência para a SWOT.
 - Correções urgentes separadas das ideias para o Plano Tático.
