@@ -8,6 +8,7 @@ description: Etapa 2 do PEMD, indicadores-chave de desempenho (KPIs). Use quando
 Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
 
 Os indicadores nascem dos objetivos, **antes** das táticas. Indicador criado depois do plano tático serve para justificar ações, não para mostrar se elas ajudam. A ordem é: objetivo, indicadores, táticas.
+Parta dos indicadores principais já definidos em `objetivos` para consolidar o painel de 5 a 9 indicadores-chave, validar fórmulas, incluir indicadores de proteção e montar a ficha completa de cada um.
 
 ## 1. Peça os dados
 
