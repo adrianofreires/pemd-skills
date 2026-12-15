@@ -2,7 +2,7 @@
 """CAC, custo por venda e ROAS a partir de exportacoes de anuncios e do CRM ou planilha.
 
 Uso:
-    python3 cac_roas.py --listar arquivo.csv [--linha-cabecalho N]
+    python3 cac_roas.py --listar arquivo.csv [--linha-cabecalho N] [--aba NOME]
     python3 cac_roas.py config.json
 
 Aceita CSV de qualquer origem (virgula, ponto e virgula ou tabulacao) e XLSX
@@ -14,6 +14,7 @@ import argparse
 import csv
 import datetime as dt
 import io
+import itertools
 import json
 import os
 import re
@@ -36,7 +37,29 @@ def normalizar(texto):
 
 # ---------------------------------------------------------------- leitura
 
-def ler_linhas(caminho):
+def detectar_separador(texto, linha_cabecalho=1):
+    """Escolhe o separador que divide o cabecalho e mantem a mesma largura nas linhas seguintes."""
+    melhor_sep, melhor_placar = ",", (0, 0)
+    inicio = max(0, linha_cabecalho - 1)
+    for sep in ("\t", ";", ","):
+        leitor = csv.reader(io.StringIO(texto, newline=""), delimiter=sep)
+        amostra = list(itertools.islice(leitor, inicio, inicio + 25))
+        if not amostra:
+            continue
+        cols_cab = len(amostra[0])
+        if cols_cab <= 1:
+            continue
+        iguais = sum(
+            1 for r in amostra[1:]
+            if any(c.strip() for c in r) and len(r) == cols_cab
+        )
+        placar = (iguais, cols_cab)
+        if placar > melhor_placar:
+            melhor_placar, melhor_sep = placar, sep
+    return melhor_sep
+
+
+def ler_linhas(caminho, linha_cabecalho=1, aba=None, avisos=None):
     """Devolve a lista de linhas (listas de celulas) do arquivo."""
     if not os.path.isfile(caminho):
         raise Erro("Arquivo não encontrado: %s" % caminho)
@@ -46,7 +69,24 @@ def ler_linhas(caminho):
         except ImportError:
             raise Erro("Sem suporte a Excel aqui. Salve a planilha como CSV: %s" % caminho)
         livro = openpyxl.load_workbook(caminho, read_only=True, data_only=True)
-        return [list(l) for l in livro.worksheets[0].iter_rows(values_only=True)]
+        try:
+            if aba:
+                if aba not in livro.sheetnames:
+                    raise Erro("Aba '%s' não existe em %s. Abas: %s"
+                               % (aba, os.path.basename(caminho), ", ".join(livro.sheetnames)))
+                planilha = livro[aba]
+            else:
+                planilha = livro.worksheets[0]
+                if len(livro.sheetnames) > 1 and avisos is not None:
+                    avisos.append(
+                        "%s: o Excel tem %d abas (%s); li a primeira ('%s'). "
+                        "Para outra, informe \"aba\" na configuração."
+                        % (os.path.basename(caminho), len(livro.sheetnames),
+                           ", ".join(livro.sheetnames), planilha.title)
+                    )
+            return [list(l) for l in planilha.iter_rows(values_only=True)]
+        finally:
+            livro.close()
     with open(caminho, "rb") as f:
         bruto = f.read()
     if bruto[:2] in (b"\xff\xfe", b"\xfe\xff"):
@@ -56,14 +96,13 @@ def ler_linhas(caminho):
             texto = bruto.decode("utf-8-sig")
         except UnicodeDecodeError:
             texto = bruto.decode("cp1252")
-    amostra = texto.splitlines()[:15]
-    separador = max("\t;,", key=lambda s: max([l.count(s) for l in amostra] or [0]))
+    separador = detectar_separador(texto, linha_cabecalho)
     return list(csv.reader(io.StringIO(texto, newline=""), delimiter=separador))
 
 
-def ler_tabela(caminho, linha_cabecalho=1):
-    linhas = ler_linhas(caminho)
-    if len(linhas) < linha_cabecalho:
+def ler_tabela(caminho, linha_cabecalho=1, aba=None, avisos=None):
+    linhas = ler_linhas(caminho, linha_cabecalho=linha_cabecalho, aba=aba, avisos=avisos)
+    if len(linhas) < linha_cabecalho or not linhas[linha_cabecalho - 1]:
         raise Erro("Arquivo sem cabeçalho: %s" % caminho)
     cabecalho = [str(c or "").strip() for c in linhas[linha_cabecalho - 1]]
     dados = []
@@ -87,7 +126,7 @@ def exigir_colunas(cabecalho, spec, chaves, arquivo):
 
 def limpar_numero(valor):
     texto = str(valor if valor is not None else "").strip()
-    texto = re.sub(r"(?i)r\$|brl|us\$|usd|%|\s| ", "", texto)
+    texto = re.sub(r"(?i)r\$|brl|us\$|usd|%|\s|\xa0", "", texto)
     return "" if texto.lower() in VAZIOS else texto
 
 
@@ -95,7 +134,7 @@ def detectar_decimal(valores, nome):
     """Descobre se a coluna usa virgula ou ponto decimal. Recusa adivinhar."""
     votos, ambiguos = set(), []
     for v in valores:
-        if isinstance(v, (int, float)):
+        if isinstance(v, (int, float)) and not isinstance(v, bool):
             continue
         t = limpar_numero(v)
         virgulas, pontos = t.count(","), t.count(".")
@@ -123,7 +162,7 @@ def detectar_decimal(valores, nome):
 
 
 def para_numero(valor, decimal):
-    if isinstance(valor, (int, float)):
+    if isinstance(valor, (int, float)) and not isinstance(valor, bool):
         return float(valor)
     t = limpar_numero(valor)
     if not t:
@@ -176,13 +215,12 @@ def filtrar_periodo(linhas, spec, periodo, arquivo, avisos):
     de, ate = para_data(periodo.get("de")), para_data(periodo.get("ate"))
     if not de or not ate or de > ate:
         raise Erro("Período inválido. Use {\"de\": \"AAAA-MM-DD\", \"ate\": \"AAAA-MM-DD\"}.")
-    dentro, sem_data, datas = [], 0, []
+    dentro, sem_data = [], 0
     for l in linhas:
         d = para_data(l.get(coluna), spec.get("formato_data"))
         if d is None:
             sem_data += 1
             continue
-        datas.append(d)
         if de <= d <= ate:
             dentro.append(l)
     if sem_data:
@@ -212,7 +250,12 @@ def processar_midia(especificacoes, base, periodo, acrescimos, grupos, avisos):
     usados = set()
     for spec in especificacoes:
         arquivo = spec["arquivo"]
-        cab, linhas = ler_tabela(os.path.join(base, arquivo), int(spec.get("linha_cabecalho", 1)))
+        cab, linhas = ler_tabela(
+            os.path.join(base, arquivo),
+            int(spec.get("linha_cabecalho", 1)),
+            aba=spec.get("aba"),
+            avisos=avisos,
+        )
         if not spec.get("gasto"):
             raise Erro("Indique a coluna de gasto de %s." % arquivo)
         if not (spec.get("plataforma") or spec.get("plataforma_fixa")):
@@ -257,7 +300,12 @@ def processar_midia(especificacoes, base, periodo, acrescimos, grupos, avisos):
 
 def processar_vendas(spec, base, periodo, config, grupos, avisos):
     arquivo = spec["arquivo"]
-    cab, linhas = ler_tabela(os.path.join(base, arquivo), int(spec.get("linha_cabecalho", 1)))
+    cab, linhas = ler_tabela(
+        os.path.join(base, arquivo),
+        int(spec.get("linha_cabecalho", 1)),
+        aba=spec.get("aba"),
+        avisos=avisos,
+    )
     if not spec.get("origem"):
         raise Erro("Indique a coluna de origem em 'vendas'.")
     exigir_colunas(cab, spec, ["origem", "data", "valor", "id", "status", "novo_cliente"], arquivo)
@@ -384,6 +432,7 @@ def relatorio(config, grupos, fora, avisos):
 
     saida += ["", "## Como ler", "",
               "- Custo considerado: gasto do painel mais os acréscimos informados. Só o Total inclui os custos extras (%s)." % fmt(extras, moeda=True),
+              "- Impostos cobrados por fora (como PIS/Cofins e ISS na Meta) podem incidir 'por dentro' na nota fiscal (ex.: 12,15% por dentro equivale a cerca de 13,83% sobre o gasto do painel). Confira o total da nota fiscal.",
               "- Vendas e receita são as que o CRM ou a planilha marcam com origem de anúncio. Isso não prova que o anúncio causou a venda.",
               "- CAC de mídia paga considera só os custos acima, não a equipe de vendas e outros custos de aquisição.",
               "- ROAS do painel usa o gasto do painel; ROAS pelo CRM usa o custo considerado."]
@@ -432,15 +481,19 @@ def main():
     p.add_argument("config", nargs="?", help="arquivo de configuracao .json")
     p.add_argument("--listar", metavar="ARQUIVO", help="mostra as colunas de um arquivo")
     p.add_argument("--linha-cabecalho", type=int, default=1)
+    p.add_argument("--aba", help="nome da aba, quando o arquivo for Excel")
     args = p.parse_args()
     for fluxo in (sys.stdout, sys.stderr):
         if hasattr(fluxo, "reconfigure"):
             fluxo.reconfigure(encoding="utf-8")
     try:
         if args.listar:
-            cab, linhas = ler_tabela(args.listar, args.linha_cabecalho)
+            avisos = []
+            cab, linhas = ler_tabela(args.listar, args.linha_cabecalho, aba=args.aba, avisos=avisos)
             print("Colunas: " + " | ".join(cab))
             print("Linhas de dados: %d" % len(linhas))
+            for a in avisos:
+                print("Aviso: " + a)
         elif args.config:
             print(calcular(args.config))
         else:
