@@ -185,7 +185,7 @@ Use o modelo de entrega, com:
 - Árvores dos sites lado a lado.
 - Achados por parte da página, com capturas datadas.
 - Resultado do teste de tarefas, se feito.
-- Tabela de desempenho e código por marca, com a lista de correções para a equipe técnica.
+- Tabela de desempenho, código e acessibilidade (verificador automático e roteiro manual, indicando o que não foi testado) por marca, com a lista de correções para a equipe técnica.
 - Forças e fraquezas com evidência (vão para a SWOT).
 - Correções urgentes (link quebrado, botão encoberto, evento vencido em destaque, exigência legal) separadas das ideias para o plano tático.
 
