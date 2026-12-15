@@ -89,7 +89,7 @@ Ação sem nenhuma comparação possível pode ser feita, mas o relatório não 
 
 ## 6. Saiba quando revisar
 
-Mudança de mercado, concorrente, lei, verba ou equipe; indicador fora do rumo em duas leituras seguidas; premissa que caiu. Refaça só a parte afetada, rodando a skill daquela etapa, e salve como nova versão.
+Mudança de mercado, concorrente, lei, verba ou equipe; indicador fora do rumo em duas leituras seguidas; premissa que caiu. Refaça só a parte afetada, rodando a skill daquela etapa, e siga a regra de versões do modelo de entrega (no Google Docs com conector, edite o mesmo documento; no computador, salve nova versão).
 
 ## 7. Antes de adotar uma novidade
 
