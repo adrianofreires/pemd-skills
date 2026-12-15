@@ -1,6 +1,6 @@
 ---
 name: auditoria-midia-paga
-description: Etapa 1 do PEMD, auditoria de mídia paga (Ads). Use quando o usuário pedir auditoria ou diagnóstico de Ads, anúncios, tráfego pago, Google Ads, Meta Ads (Facebook e Instagram), TikTok Ads ou LinkedIn Ads, conferir ROAS, CAC ou CPA, rastreamento de conversões, verba desperdiçada, ou o que os concorrentes estão anunciando.
+description: Etapa 1 do PEMD, auditoria de mídia paga (Ads). Use quando o usuário pedir auditoria ou diagnóstico de Ads, anúncios, tráfego pago, Google Ads, Meta Ads (Facebook e Instagram), TikTok Ads ou LinkedIn Ads, conferir ROAS, CAC ou CPA, rastreamento de conversões, verba desperdiçada, campanhas automatizadas (Performance Max, Advantage+), vazamento de funil ou o que os concorrentes estão anunciando.
 ---
 
 # Auditoria de mídia paga (Etapa 1)
@@ -24,11 +24,12 @@ O PEMD permite incluir uma auditoria além das previstas quando ela é vital par
 | Plataformas usadas e para que serve a mídia paga (venda, lead, mensagem, visita à loja, alcance) | Julgar pelo objetivo certo | Sim |
 | Valor e margem do que se vende, e quanto vale a pena pagar por cliente ou lead | Julgar o retorno | Sim |
 | Exportações por campanha, conjunto ou grupo e anúncio: gasto, impressões, alcance, frequência, cliques, conversões e valor | Base da análise | Sim |
-| Vendas ou leads do CRM, loja virtual ou sistema (por exemplo, o Perfex), com data, origem e identificador | Conferir o que a plataforma diz | Sim |
+| Sessões e conversões no site/Analytics e etapas no CRM/atendimento (contatos, propostas, vendas) no mesmo período | Ler o vazamento por degrau e conferir a plataforma | Sim |
+| Vendas ou leads do CRM, loja virtual ou sistema, com data, origem e identificador | Conferir o que a plataforma diz | Sim |
 | Lista dos eventos de conversão, janela de atribuição de cada plataforma e uma conversão de teste | Conferir a medição | Sim |
 | Anúncios veiculados e páginas de destino | Mensagem e conformidade | Sim |
 | Notas fiscais da mídia e valor pago por gestão e criação | Custo real | Recomendado |
-| Relatórios de termos de pesquisa e de posicionamentos (onde o anúncio apareceu) | Desperdício e segurança da marca | Recomendado |
+| Relatórios de termos de pesquisa e de posicionamentos (onde o anúncio apareceu), e configuração de campanhas automatizadas (Performance Max, Advantage+, feeds, sinais de público e exclusões) | Desperdício, caixa-preta e segurança da marca | Recomendado |
 | Histórico de alterações e de quem é a conta, o pixel e o pagamento | Operação e posse | Recomendado |
 | Entregas de públicos, concorrentes, tráfego e experiência no site | Cruzar | Recomendado |
 
@@ -51,10 +52,10 @@ Serve para qualquer CRM, sistema de vendas ou planilha. A pessoa não precisa ro
 1. Peça duas exportações, em CSV ou Excel: o gasto das plataformas e a lista de leads ou vendas. Quem não tem CRM pode preencher as planilhas-modelo `modelos/midia.csv` e `modelos/vendas.csv`: entregue-as e explique cada coluna.
 2. Veja as colunas de cada arquivo com `python3 scripts/cac_roas.py --listar ARQUIVO` (use `--linha-cabecalho N` se houver linhas de título).
 3. Monte a configuração a partir de `modelos/config-exemplo.json` e **confirme com a pessoa**:
-   - quais status contam como venda;
-   - quais origens são de anúncio e de qual plataforma. "Google" sozinho pode ser busca orgânica: não presuma;
-   - margem de contribuição, custos de gestão e criação do período e impostos cobrados por fora (confira na nota fiscal);
-   - o período.
+  - quais status contam como venda;
+  - quais origens são de anúncio e de qual plataforma. "Google" sozinho pode ser busca orgânica: não presuma;
+  - margem de contribuição, custos de gestão e criação do período e impostos cobrados por fora (confira na nota fiscal);
+  - o período.
 4. Rode `python3 scripts/cac_roas.py config.json`. Leia com a pessoa os avisos e as origens que ficaram fora, corrija o mapeamento e rode de novo.
 5. Leve o quadro para a entrega, em linguagem simples. Sem coluna de cliente novo, fale em custo por venda, não em CAC.
 
@@ -64,7 +65,7 @@ A configuração e os dados ficam em `dados/`, na pasta do cliente, nunca na pas
 
 Marque cada item: `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado`. Falta de dado não é reprovação. Não crie nota única.
 
-### 3.1 Retorno
+### 3.1 Retorno e vazamento por degrau
 
 | Item | O que verificar |
 | --- | --- |
@@ -74,6 +75,15 @@ Marque cada item: `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado`. 
 | Qualidade do lead | Quantos viraram conversa, proposta e venda |
 | Marca × não marca | Separe os anúncios em buscas pelo nome da marca dos demais |
 | Novos × atuais | Separe quem ainda não era cliente |
+
+**Leitura de vazamento por degrau** (*complemento de fora do PEMD*): antes de concluir que o anúncio é caro ou ruim, separe onde a oportunidade está vazando, comparando com a linha de base da própria conta ou do canal:
+
+1. **Clique no anúncio (CTR):** cliques ÷ impressões — mostra se a promessa, o formato e o público geram interesse.
+2. **Chegada na página:** sessões atribuídas à campanha ÷ cliques no anúncio — queda grande aqui aponta lentidão no carregamento, redirecionamento quebrado, perda de UTM ou bloqueio por banner/filtro antes de a página abrir.
+3. **Conversão na página:** conversões no site ÷ sessões da campanha — aponta atrito na página de destino, desalinhamento com a promessa do anúncio ou formulário ruim (cruze com `site-experiencia`).
+4. **Conversão no atendimento ou comercial:** vendas ou oportunidades fechadas no CRM ÷ leads ou contatos recebidos — aponta demora no primeiro contato (veja `tempo_resposta.py`), qualificação fraca ou falha de proposta/fechamento.
+
+Marque cada degrau com `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado` e aponte qual área (mídia, site ou comercial/atendimento) concentra o maior vazamento.
 
 - Impostos na Meta: desde janeiro de 2026, o PIS/Cofins (9,25%) e o ISS (2,9%) são [repassados ao anunciante](https://www.reformatributaria.com/wp-content/uploads/2025/09/Comunicado-oficial-Meta.pdf) e o gasto mostrado no Gerenciador de Anúncios não os inclui. Alíquotas e regras podem mudar com a reforma tributária: confira.
 - **O ROAS do painel não prova que o anúncio causou a venda.** *Complemento:* em experimentos no eBay, anúncios na busca pelo próprio nome não mostraram ganho de curto prazo, e o retorno do restante ficou muito abaixo do que as contas sem experimento indicavam ([Blake, Nosko e Tadelis, 2015](https://doi.org/10.3982/ECTA12423)). Os autores avisam que isso pode não valer para empresas pequenas ou pouco conhecidas. Não mande cortar a campanha de marca: proponha testar.
@@ -103,6 +113,19 @@ Marque cada item: `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado`. 
 - Conta, pixel, públicos e pagamento estão em nome do cliente? Quem tem acesso?
 - Quem opera, com que frequência revisa e o que reporta?
 
+### 3.5 Campanhas automatizadas ("caixa-preta": Performance Max, Advantage+ e similares)
+
+*Complemento de fora do PEMD.* Quando a campanha restringe a visibilidade de termos, públicos ou posicionamentos, audite os controles que o anunciante ainda governa:
+
+| Controle | O que verificar |
+| --- | --- |
+| Qualidade do sinal de conversão | Os eventos otimizados refletem receita/qualificação real (não só clique ou visita)? Há valor de conversão coerente ou conversão offline/CRM devolvida à plataforma sem duplicar? |
+| Exclusão de marca e clientes | Há exclusão de termos/marca (quando o objetivo é não inflar o retorno com quem já busca a marca) e exclusão de clientes atuais quando o objetivo é aquisição? |
+| Feed de produtos (e-commerce) | Títulos, descrições, imagens, GTIN/SKU, preço, disponibilidade e margem/estoque estão íntegros, sem itens reprovados, sem estoque ou com margem negativa puxando gasto? |
+| Sinais de público e controle de expansão | Os sinais de público refletem os segmentos do Setup? Expansões automáticas de público, URL ou texto estão ativas sem controle e alinhadas à mensagem e à conformidade? |
+| Mix e cobertura de ativos/criativos | Há variação real de formatos e ângulos (imagem, vídeo, texto) com força de ativo avaliada, sem depender de uma única peça ou deixar espaço vago? |
+| Transparência disponível | Onde a plataforma mostra relatórios parciais (termos, canais/posicionamentos, divisão por ativo), há desperdício óbvio ou conflito com outras campanhas? |
+
 ### Bloqueios: corrigir antes de gastar mais
 
 - Medição comprovadamente quebrada.
@@ -119,9 +142,10 @@ Veja os anúncios deles na [Biblioteca de Anúncios da Meta](https://www.faceboo
 
 ## 5. Análise
 
-- Forças e fraquezas: o que está sob controle da marca (conta, medição, criativos, equipe, verba).
-- Oportunidades e ameaças: o que vem de fora (concorrentes, custo, regras e plataformas).
+- Forças e fraquezas: o que está sob controle da marca (conta, medição, criativos, equipe, verba, feed, sinais e exclusões).
+- Oportunidades e ameaças: o que vem de fora (concorrentes, custo, regras e automação das plataformas).
 - Dependência: quanto das vendas ou leads para se a mídia parar?
+- Onde está o maior vazamento por degrau (anúncio, chegada na página, conversão na página ou atendimento/comercial)?
 - Correções urgentes separadas. Ideias de campanha vão para uma lista à parte, para o Plano Tático.
 
 ## 6. Entrega
@@ -130,8 +154,8 @@ Siga o modelo de entrega. Inclua:
 
 - Quadro da medição, item por item.
 - Comparação plataforma × CRM ou loja, com período e janela.
-- Custo real e custo por resultado, ou a lacuna que impede o cálculo.
-- Quadro dos quatro blocos e os bloqueios.
+- Leitura de vazamento por degrau (clique → chegada na página → conversão na página → atendimento/comercial) e custo real / custo por resultado, ou a lacuna que impede o cálculo.
+- Quadro dos blocos (incluindo campanhas automatizadas, quando houver) e os bloqueios.
 - Anúncios dos concorrentes, com data.
 - Forças, fraquezas, oportunidades e ameaças com evidência para a SWOT.
 
@@ -142,4 +166,4 @@ Siga o modelo de entrega. Inclua:
 - Nenhum ganho é apresentado como causado pela mídia sem teste que sustente.
 - Cada bloqueio tem evidência e responsável.
 
-**Próximo passo:** `auditoria-social`.
+- **Próximo passo:** `auditoria-social`.
