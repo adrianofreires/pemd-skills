@@ -24,7 +24,7 @@ O PEMD permite incluir uma auditoria além das previstas quando ela é vital par
 | Plataformas usadas e para que serve a mídia paga (venda, lead, mensagem, visita à loja, alcance) | Julgar pelo objetivo certo | Sim |
 | Valor e margem do que se vende, e quanto vale a pena pagar por cliente ou lead | Julgar o retorno | Sim |
 | Exportações por campanha, conjunto ou grupo e anúncio: gasto, impressões, alcance, frequência, cliques, conversões e valor | Base da análise | Sim |
-| Vendas ou leads do CRM, loja virtual ou sistema (por exemplo, o Perfex), com data, origem e identificador | Conferir o que a plataforma diz | Sim |
+| Vendas ou leads do CRM, loja virtual ou sistema, com data, origem e identificador | Conferir o que a plataforma diz | Sim |
 | Lista dos eventos de conversão, janela de atribuição de cada plataforma e uma conversão de teste | Conferir a medição | Sim |
 | Anúncios veiculados e páginas de destino | Mensagem e conformidade | Sim |
 | Notas fiscais da mídia e valor pago por gestão e criação | Custo real | Recomendado |
