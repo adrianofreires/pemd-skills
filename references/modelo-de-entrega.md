@@ -38,7 +38,7 @@ Problemas, pontos fortes, comparação com concorrentes ou benchmarks e caminhos
 
 ## Conclusão da etapa
 
-Ao terminar o conjunto de análises, consolide os principais achados e os rumos possíveis num resumo único.
+Inclua esta seção apenas na entrega que fecha cada etapa (`04-portfolio-canais`, `10-swot`, `05-kpis` e `12-acompanhamento`), consolidando os principais achados e os rumos possíveis num resumo único.
 
 ## Fechamento
 
