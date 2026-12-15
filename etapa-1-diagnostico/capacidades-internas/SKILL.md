@@ -68,7 +68,7 @@ Ouça também quem está insatisfeito ou discorda: costuma revelar obstáculos. 
 
 Desenhe os fluxos principais (etapa, responsável, entrada, prazo, onde trava). Quando uma área diz que entregou o insumo e o Marketing diz que não recebeu, o problema é de processo: registre o que foi pedido, quando e o que chegou.
 
-*Complemento de fora do PEMD:* se houver CRM ou gestor de tarefas (como o Perfex), use uma exportação sem dados pessoais de tarefas, tickets e projetos para medir prazos e retrabalho. Compare o que os dados mostram com o que foi dito.
+*Complemento de fora do PEMD:* se houver CRM ou gestor de tarefas, use uma exportação sem dados pessoais de tarefas, tickets e projetos para medir prazos e retrabalho. Compare o que os dados mostram com o que foi dito.
 
 **Afirmação legal só com o texto oficial** (*complemento de fora do PEMD*). Aqui o risco é maior, porque os documentos de trabalho do cliente ou da agência trazem regras próprias que parecem lei. Antes de apontar um risco legal ou ético, siga a regra 20 de [regras das skills](../../references/regras-das-skills.md): confira e cite o texto oficial vigente, ou diga que a afirmação vem do documento interno e não foi conferida.
 
