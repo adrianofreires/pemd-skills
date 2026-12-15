@@ -102,7 +102,7 @@ Nas duas matrizes: *complemento*, combine antes o que é "alto" e "baixo" e regi
 
 ## 9. Entrega
 
-Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), a TOWS, as duas matrizes, as contingências e, em anexo, a lista longa. Escreva para quem vai aprovar: sócios, direção e equipe.
+Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), a tabela de divergências entre entregas com a decisão de cada uma, a TOWS, as duas matrizes, as contingências e, em anexo, a lista longa. Escreva para quem vai aprovar: sócios, direção e equipe.
 
 ## 10. Pronto para avançar quando
 
