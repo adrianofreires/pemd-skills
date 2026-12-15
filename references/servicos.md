@@ -97,7 +97,7 @@ Siga a ordem:
 
 - Quem atende é parte do serviço e da marca. Verifique contratação, treino em cultura, técnica e serviço, e autonomia com limites claros (por exemplo, quanto pode compensar sem pedir autorização).
 - *Ajuste de fora do PEMD (D74):* priorize o que a equipe precisa para atender bem (ferramentas, informação, treinamento, autonomia) e não só a satisfação dela.
-- Segundo o livro (cap. 11), rotatividade alta e salário baixo costumam vir junto com clientes insatisfeitos: registre a rotatividade no diagnóstico.
+- Segundo Wirtz e Lovelock (cap. 11), rotatividade alta e salário baixo costumam vir junto com clientes insatisfeitos: registre a rotatividade no diagnóstico.
 
 ## 12. Medir a qualidade (`kpis`, `acompanhamento`)
 
