@@ -1,6 +1,6 @@
 ---
 name: site-seo
-description: Etapa 1 do PEMD, auditoria de SEO do site. Use quando o usuário pedir análise ou auditoria de SEO no diagnóstico, palavras-chave, termos buscados pela marca, como o site aparece no Google, título e meta descrição, backlinks, Google Trends, Search Console, presença em respostas de IA (AI Overviews, AI Mode, assistentes), ou comparar o SEO com o dos concorrentes.
+description: Etapa 1 do PEMD, auditoria de SEO do site e busca local. Use quando o usuário pedir análise ou auditoria de SEO no diagnóstico, SEO local, Perfil da Empresa no Google (Google Meu Negócio), Google Maps, palavras-chave, termos buscados pela marca, como o site aparece no Google, título e meta descrição, backlinks, Google Trends, Search Console, presença em respostas de IA (AI Overviews, AI Mode, assistentes), ou comparar o SEO com o dos concorrentes.
 ---
 
 # SEO do site (Etapa 1)
@@ -17,6 +17,7 @@ Terceira auditoria do site. O olhar é de estrategista, não de especialista em 
 | Nomes pelos quais a marca é buscada, inclusive antigos, siglas e grafias comuns | Pesquisar os termos | Sim |
 | Produtos, serviços, públicos e cidades prioritários | Escolher os termos | Sim |
 | Exportação ou acesso de leitura ao Google Search Console (*complemento*) | Dado real do próprio site | Recomendado |
+| Link do Perfil da Empresa no Google, endereços ou áreas atendidas e exportação do painel (últimos 3 a 6 meses) | Auditoria de busca local | Sim, se houver atendimento local |
 | Exportações ou capturas das ferramentas que a marca usa | Não estimar de memória | Recomendado |
 | Entregas de tráfego e de experiência no site | Cruzar achados | Recomendado |
 
@@ -83,27 +84,53 @@ Quais palavras trazem tráfego orgânico para cada site? As que trazem para o co
 
 *Complemento de fora do PEMD.* A resposta pronta no topo da busca muda quem recebe o clique.
 
-1. **Próprio site:** no Search Console, leia o [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=en): cliques, impressões e CTR em AI Overviews e AI Mode. Ele não mostra as consultas e não aparece quando há poucas impressões.
+1. **Próprio site:** no Search Console, leia o [relatório de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=pt): cliques, impressões e CTR em AI Overviews e AI Mode. Ele não mostra as consultas e não aparece quando há poucas impressões.
 2. **Perguntas fixas:** monte com o usuário de 10 a 15 perguntas, sobre a marca, a categoria, comparações e problemas que o produto resolve.
 3. **Teste:** o usuário (ou você, só com ferramenta de navegação) faz as mesmas perguntas no Google e nos assistentes que o público usa. Não simule a resposta de outro assistente.
 4. **Registre** data, ferramenta, pergunta, quem é citado, com que fonte e se há informação errada sobre a marca.
 5. **Leia como amostra:** as respostas variam entre pessoas e dias. Não apresente como ranking.
 
+### 3.7 Busca local e Perfil da Empresa no Google (quando houver atendimento local)
+
+*Complemento de fora do PEMD.* Faça esta seção sempre que a marca atender em endereço físico ou em uma região definida (clínica, loja, escritório, serviço local). Se o negócio for exclusivamente nacional ou on-line sem foco geográfico, marque como `não se aplica` e siga adiante.
+
+**1. Auditoria da ficha da própria marca:**
+
+| Item | O que conferir |
+| --- | --- |
+| Posse e integridade | A ficha está verificada e sob controle do cliente? Há fichas duplicadas, suspensas ou outro negócio antigo ocupando o mesmo endereço no mapa? |
+| Categorias | A categoria principal descreve exatamente o negócio? As categorias secundárias cobrem os serviços prioritários sem exagero? |
+| Consistência (NAP) | Nome, endereço, telefone e horário são idênticos no Perfil, no site e nos principais diretórios? O pino no mapa cai no local certo? |
+| Conversão e conteúdo | Há link para o site, lista de serviços/produtos, descrição clara, fotos reais e recentes (fachada, interior, equipe ou entrega) e perguntas respondidas? |
+| Avaliações | Quantidade total, nota média, ritmo de novas avaliações nos últimos 3 meses e se a marca responde (inclusive às críticas). |
+| Painel da marca | Quando houver acesso: buscas que acionaram o perfil, visualizações, cliques no site, pedidos de rota e ligações (últimos 3 a 6 meses). |
+
+- **Conformidade:** o nome na ficha deve ser o nome real da marca (encher o nome de palavras-chave viola as diretrizes do Google e pode suspender o perfil). Nunca proponha comprar ou trocar avaliações falsas (viola as diretrizes da plataforma e o Código de Defesa do Consumidor, art. 37).
+
+**2. Comparação com os 3 primeiros do mapa:**
+
+1. Escolha de **3 a 5 buscas prioritárias** (serviço ou produto + cidade/bairro).
+2. Faça a busca **sem estar logado na conta que gerencia a ficha** (janela anônima ou outra conta), porque o login do gestor altera a exibição da própria empresa.
+3. Registre data, termo, cidade e compare a marca com os **3 primeiros resultados do mapa**: categoria principal, nota média, quantidade de avaliações, frequência de respostas, fotos recentes e presença de site.
+4. **Leia como amostra:** a ordem no mapa muda conforme a distância de quem busca até o endereço. Não trate a posição de uma única busca como ranking fixo da cidade.
+
 ## 4. Análise
 
 - Aponte pontos fortes, fracos, de atenção e oportunidades.
 - Não proponha a solução agora. Ideias vão para uma lista à parte, para o Plano Tático.
-- Informação errada sobre a marca numa resposta de IA vai para as correções urgentes.
+- Informação errada sobre a marca numa resposta de IA, ficha do Google sem posse/verificação, perfil duplicado ou pino/endereço errado vão para as **correções urgentes**.
 
 ## 5. Entrega
 
 Siga o modelo de entrega. Inclua:
 
 - Termos por grupo, com a avaliação de onde o site atende.
+- Resumo do Google Search Console do próprio site (consultas, cliques, impressões, posição e relatório de IA generativa), quando houver acesso.
 - Gráficos do Trends com período, país e termos usados.
 - Tabela de título e descrição por marca, com positivos e negativos.
 - Links e termos orgânicos comparados, marcados como `Estimado`.
 - Quadro das respostas de IA: pergunta, ferramenta, data, quem foi citado e erros.
+- Quando houver atendimento local: diagnóstico do Perfil da Empresa no Google e tabela comparativa com os 3 primeiros do mapa nos termos testados (com data e cidade).
 - Forças e fraquezas com evidência para a SWOT.
 - Correções urgentes separadas das ideias para o Plano Tático.
 
@@ -114,5 +141,6 @@ Siga o modelo de entrega. Inclua:
 - Cada número tem fonte, data e marcação de dado.
 - Os achados principais foram conferidos no Google.
 - As perguntas fixas foram testadas, ou está escrito que não foram.
+- Se houver atendimento local, o Perfil da Empresa no Google e os 3 primeiros do mapa foram auditados em busca sem login de gestor (ou a ausência está registrada como lacuna).
 
 **Próximo passo:** `auditoria-midia-paga`, quando o cliente anuncia ou pretende anunciar; senão, `auditoria-social`.
