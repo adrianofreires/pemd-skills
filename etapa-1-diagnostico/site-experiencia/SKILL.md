@@ -82,7 +82,7 @@ O visitante não deve precisar pensar.
 - Mapa do site no rodapé, aberto se o site for pequeno.
 - Busca e acessibilidade no topo, à direita. Sem link de "busca avançada" na página inicial.
 - Redes sociais e perguntas frequentes costumam ficar no rodapé.
-- Política de privacidade e termos onde houver coleta de dados, inclusive formulários simples (por exemplo, web-to-lead do Perfex).
+- Política de privacidade e termos onde houver coleta de dados, inclusive formulários simples.
 - Endereço completo no rodapé, útil sobretudo para negócio local.
 
 *Complemento de fora do PEMD:* loja virtual deve mostrar com destaque o nome empresarial, o CNPJ ou CPF e os endereços físico e eletrônico ([Decreto 7.962/2013, art. 2º](https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm)). Confira também no celular.
