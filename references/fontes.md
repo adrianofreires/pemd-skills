@@ -26,7 +26,8 @@ Pista nunca sustenta um dado. Opinião sustenta só a afirmação "fulano acha q
 
 - **Fatos, números de mercado e normas:** exigem **autoridade** (Oficial, Técnica ou Produtor).
 - **Tendências e projeções:** exigem **especialista com método** e verificação de consenso entre instituições reconhecidas.
-- **Realidade local e rotina do negócio:** vêm da **experiência** direta do cliente e da equipe (registrada como `Informado`), nunca de média nacional.
+- **Realidade local:** primeiro, dado oficial do município ou da região (IBGE Cidades, Novo Caged, DataSUS e órgãos estaduais). Média nacional aplicada ao local é `Estimado`, com a premissa (regra 9).
+- **Rotina do negócio** (sazonalidade, quem compra, por que falta): vem da **experiência** direta do cliente e da equipe, registrada como `Informado`, e serve também para conferir se o dado oficial faz sentido no lugar.
 
 ## 2. Regras
 

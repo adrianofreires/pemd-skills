@@ -101,11 +101,13 @@ Quais palavras trazem tráfego orgânico para cada site? As que trazem para o co
 | Posse e integridade | A ficha está verificada e sob controle do cliente? Há fichas duplicadas, suspensas ou outro negócio antigo ocupando o mesmo endereço no mapa? |
 | Categorias | A categoria principal descreve exatamente o negócio? As categorias secundárias cobrem os serviços prioritários sem exagero? |
 | Consistência (NAP) | Nome, endereço, telefone e horário são idênticos no Perfil, no site e nos principais diretórios? O pino no mapa cai no local certo? |
+| Atributos | Cada atributo marcado (estacionamento, acessibilidade, serviços como emergência ou sedação, formas de atendimento) é verdadeiro? Respostas de IA e buscas repetem o que o perfil diz, então atributo falso vira informação errada sobre a marca. |
 | Conversão e conteúdo | Há link para o site, lista de serviços/produtos, descrição clara, fotos reais e recentes (fachada, interior, equipe ou entrega) e perguntas respondidas? |
 | Avaliações | Quantidade total, nota média, ritmo de novas avaliações nos últimos 3 meses e se a marca responde (inclusive às críticas). |
 | Painel da marca | Quando houver acesso: buscas que acionaram o perfil, visualizações, cliques no site, pedidos de rota e ligações (últimos 3 a 6 meses). |
 
 - **Conformidade:** o nome na ficha deve ser o nome real da marca (encher o nome de palavras-chave viola as diretrizes do Google e pode suspender o perfil). Nunca proponha comprar ou trocar avaliações falsas (viola as diretrizes da plataforma e o Código de Defesa do Consumidor, art. 37).
+- **Avaliações dentro da política:** a [política do Google](https://support.google.com/contributionpolicy/answer/7400114) proíbe avaliações com conflito de interesse (de quem trabalha ou trabalhou na empresa, de concorrentes e de parentes), avaliações pagas ou trocadas por desconto, brinde ou serviço, e pedir avaliação só a quem vai elogiar. Se houver sinal de avaliação de sócio, funcionário ou parente, aponte como risco de remoção. Em profissão regulamentada, mostrar avaliações de clientes fora do Google (no site, em anúncio) pode esbarrar no conselho de classe: confira as Regras conferidas da ficha.
 
 **2. Comparação com os 3 primeiros do mapa:**
 
@@ -129,7 +131,6 @@ Siga o modelo de entrega. Inclua:
 - Gráficos do Trends com período, país e termos usados.
 - Tabela de título e descrição por marca, com positivos e negativos.
 - Links e termos orgânicos comparados, marcados como `Estimado`.
-- Resumo do Google Search Console do próprio site (consultas, cliques, impressões, posição e relatório de IA generativa), quando houver acesso.
 - Quadro das respostas de IA: pergunta, ferramenta, data, quem foi citado e erros.
 - Quando houver atendimento local: diagnóstico do Perfil da Empresa no Google e tabela comparativa com os 3 primeiros do mapa nos termos testados (com data e cidade).
 - Forças e fraquezas com evidência para a SWOT.

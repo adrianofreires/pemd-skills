@@ -9,7 +9,9 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 
 O macroambiente reúne o que a organização não controla e que afeta todo o setor. É a primeira análise do Diagnóstico e alimenta as oportunidades e ameaças da SWOT.
 
-Em análises completas, prefira rodar em **duas sessões** para manter o rigor sem fadiga: Sessão 1 cobre os passos 3.0 a 3.3 (mapa de fontes, lista longa e perguntas de contexto local); Sessão 2 cobre os passos 3.4 a 3.8 (priorização, crenças, cenários, revisão independente e conferência humana).
+Em análises completas, prefira rodar em **duas sessões**: a pesquisa enche a conversa de páginas lidas, e com o contexto muito longo os detalhes do começo se perdem. A Sessão 1 cobre os passos 3.0 a 3.3 (mapa de fontes, lista longa e perguntas de contexto local); a Sessão 2 cobre os passos 3.4 a 3.8 (priorização, crenças, cenários, revisão independente e conferência humana).
+
+**Passagem entre as sessões.** A sessão nova não lembra da anterior. Antes de encerrar a Sessão 1, salve na própria entrega `01-macro-peste`, como `rascunho`: o mapa de fontes, a lista longa com fonte, tipo e data de cada variável, e as respostas de contexto local, com quem respondeu. Na ficha, registre "macro-peste: Sessão 1 concluída em [data]; falta a Sessão 2". A Sessão 2 começa lendo esse rascunho e a ficha, e não refaz a pesquisa: só procura de novo o que tiver data marcada para sair ou o que o rascunho deixou como lacuna.
 
 ## 1. Peça os dados
 

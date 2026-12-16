@@ -65,7 +65,7 @@ Defina o prazo do primeiro contato, quem faz e o que acontece fora do expediente
 
 Para saber como está hoje, peça a exportação dos leads com data e hora de entrada e do primeiro contato e rode:
 
-`python3 scripts/tempo_resposta.py ARQUIVO --listar` e depois com `--entrada`, `--contato` e, se houver, `--ganho` e `--valores-ganho`.
+`python3 scripts/tempo_resposta.py ARQUIVO --listar` e depois com `--entrada`, `--contato` e, se houver, `--ganho` e `--valores-ganho`. Se uma coluna trouxer fuso (como `2026-12-08T14:30:00Z`) e a outra não, confirme o fuso do sistema e informe com `--fuso` (padrão `-03:00`, Brasília).
 
 O livro relata ganho grande ao ligar em até uma hora, e um estudo observacional nos EUA aponta a mesma direção ([Oldroyd e outros, 2011](https://hbr.org/2011/03/the-short-life-of-online-sales-leads), não lido na íntegra). Não prometa percentual: meça o do cliente.
 

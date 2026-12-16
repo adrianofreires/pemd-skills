@@ -28,8 +28,10 @@ Liste as entregas que faltam. Se o usuário quiser seguir assim, marque a SWOT c
 
 **Passada 1 — Extração em dois lotes.** Abra a versão atual de cada entrega (não um resumo antigo) dividindo em dois blocos:
 
-- **Lote A:** `macro-peste`, `capacidades-internas`, `atendimento-relacionamento`, `site-trafego`, `site-experiencia` e `site-seo`.
-- **Lote B:** `auditoria-midia-paga` (se houver), `auditoria-social`, `analise-sentimento` e a seção *Regras conferidas* da `ficha-do-projeto`.
+- **Lote A:** as entregas da Etapa 0 que trazem números ou atributos (`marca-alvo`, `competidores` e o Objeto do PEMD em `portfolio-canais`), `macro-peste`, `capacidades-internas` e `atendimento-relacionamento`.
+- **Lote B:** `site-trafego`, `site-experiencia`, `site-seo`, `auditoria-midia-paga` (se houver), `auditoria-social`, `analise-sentimento` e a seção *Regras conferidas* da `ficha-do-projeto`.
+
+A Etapa 0 entra porque números da `marca-alvo` (agenda, origem dos clientes, faltas) e os atributos de `competidores` costumam ser reusados nas auditorias e na priorização da SWOT.
 
 De cada entrega, extraia numa tabela de trabalho: **números-chave** (com período e marcação de dado), **candidatos a Força, Fraqueza, Oportunidade ou Ameaça** (com evidência), **afirmações legais** e **lacunas abertas**.
 

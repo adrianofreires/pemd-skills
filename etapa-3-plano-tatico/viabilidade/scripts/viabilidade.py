@@ -7,6 +7,8 @@ Serve para um CSV exportado de qualquer planilha: uma linha por mês. Só biblio
   python3 viabilidade.py plano.csv --receita "Receita extra" --gasto "Gasto do plano" \
       --impostos 15 --custo-variavel 40 [--prazo 1] [--taxa 1] [--cenarios -30,0,30]
 
+  --cenarios aceita números negativos logo depois do nome (-30,0,30) ou com = (--cenarios=-30,0,30).
+
 Colunas:
   --receita  venda extra prevista no mês, com impostos, que não aconteceria sem o plano
   --gasto    o que o plano desembolsa no mês (mídia, agência, produção, brindes, equipe extra)
@@ -22,6 +24,7 @@ não entra, e isso muda a taxa de retorno.
 """
 import argparse
 import csv
+import sys
 import io
 import itertools
 
@@ -182,7 +185,12 @@ def main():
     p.add_argument("--prazo", type=int, default=0, help="meses até receber (padrão 0)")
     p.add_argument("--taxa", type=float, default=0.0, help="%% ao mês (padrão 0)")
     p.add_argument("--cenarios", default="-30,0,30", help="variação da receita em %%, separada por vírgula")
-    a = p.parse_args()
+    argv = sys.argv[1:]
+    for i in range(len(argv) - 1):
+        if argv[i] == "--cenarios" and argv[i + 1].startswith("-"):
+            argv[i:i + 2] = ["--cenarios=" + argv[i + 1]]
+            break
+    a = p.parse_args(argv)
 
     colunas, linhas = ler(a.arquivo)
     if a.listar:
