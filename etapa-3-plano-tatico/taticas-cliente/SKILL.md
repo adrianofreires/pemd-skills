@@ -71,7 +71,7 @@ Cada ação também entra na tabela de ações de `plano-tatico`, com objetivo, 
 
 ## 7. Entrega
 
-Siga o modelo de entrega, com o resultado esperado do cliente, as ações por prazo, o calendário de e-mails (se houver) e o que falta para executar.
+Siga o modelo de entrega, com o resultado esperado do cliente, as ações por prazo, o calendário de e-mails (se houver) e o que falta para executar. Entregue como seção do `16-plano-tatico`, sem arquivo separado.
 
 ## 8. Pronto para avançar quando
 

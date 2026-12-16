@@ -97,7 +97,7 @@ Escolha a medida pelo objetivo: alcance no público certo, visitas ao site, cont
 | Público na rede | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Um quadro por rede. Siga o modelo de entrega, com a decisão por rede, a conta de horas, o calendário, as regras de conversa e o plano de crise. Cada ação também entra na tabela de `plano-tatico`.
+Um quadro por rede. Siga o modelo de entrega, com a decisão por rede, a conta de horas, o calendário, as regras de conversa e o plano de crise. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano.
 
 ## 10. Pronto para avançar quando
 

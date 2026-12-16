@@ -99,8 +99,9 @@ Números primeiro, em uma página: resultado extra, pior caixa, prazo de volta e
 
 ## 9. Entrega
 
-Siga o modelo de entrega:
+Siga o modelo de entrega, numa seção do `16-plano-tatico`, sem arquivo separado:
 
+- **A meta financeira fecha?** Se o direcionamento tem objetivo financeiro (faturamento, receita, lucro), mostre a conta: base atual mais a venda extra estimada, no prazo da meta. Se não fecha, diga no resumo, com quanto falta, e proponha um marco realista para o prazo, deixando a meta como horizonte mais longo, para quem decide escolher.
 - O cronograma de desembolso por ação e por mês.
 - As duas estimativas de venda extra e a base sem o plano.
 - A saída do script e os cenários.
@@ -113,5 +114,6 @@ Siga o modelo de entrega:
 - Impostos e custo variável vieram do cliente ou do contador.
 - O pior caixa cabe no caixa disponível, ou há decisão registrada sobre como cobri-lo.
 - Quem aprova viu o cenário pessimista.
+- A meta financeira do direcionamento foi comparada com a conta, ou a falta da meta está escrita.
 
 **Próximo passo:** `acompanhamento`, comparando previsto e realizado a cada leitura para melhorar a próxima previsão.

@@ -38,7 +38,7 @@ Problemas, pontos fortes, comparação com concorrentes ou benchmarks e caminhos
 
 ## Conclusão da etapa
 
-Inclua esta seção apenas na entrega que fecha cada etapa (`04-portfolio-canais`, `10-swot`, `15-kpis` e `27-acompanhamento`), consolidando os principais achados e os rumos possíveis num resumo único.
+Inclua esta seção apenas na entrega que fecha cada etapa (`04-portfolio-canais`, `10-swot`, `15-kpis` e `17-acompanhamento`), consolidando os principais achados e os rumos possíveis num resumo único.
 
 ## Fechamento
 
@@ -54,7 +54,7 @@ Quem usa pode nunca ter ligado uma pasta ou um serviço de nuvem ao Claude. Expl
 
 ### Estrutura e nomes
 
-Use sempre estes nomes. O número é fixo, mesmo que uma entrega seja pulada ou feita fora de ordem. O Setup tem numeração própria (01 a 04); do Diagnóstico em diante a numeração continua de uma etapa para a outra (01 a 27), para que o número de cada entrega não se repita (decisão do dono do projeto). Projeto que já usa outra numeração mantém os nomes que tem: a ficha aponta para o arquivo que vale. A pasta do cliente usa minúsculas, sem acentos, com hífens.
+Use sempre estes nomes. O número é fixo, mesmo que uma entrega seja pulada ou feita fora de ordem. O Setup tem numeração própria (01 a 04); do Diagnóstico em diante a numeração continua de uma etapa para a outra (01 a 17), para que o número de cada entrega não se repita (decisão do dono do projeto). Projeto que já usa outra numeração mantém os nomes que tem: a ficha aponta para o arquivo que vale. A pasta do cliente usa minúsculas, sem acentos, com hífens.
 
 **Pasta do cliente primeiro.** Antes de criar qualquer documento, confirme o nome do cliente e encontre ou crie `PEMD/nome-do-cliente`. A ficha, as pastas das etapas e `dados/` ficam sempre dentro dela, nunca direto em `PEMD`. Anote o caminho na ficha. Se a pessoa já guarda tudo do cliente numa pasta própria e quer o PEMD dentro dela (`nome-do-cliente/PEMD`), use essa: ali, a pasta `PEMD` faz o papel da pasta do cliente. Se encontrar entregas soltas numa pasta `PEMD` que serve a vários clientes, avise e pergunte se pode movê-las para a pasta do cliente.
 
@@ -85,20 +85,12 @@ PEMD/
     │   ├── 14-fatores-criticos
     │   └── 15-kpis
     ├── 3-plano-tatico/
-    │   ├── 16-plano-tatico
-    │   ├── 17-taticas-cliente
-    │   ├── 18-taticas-prospects
-    │   ├── 19-taticas-revendedores
-    │   ├── 20-taticas-imprensa-influenciadores
-    │   ├── 21-taticas-colaboradores
-    │   ├── 22-taticas-talentos
-    │   ├── 23-taticas-site
-    │   ├── 24-taticas-redes-sociais
-    │   ├── 25-taticas-midia-paga
-    │   ├── 26-viabilidade
-    │   └── 27-acompanhamento
+    │   ├── 16-plano-tatico   (com as táticas e a viabilidade, cada uma numa seção)
+    │   └── 17-acompanhamento
     └── dados/          (exportações e planilhas recebidas)
 ```
+
+Na Etapa 3, as skills `taticas-*` e `viabilidade` não criam arquivo próprio: cada uma escreve sua seção no `16-plano-tatico` (decisão do dono do projeto). Na ficha, a linha de cada skill aponta para a seção.
 
 No computador, as entregas e a ficha são arquivos `.md`. No Google Drive, são Documentos Google.
 
@@ -137,10 +129,11 @@ Entregue a ficha e cada entrega como arquivos para baixar. Se não puder criar a
 
 ### Conferência da entrega
 
-Antes de entregar, releia o texto e confira (*complemento de fora do PEMD*):
+Ao fim de cada skill, antes de dizer que acabou, releia o que ela escreveu e confira (*complemento de fora do PEMD*). Vale também quando a skill só acrescentou uma seção a um documento que continua aberto, como as táticas no `16-plano-tatico`: a conferência não espera o documento fechar.
 
 - **Afirmações legais:** procure toda frase com "vedado", "proibido", "permitido", "obrigatório", "exige", ou com nome de lei, resolução, conselho ou artigo. Cada uma precisa bater com a seção Regras conferidas da ficha: mesma norma, mesmo artigo, mesma situação. O que está como "pergunta ao órgão" se escreve assim, nunca como proibição certa. O que não está na tabela, confira no texto oficial e registre (regra 20 de [regras das skills](regras-das-skills.md)) ou marque como não conferido.
 - **Números de outras entregas:** use o valor que vale hoje. Se a `10-swot` tiver a tabela Divergências entre entregas, vale o número adotado ali; senão, o da entrega mais recente que corrigiu a anterior. Leve junto o período, a fonte e a ressalva. Se dois valores do mesmo dado aparecerem na entrega, explique a diferença ou fique com um.
+- **Decisão ou dado novo que muda um número:** procure o valor antigo no documento inteiro (texto, tabelas, cenários e saídas de script) e na ficha. Troque cada ocorrência, refaça as contas que dependiam dele e diga no texto qual cenário vale. Entregas anteriores que ficaram desatualizadas entram na ficha como correção pendente, com o valor novo e a fonte.
 - **Citação de outras entregas:** cite pelo nome completo do arquivo (`01-marca-alvo`, `07-auditoria-midia-paga`), principalmente de 01 a 04, que existem no Setup e no Diagnóstico. Em tabelas, o número sozinho basta de 05 em diante.
 
 ### Conferência da ficha
