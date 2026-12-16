@@ -5,11 +5,13 @@ Serve para a exportação CSV de qualquer CRM ou planilha. Só biblioteca padrã
 
   python3 tempo_resposta.py leads.csv --listar
   python3 tempo_resposta.py leads.csv --entrada "Criado em" --contato "Primeiro contato" \
-      [--ganho "Status" --valores-ganho "Cliente,Ganho"]
+      [--ganho "Status" --valores-ganho "Cliente,Ganho"] [--fuso -03:00]
 
 Aceita datas com hora: 2026-12-08 14:30, 08/12/2026 14:30, 08/12/26 14:30 ou
 ISO-8601 com fuso e milissegundos (ex.: 2026-12-08T14:30:00.000Z ou -03:00).
 O tempo é corrido (conta noites e fins de semana).
+--fuso: fuso das datas que vêm sem fuso (padrão -03:00, Brasília). Só é usado
+quando uma das duas datas da linha traz fuso e a outra não.
 """
 import argparse
 import csv
@@ -17,7 +19,7 @@ import io
 import itertools
 import re
 import statistics
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 FORMATOS = (
     "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
@@ -90,6 +92,18 @@ def br(x):
     return f"{x:.1f}".replace(".", ",")
 
 
+def ler_fuso(texto):
+    """Converte -03:00, -0300 ou -3 num fuso fixo."""
+    m = re.fullmatch(r"\s*([+-])(\d{1,2})(?::?(\d{2}))?\s*", texto or "")
+    if not m:
+        raise SystemExit(f"Fuso inválido: {texto!r}. Use, por exemplo, -03:00.")
+    horas, minutos = int(m.group(2)), int(m.group(3) or 0)
+    if horas > 14 or minutos > 59:
+        raise SystemExit(f"Fuso inválido: {texto!r}.")
+    sinal = -1 if m.group(1) == "-" else 1
+    return timezone(sinal * timedelta(hours=horas, minutes=minutos))
+
+
 def main():
     parser = argparse.ArgumentParser(description="Tempo até o primeiro contato")
     parser.add_argument("arquivo")
@@ -98,7 +112,9 @@ def main():
     parser.add_argument("--contato")
     parser.add_argument("--ganho")
     parser.add_argument("--valores-ganho")
+    parser.add_argument("--fuso", default="-03:00", help="fuso das datas sem fuso, como -03:00 (padrão)")
     args = parser.parse_args()
+    fuso = ler_fuso(args.fuso)
 
     colunas, linhas = ler(args.arquivo)
     if args.listar:
@@ -130,8 +146,10 @@ def main():
                 invalidas += 1
                 continue
             if (entrada.tzinfo is None) != (contato.tzinfo is None):
-                entrada = entrada.replace(tzinfo=None)
-                contato = contato.replace(tzinfo=None)
+                if entrada.tzinfo is None:
+                    entrada = entrada.replace(tzinfo=fuso)
+                else:
+                    contato = contato.replace(tzinfo=fuso)
                 fuso_misto += 1
             if contato < entrada:
                 invalidas += 1
@@ -160,7 +178,8 @@ def main():
     if invalidas:
         print(f"Aviso: {invalidas} linha(s) fora por data de contato inválida ou anterior à entrada.")
     if fuso_misto:
-        print(f"Aviso: {fuso_misto} linha(s) tinham fuso horário só em uma das datas; comparei sem converter fuso.")
+        print(f"Aviso: {fuso_misto} linha(s) tinham fuso horário só em uma das datas; considerei a data sem fuso"
+              f" no fuso {args.fuso} (mude com --fuso se o sistema usar outro).")
     print("Use a data do PRIMEIRO contato, não a do último.")
     if args.ganho:
         print("Vender mais nas faixas rápidas não prova que a rapidez causou a venda: leads melhores podem ser atendidos antes.")
