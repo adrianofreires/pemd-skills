@@ -1,6 +1,6 @@
 ---
 name: plano-tatico
-description: Etapa 3 do PEMD, ponto de partida do plano tático. Use quando o usuário quiser começar o plano tático ou o plano de ações, escolher canais para cada público, decidir quais canais manter, testar, investir ou descartar, montar a Matriz de Canal x Público, delimitar o foco de produtos, públicos e canais, revisar táticas antes de executar ou preparar a versão resumida do plano.
+description: Etapa 3 do PEMD, ponto de partida do plano tático. Use quando o usuário quiser começar o plano tático ou o plano de ações, escolher canais para cada público, decidir quais canais manter, testar, investir ou descartar, montar a Matriz de Canal x Público, delimitar o foco de produtos, públicos e canais, priorizar ou cortar ações quando a verba ou as horas não fecham, revisar táticas antes de executar ou preparar a versão resumida do plano.
 ---
 
 # Plano tático: ponto de partida (Etapa 3)
@@ -8,6 +8,8 @@ description: Etapa 3 do PEMD, ponto de partida do plano tático. Use quando o us
 Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
 
 O plano tático é o desdobramento do diagnóstico e do direcionamento. Não existe lista pronta de táticas: serve o que leva **este** cliente de onde está até onde quer chegar, com a rota mais rápida, barata e eficiente que a organização consegue executar.
+
+**Como este documento evolui:** `01-plano-tatico` abre a Etapa 3 como `rascunho` (com foco, matriz, ações iniciais, UTM e promessas), vai recebendo as ações das skills `taticas-*` aplicáveis no mesmo arquivo e **só vira versão fechada depois de `viabilidade`**, quando verba, caixa e horas foram conferidos e os cortes necessários foram aplicados.
 
 ## 1. Peça os dados
 
@@ -73,10 +75,27 @@ Os nomes acima são exemplo; use os públicos e canais do cliente. Se a venda pa
 
 Organizando por canal, faça um quadro para cada um, com os públicos nas linhas e os três prazos nas colunas.
 
-## 6. Escreva cada ação
+## 6. Escreva e priorize cada ação
 
-| Ação | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Responsável | Prazo | Custo e horas |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ação | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Prioridade (Impacto / Esforço-Caixa / Dependência) | Responsável | Prazo | Custo e horas |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+Para a coluna **Prioridade** (*complemento de fora do PEMD*), classifique cada ação de forma simples:
+
+- **Impacto esperado no objetivo:** `Alto`, `Médio` ou `Baixo` (baseado na evidência do diagnóstico; sem dado, marque `Estimado`).
+- **Esforço / Caixa:** `Baixo`, `Médio` ou `Alto` (dinheiro + horas da equipe até gerar efeito).
+- **Dependência:** `Pré-requisito` (outras ações ou a lei dependem dela, como medição, conserto de formulário ou adequação legal), `Depende de [ação]` ou `Independente`.
+
+### Régua de corte (quando horas, verba ou caixa não fecham)
+
+*Complemento de fora do PEMD.* Aplique sempre que a soma das ações passar da capacidade da equipe ou quando `viabilidade` mostrar falta de caixa ou retorno negativo:
+
+1. **Não corte primeiro os pré-requisitos:** medição, correções que impedem conversão e obrigações legais ficam de pé.
+2. **Corte ou adie primeiro** ações `Independentes` de impacto `Baixo` com esforço/caixa `Alto` ou `Médio`.
+3. **Depois, adie para 6–12 meses** ações de impacto `Alto` com esforço/caixa `Alto`, priorizando primeiro as de impacto `Alto` com esforço/caixa `Baixo` para gerar caixa e aprendizado.
+4. **Corte canais ou frentes inteiras antes de pulverizar verba ou cortar qualidade:** melhor executar bem 2 canais do que fazer mal 5.
+5. **Garanta cobertura mínima dos objetivos:** se, após os cortes, algum objetivo aprovado ficar sem ação capaz de sustentá-lo, leve à direção para escolher entre aumentar verba/equipe ou reduzir a meta em `objetivos`.
+6. **Registre cada corte ou adiamento** na seção "O que ficou de fora" e nas *Decisões* da ficha, com motivo e quem aprovou.
 
 Para comunicar, resuma **um quadro por público**:
 
@@ -89,11 +108,11 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 
 1. **Segmentado:** diz para qual público e qual oferta.
 2. **Boa experiência para o cliente:**
-   - Tom de voz coerente entre site, redes, e-mail e respostas.
-   - Visual pensado para o cliente.
-   - Informação organizada do jeito que ele procura e usa.
-   - Rápido e utilizável em qualquer aparelho. *Complemento de fora do PEMD:* acessibilidade é obrigação legal nos sites de empresas e do governo ([Lei 13.146/2015, art. 63](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm)); veja `site-experiencia`.
-   - Alinhado com o que acontece fora da internet. Integração de todos os canais só onde fizer sentido e a organização conseguir entregar.
+  - Tom de voz coerente entre site, redes, e-mail e respostas.
+  - Visual pensado para o cliente.
+  - Informação organizada do jeito que ele procura e usa.
+  - Rápido e utilizável em qualquer aparelho. *Complemento de fora do PEMD:* acessibilidade é obrigação legal nos sites de empresas e do governo ([Lei 13.146/2015, art. 63](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm)); veja `site-experiencia`.
+  - Alinhado com o que acontece fora da internet. Integração de todos os canais só onde fizer sentido e a organização conseguir entregar.
 3. **Diferente dos concorrentes:** por que o público escolheria esta organização? A diferença precisa ser percebida e valorizada por ele, não só pela empresa.
 4. **Simples:** quem executa, aprova ou fornece entende o que se espera.
 
@@ -141,17 +160,27 @@ Não use números de usuários de redes sociais de memória ou do livro: eles mu
 
 Siga o modelo de entrega, com:
 
-- O foco escolhido e o que ficou de fora.
+- O foco escolhido e o que ficou de fora (incluindo cortes e adiamentos).
 - A avaliação do portfólio e a Matriz de Canal x Público.
-- As ações, organizadas por público ou por canal.
+- As ações priorizadas, organizadas por público ou por canal.
 - O padrão de UTM e o registro de promessas.
-- Uma **versão resumida** para comunicar o plano, com até 10 páginas ou 20 slides, que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores.
+- A **versão resumida** para comunicar o plano (até 10 páginas ou 20 slides), que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores — **consolidada após o fechamento das `taticas-*` escolhidas e da `viabilidade`**, para uso em `acompanhamento`.
+
+**Situação na ficha:** salve `01-plano-tatico` como `rascunho` ao abrir a Etapa 3. As skills `taticas-*` acrescentam suas ações neste mesmo documento (sem criar versões paralelas). Só mude a situação para `concluída` (e depois `validada`) após a passagem por `viabilidade` e a aplicação da régua de corte, se necessária.
 
 ## 11. Pronto para avançar quando
 
-- Todo objetivo tem ao menos uma ação, e toda ação tem objetivo e responsável.
-- A matriz cabe na equipe e na verba.
+**Para começar as táticas por público e canal:**
+
+- Foco, portfólio de canais e Matriz de Canal x Público estão definidos.
+- Padrão de UTM e registro de promessas estão abertos.
+- Quem conduz confirmou quais skills `taticas-*` se aplicam ao cliente.
+
+**Para fechar `01-plano-tatico` (após `taticas-*` e `viabilidade`):**
+
+- Todo objetivo tem ao menos uma ação, e toda ação tem objetivo, prioridade, responsável, prazo, custo e horas.
+- A soma cabe na equipe, na verba e no caixa (com eventuais cortes pela régua da seção 6 registrados).
 - Há como medir o que será lançado, ou a lacuna está escrita.
-- Quem decide aprovou.
+- A versão resumida está consolidada e quem decide aprovou.
 
 **Próximo passo:** as táticas por público, começando por `taticas-cliente`.
