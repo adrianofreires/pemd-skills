@@ -68,7 +68,7 @@ A equipe sabe explicar a campanha? Melhorou a qualidade do atendimento e o cumpr
 | Canal | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Siga o modelo de entrega. Cada ação também entra na tabela de `plano-tatico`.
+Siga o modelo de entrega. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano.
 
 ## 8. Pronto para avançar quando
 

@@ -88,7 +88,7 @@ Trate o SEO como parte do site, com especialista se a busca pesar no negócio.
 | Público no site | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Siga o modelo de entrega, com correções urgentes, rascunho de estrutura, ações, medidas e responsáveis. Cada ação também entra na tabela de `plano-tatico`. Compare com concorrentes e benchmark e marque quando rever.
+Siga o modelo de entrega, com correções urgentes, rascunho de estrutura, ações, medidas e responsáveis. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano. Compare com concorrentes e benchmark e marque quando rever.
 
 ## 10. Pronto para avançar quando
 

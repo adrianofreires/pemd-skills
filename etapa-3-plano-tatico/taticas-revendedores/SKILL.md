@@ -162,7 +162,7 @@ Para saber se uma ação causou o resultado, faça em parte das regiões ou dos 
 | Incentivos e verba cooperada | | | |
 | Leads e venda direta | | | |
 
-Siga o modelo de entrega, com o mapa da rede, a classificação dos parceiros, os objetivos e indicadores, as ações por prazo e as pendências legais (contratos, promoções, dados pessoais, preço). Cada ação também entra na tabela de `plano-tatico`, e o custo vai para `viabilidade`.
+Siga o modelo de entrega, com o mapa da rede, a classificação dos parceiros, os objetivos e indicadores, as ações por prazo e as pendências legais (contratos, promoções, dados pessoais, preço). Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano; o custo vai para `viabilidade`.
 
 ## 12. Pronto para avançar quando
 
