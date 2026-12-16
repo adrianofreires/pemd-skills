@@ -9,7 +9,7 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 
 O plano tático é o desdobramento do diagnóstico e do direcionamento. Não existe lista pronta de táticas: serve o que leva **este** cliente de onde está até onde quer chegar, com a rota mais rápida, barata e eficiente que a organização consegue executar.
 
-**Como este documento evolui:** `01-plano-tatico` abre a Etapa 3 como `rascunho` (com foco, matriz, ações iniciais, UTM e promessas), vai recebendo as ações das skills `taticas-*` aplicáveis no mesmo arquivo e **só vira versão fechada depois de `viabilidade`**, quando verba, caixa e horas foram conferidos e os cortes necessários foram aplicados.
+**Como este documento evolui:** `16-plano-tatico` abre a Etapa 3 como `rascunho` (com foco, matriz, ações iniciais, UTM e promessas), vai recebendo as ações das skills `taticas-*` aplicáveis no mesmo arquivo e **só vira versão fechada depois de `viabilidade`**, quando verba, caixa e horas foram conferidos e os cortes necessários foram aplicados.
 
 ## 1. Peça os dados
 
@@ -166,7 +166,7 @@ Siga o modelo de entrega, com:
 - O padrão de UTM e o registro de promessas.
 - A **versão resumida** para comunicar o plano (até 10 páginas ou 20 slides), que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores — **consolidada após o fechamento das `taticas-*` escolhidas e da `viabilidade`**, para uso em `acompanhamento`.
 
-**Situação na ficha:** salve `01-plano-tatico` como `rascunho` ao abrir a Etapa 3. As skills `taticas-*` acrescentam suas ações neste mesmo documento (sem criar versões paralelas). Só mude a situação para `concluída` (e depois `validada`) após a passagem por `viabilidade` e a aplicação da régua de corte, se necessária.
+**Situação na ficha:** salve `16-plano-tatico` como `rascunho` ao abrir a Etapa 3. As skills `taticas-*` acrescentam suas ações neste mesmo documento (sem criar versões paralelas). Só mude a situação para `concluída` (e depois `validada`) após a passagem por `viabilidade` e a aplicação da régua de corte, se necessária.
 
 ## 11. Pronto para avançar quando
 
@@ -176,7 +176,7 @@ Siga o modelo de entrega, com:
 - Padrão de UTM e registro de promessas estão abertos.
 - Quem conduz confirmou quais skills `taticas-*` se aplicam ao cliente.
 
-**Para fechar `01-plano-tatico` (após `taticas-*` e `viabilidade`):**
+**Para fechar `16-plano-tatico` (após `taticas-*` e `viabilidade`):**
 
 - Todo objetivo tem ao menos uma ação, e toda ação tem objetivo, prioridade, responsável, prazo, custo e horas.
 - A soma cabe na equipe, na verba e no caixa (com eventuais cortes pela régua da seção 6 registrados).
