@@ -15,7 +15,7 @@ O plano só vale se for adotado, acompanhado e revisto quando a realidade mudar.
 | --- | --- | --- |
 | Entregas do PEMD e a ficha do projeto | Base do resumo | Sim |
 | Indicadores e fichas de `kpis` | O que acompanhar | Sim |
-| Ações com responsável, prazo e custo | O que cobrar | Sim |
+| Plano de ação em 5W2H da versão resumida de `plano-tatico` (ou as ações com responsável, prazo e custo) | O que cobrar | Sim |
 | Resultado de `viabilidade` | Comparar previsto e realizado | Recomendado |
 | Quem decide, quem executa e quem precisa saber | Adaptar a conversa | Sim |
 
@@ -50,6 +50,8 @@ Use a versão resumida de `plano-tatico` e não leve dados pessoais para a apres
 | Semanal | Ações atrasadas e problemas | O que destravar |
 | Mensal | Indicadores-chave contra a meta; venda extra e gasto previstos contra realizados | Manter, ajustar ou parar táticas |
 | Trimestral | Premissas, SWOT, concorrentes | O que do plano precisa ser refeito |
+
+**Pauta da semana** (*complemento de fora do PEMD*): use o plano de ação em 5W2H como lista de cobrança, com mais duas colunas, Situação (`a fazer`, `em andamento`, `feita`, `atrasada`) e Última atualização. Cada responsável atualiza a própria linha. Ação atrasada duas semanas seguidas vai para a conversa mensal com uma pergunta: destravar, adiar ou cortar, pela régua de corte de `plano-tatico`.
 
 Venda incremental, linha de base e aumento da promoção seguem o [dicionário de métricas](../../references/metricas.md), seção 4. Em serviço, a leitura mensal inclui faltas, espera e falhas mais frequentes ([serviços](../../references/servicos.md), seção 12). Cada relatório diz **o que mudou, por que provavelmente mudou e o que será feito**. Número que não leva a decisão sai.
 

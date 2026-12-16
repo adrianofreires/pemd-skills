@@ -102,7 +102,7 @@ Escreva a identificação no acordo e acompanhe as publicações: a marca també
 | Canal | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Siga o modelo de entrega, com a lista de relacionamento (dados pessoais ficam fora de repositórios), o plano da sala de imprensa, ações, medidas e pendências. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano.
+Siga o modelo de entrega, com a lista de relacionamento (dados pessoais ficam fora de repositórios), o plano da sala de imprensa, ações, medidas e pendências. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano (`plano-tatico`, seção 6), com os passos de cada uma na coluna Como.
 
 ## 11. Pronto para avançar quando
 

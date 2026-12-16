@@ -65,7 +65,7 @@ Candidatos que cumprem os requisitos por origem, inscrições concluídas, tempo
 | Canal | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Siga o modelo de entrega. Currículos e dados de candidatos ficam fora de repositórios. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano.
+Siga o modelo de entrega. Currículos e dados de candidatos ficam fora de repositórios. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano (`plano-tatico`, seção 6), com os passos de cada uma na coluna Como.
 
 ## 9. Pronto para avançar quando
 

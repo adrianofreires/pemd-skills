@@ -77,8 +77,10 @@ Organizando por canal, faça um quadro para cada um, com os públicos nas linhas
 
 ## 6. Escreva e priorize cada ação
 
-| Ação | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Prioridade (Impacto / Esforço-Caixa / Dependência) | Responsável | Prazo | Custo e horas |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ação | Como (passos) | Público | Canal | Objetivo e indicador | Por quê (achado do diagnóstico) | Prioridade (Impacto / Esforço-Caixa / Dependência) | Responsável | Prazo | Custo e horas |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+Na coluna **Como**, escreva em poucas linhas os passos que quem executa vai seguir, começando por verbo (por exemplo: "abrir as configurações de lembrete no sistema de agenda; escrever a mensagem; testar com alguém da equipe; ligar para todos os pacientes"). Se não der para escrever os passos, a ação ainda é ideia: volte a ela antes de priorizar.
 
 Para a coluna **Prioridade** (*complemento de fora do PEMD*), classifique cada ação de forma simples:
 
@@ -165,6 +167,8 @@ Siga o modelo de entrega, com:
 - As ações priorizadas, organizadas por público ou por canal.
 - O padrão de UTM e o registro de promessas.
 - A **versão resumida** para comunicar o plano (até 10 páginas ou 20 slides), que sirva à direção (que aprova), à equipe e às outras áreas, e aos fornecedores — **consolidada após o fechamento das `taticas-*` escolhidas e da `viabilidade`**, para uso em `acompanhamento`.
+  - Inclua o **plano de ação em 5W2H** (*complemento de fora do PEMD*): uma ação por linha, agrupadas por objetivo e em ordem de prazo, com as colunas O quê (ação), Por quê (objetivo, indicador e achado), Onde (público e canal), Quando (prazo), Quem (responsável), Como (passos) e Quanto custa (custo e horas). Tudo sai da tabela de ações; nada novo entra só na apresentação.
+  - Entregue a versão resumida como apresentação, no formato de slides disponível (no Claude, o tipo de artefato de slides, que exporta para PowerPoint e PDF). Se a pessoa pedir um arquivo, faça em `.pptx` ou PDF. O `16-plano-tatico` continua sendo a versão completa.
 
 **Situação na ficha:** salve `16-plano-tatico` como `rascunho` ao abrir a Etapa 3. As skills `taticas-*` acrescentam suas ações neste mesmo documento (sem criar versões paralelas). Só mude a situação para `concluída` (e depois `validada`) após a passagem por `viabilidade` e a aplicação da régua de corte, se necessária.
 
@@ -178,7 +182,7 @@ Siga o modelo de entrega, com:
 
 **Para fechar `16-plano-tatico` (após `taticas-*` e `viabilidade`):**
 
-- Todo objetivo tem ao menos uma ação, e toda ação tem objetivo, prioridade, responsável, prazo, custo e horas.
+- Todo objetivo tem ao menos uma ação, e toda ação tem os passos (Como), objetivo, prioridade, responsável, prazo, custo e horas.
 - A soma cabe na equipe, na verba e no caixa (com eventuais cortes pela régua da seção 6 registrados).
 - Há como medir o que será lançado, ou a lacuna está escrita.
 - A versão resumida está consolidada e quem decide aprovou.
