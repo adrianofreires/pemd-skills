@@ -1,13 +1,13 @@
 ---
 name: site-experiencia
-description: Etapa 1 do PEMD, auditoria da experiência do cliente no site. Use quando o usuário quiser analisar um site ou landing page do ponto de vista do visitante, avaliar arquitetura da informação, menus, rodapé, chamadas para ação, usabilidade, carrossel, acessibilidade, velocidade ou Core Web Vitals, ou comparar sites de concorrentes.
+description: Etapa 1 do PEMD, auditoria da experiência do cliente no site. Use quando o usuário quiser analisar um site ou landing page do ponto de vista do visitante, avaliar arquitetura da informação, menus, rodapé, chamadas para ação, usabilidade, fricção de conversão (CRO) no celular, carrossel, acessibilidade, velocidade ou Core Web Vitals, ou comparar sites de concorrentes.
 ---
 
 # Experiência do cliente no site (Etapa 1)
 
 Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-de-entrega.md`.
 
-Segunda auditoria do site, em três partes: arquitetura da informação, usabilidade e acessibilidade. Visão de gestor e estrategista, não de especialista técnico: aponte o que importa e deixe o detalhe técnico para especialistas.
+Segunda auditoria do site, em três partes: arquitetura da informação, usabilidade (incluindo fricção de conversão no celular) e acessibilidade. Visão de gestor e estrategista, não de especialista técnico: aponte o que importa e deixe o detalhe técnico para especialistas.
 
 Pergunta que guia tudo: como esta seção, este botão, este clique ou esta imagem afeta a experiência de cada público?
 
@@ -21,7 +21,7 @@ Pergunta que guia tudo: como esta seção, este botão, este clique ou esta imag
 | Mensagens principais e tom de voz da marca | Conferir a linha editorial | Recomendado |
 | Capturas de tela no computador e no celular | Julgar o que se vê | Sim, quando você não puder ver a página |
 | Entrega de tráfego | Priorizar as páginas | Recomendado |
-| Páginas-chave (produto, cadastro, checkout) | Testar uso, velocidade e código | Sim |
+| Páginas-chave (produto, cadastro, checkout) | Testar uso, conversão, velocidade e código | Sim |
 | Algumas pessoas do público dispostas a testar | Ver se acham o que procuram | Recomendado |
 | Cliques por posição do carrossel, se houver | Decidir se ele fica | Opcional |
 
@@ -82,14 +82,16 @@ O visitante não deve precisar pensar.
 - Mapa do site no rodapé, aberto se o site for pequeno.
 - Busca e acessibilidade no topo, à direita. Sem link de "busca avançada" na página inicial.
 - Redes sociais e perguntas frequentes costumam ficar no rodapé.
-- Política de privacidade e termos onde houver coleta de dados, inclusive formulários simples (por exemplo, web-to-lead do Perfex).
+- Política de privacidade e termos onde houver coleta de dados, inclusive formulários simples (como formulários web-to-lead integrados ao CRM).
 - Endereço completo no rodapé, útil sobretudo para negócio local.
 
 *Complemento de fora do PEMD:* loja virtual deve mostrar com destaque o nome empresarial, o CNPJ ou CPF e os endereços físico e eletrônico ([Decreto 7.962/2013, art. 2º](https://www.planalto.gov.br/CCivil_03/_Ato2011-2014/2013/Decreto/D7962.htm)). Confira também no celular.
 
-## 4. Usabilidade
+## 4. Usabilidade e conversão
 
-O visitante precisa navegar, clicar no lugar certo e concluir sem frustração. Percorra topo, rodapé e miolo.
+O visitante precisa navegar, clicar no lugar certo e concluir sem frustração. Percorra topo, rodapé, miolo e o caminho de conversão no celular.
+
+### 4.1 Topo, rodapé e miolo
 
 **Topo**
 
@@ -111,6 +113,20 @@ Espera-se: privacidade e termos, contatos (endereço, telefone, e-mail), redes s
 - Cada bloco deve dizer do que trata e por que clicar.
 - O espaço nobre é do que interessa ao público externo. Lista de releases só o merece com muito conteúdo original e equipe para mantê-lo.
 - A página se adapta a telas diferentes?
+
+### 4.2 Fricção de conversão no celular (CRO)
+
+*Complemento de fora do PEMD.* Aplique nas páginas que vendem ou captam contatos (home, produto/serviço, landing page, formulário e checkout), sempre olhando no celular primeiro:
+
+| Ponto | O que conferir |
+| --- | --- |
+| Primeira dobra no celular | Oferta principal e botão de ação (CTA) aparecem logo ao abrir, sem pop-up, banner de cookie ou botão flutuante cobrindo a ação? |
+| Passos e campos | Quantos passos e campos obrigatórios existem até concluir o pedido ou o contato? Há campos desnecessários, cadastro forçado antes da hora ou teclado inadequado (por exemplo, texto em campo de telefone)? |
+| Preço, frete e prazo | Preço total, taxas, frete, formas de pagamento e prazo ficam claros antes do fim do processo, sem surpresas no último passo ([CDC](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), art. 6º, III)? |
+| Prova social e redução de risco | Há provas reais e autorizadas (depoimentos, avaliações, credenciais, garantias ou resposta às principais dúvidas) próximas do botão de ação? |
+| Continuidade | A página confirma a mesma promessa do anúncio, busca ou e-mail que trouxe a pessoa (cruze com `auditoria-midia-paga` e `site-seo`)? |
+
+Sem teste com usuários ou dado de abandono no funil, trate o impacto estimado de cada atrito como hipótese (`Estimado`), para priorizar e testar em `taticas-site`.
 
 ## 5. Acessibilidade e desempenho
 
@@ -134,8 +150,8 @@ Teste a página inicial e as páginas-chave, com as mesmas configurações para 
 
 - Leia a nota geral (A a F) e as recomendações de maior impacto primeiro.
 - Métricas atuais do Google ([Core Web Vitals](https://web.dev/articles/vitals)): **LCP** até 2,5 s, **INP** até 200 ms e **CLS** até 0,1, em 75% das visitas reais, celular e computador separados.
-- GTmetrix é teste de laboratório: mostra **TBT**, que aproxima o INP, e usa limites próprios. Não apresente laboratório como experiência real; quando houver dados de usuários reais (PageSpeed Insights), use-os.
-- *Complemento de fora do PEMD:* a nota de laboratório muda de uma medição para outra, mesmo sem mudança no site. Meça cada página de 3 a 5 vezes, nas mesmas condições, e use a mediana ([Lighthouse](https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md)). Não ordene marcas por diferença de poucos pontos e diga qual métrica sustenta cada comparação (nota de desempenho, LCP ou outra).
+- **Priorize dados de visitas reais (CrUX / PageSpeed Insights)** sempre que estiverem disponíveis. GTmetrix e Lighthouse são testes de laboratório: mostram **TBT**, que aproxima o INP, e usam limites próprios. Não apresente laboratório como experiência real.
+- *Complemento de fora do PEMD:* a nota de laboratório muda de uma medição para outra, mesmo sem mudança no site ([Lighthouse](https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md)). Quando depender de laboratório, faça **de 3 a 5 medições e use a mediana na página inicial e nas páginas-chave da própria marca** (e nos concorrentes apenas quando uma diferença pequena for mudar alguma decisão); para o restante da comparação competitiva, uma leitura nas mesmas condições basta, anotando que é teste único de laboratório. Não ordene marcas por diferença de poucos pontos e diga qual métrica sustenta cada comparação (nota de desempenho, LCP ou outra).
 - Causas comuns: muita animação, mídia sem compressão, muitas chamadas ao servidor e ao banco.
 - Vídeo e áudio precisam de transcrição.
 
@@ -184,16 +200,17 @@ Use o modelo de entrega, com:
 
 - Árvores dos sites lado a lado.
 - Achados por parte da página, com capturas datadas.
+- Quadro de fricção de conversão no celular (4.2), quando houver venda ou captação de contatos.
 - Resultado do teste de tarefas, se feito.
-- Tabela de desempenho e código por marca, com a lista de correções para a equipe técnica.
+- Tabela de desempenho, código e acessibilidade (verificador automático e roteiro manual, indicando o que não foi testado) por marca, com a lista de correções para a equipe técnica.
 - Forças e fraquezas com evidência (vão para a SWOT).
 - Correções urgentes (link quebrado, botão encoberto, evento vencido em destaque, exigência legal) separadas das ideias para o plano tático.
 
 ## 8. Pronto para avançar quando
 
 - Marca, concorrentes e benchmark foram vistos com os mesmos itens.
-- Cada tarefa importante tem o caminho descrito.
-- Desempenho e código foram testados nas mesmas páginas para todas as marcas.
+- Cada tarefa importante tem o caminho descrito e a fricção de conversão no celular foi conferida nas páginas-chave (quando aplicável).
+- Desempenho e código foram testados nas mesmas páginas para todas as marcas, priorizando dados reais quando existirem.
 - O verificador e o roteiro manual foram aplicados, e está escrito o que não foi testado.
 
 **Próximo passo:** `site-seo`. As melhorias entram depois em `taticas-site`.
