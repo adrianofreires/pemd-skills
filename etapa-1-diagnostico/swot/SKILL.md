@@ -20,7 +20,34 @@ A SWOT organiza e prioriza o que o diagnóstico encontrou. **Não é o começo d
 
 Liste as entregas que faltam. Se o usuário quiser seguir assim, marque a SWOT como rascunho.
 
-## 2. Monte a lista longa
+## 2. Confira a coerência e monte a lista longa
+
+### 2.1 Coerência entre as entregas (em duas passadas)
+
+*Complemento de fora do PEMD.* Ler 9 ou 10 relatórios inteiros de uma vez aumenta o risco de deixar contradições passarem. Faça a conferência em duas passadas antes de montar a SWOT (em projetos enxutos com poucas entregas, um único lote basta):
+
+**Passada 1 — Extração em dois lotes.** Abra a versão atual de cada entrega (não um resumo antigo) dividindo em dois blocos:
+
+- **Lote A:** `macro-peste`, `capacidades-internas`, `atendimento-relacionamento`, `site-trafego`, `site-experiencia` e `site-seo`.
+- **Lote B:** `auditoria-midia-paga` (se houver), `auditoria-social`, `analise-sentimento` e a seção *Regras conferidas* da `ficha-do-projeto`.
+
+De cada entrega, extraia numa tabela de trabalho: **números-chave** (com período e marcação de dado), **candidatos a Força, Fraqueza, Oportunidade ou Ameaça** (com evidência), **afirmações legais** e **lacunas abertas**.
+
+**Passada 2 — Reconciliação.** Cruze as extrações dos dois lotes e procure:
+
+- o mesmo dado com valores diferentes em duas entregas (contagem, verba, taxa);
+- um achado mais novo que desmente outro mais antigo;
+- itens que se contradizem, como uma oportunidade que outra entrega mostra como ameaça, ou uma força desmentida por uma fraqueza;
+- afirmações legais diferentes da seção *Regras conferidas* da ficha.
+
+Fique com a fonte mais direta e mais nova (dado medido vale mais que estimativa) e leve para o item a marca da evidência (`Estimado`, amostra pequena). Consolide as divergências nesta tabela antes de abrir a SWOT e registre na ficha, como pendência, cada entrega anterior que precisa ser corrigida:
+
+| Tema ou dado | Entregas em conflito | Diferença encontrada | Decisão e motivo | Entrega a corrigir |
+| --- | --- | --- | --- | --- |
+
+### 2.2 Lista longa
+
+Com os lotes reconciliados, monte a lista longa:
 
 | Origem | Vai para |
 | --- | --- |
@@ -32,15 +59,6 @@ Liste as entregas que faltam. Se o usuário quiser seguir assim, marque a SWOT c
 - Cada item é **específico**, compreensível para quem não é da área e tem evidência (entrega, dado, data). "Internet" ou "globalização" não dizem nada.
 - *Complemento:* plano ou intenção não é força.
 - Se aparecer algo que não está no diagnóstico, volte ao diagnóstico.
-
-**Coerência entre as entregas** (*complemento de fora do PEMD*). Antes de fechar a lista, leia a versão atual de cada entrega, não um resumo, e procure:
-
-- o mesmo dado com valores diferentes em duas entregas (contagem, verba, taxa);
-- um achado mais novo que desmente outro mais antigo;
-- itens que se contradizem, como uma oportunidade que outra entrega mostra como ameaça, ou uma força desmentida por uma fraqueza;
-- afirmações legais diferentes da seção Regras conferidas da ficha.
-
-Fique com a fonte mais direta e mais nova (dado medido vale mais que estimativa) e leve para o item a marca da evidência (`Estimado`, amostra pequena). Liste as divergências e a decisão de cada uma numa tabela da entrega, e registre na ficha, como pendência, cada entrega anterior que precisa ser corrigida.
 
 ## 3. Reduza o viés
 
@@ -102,12 +120,12 @@ Nas duas matrizes: *complemento*, combine antes o que é "alto" e "baixo" e regi
 
 ## 9. Entrega
 
-Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), a TOWS, as duas matrizes, as contingências e, em anexo, a lista longa. Escreva para quem vai aprovar: sócios, direção e equipe.
+Siga o modelo de entrega. Inclua a SWOT priorizada (com a origem de cada item), a tabela de divergências entre entregas com a decisão de cada uma, a TOWS, as duas matrizes, as contingências e, em anexo, a lista longa. Escreva para quem vai aprovar: sócios, direção e equipe.
 
 ## 10. Pronto para avançar quando
 
 - Todo item aponta para uma evidência do diagnóstico.
-- As divergências entre entregas foram resolvidas ou registradas.
+- A conferência de coerência em duas passadas foi feita e as divergências foram resolvidas ou registradas.
 - Toda oportunidade e toda ameaça está numa matriz.
 - Cada quadrante tem prioridades marcadas, e toda ameaça de impacto alto tem contingência.
 - A TOWS tem ações nos quatro cruzamentos, ou o motivo de não ter.
