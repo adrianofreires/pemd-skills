@@ -80,7 +80,7 @@ Primeiro contato por e-mail ou telefone segue [contato direto](../../references/
 | Canal | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Siga o modelo de entrega, com o critério de prospect, as ações por prazo, as medidas e as pendências legais. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano.
+Siga o modelo de entrega, com o critério de prospect, as ações por prazo, as medidas e as pendências legais. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano (`plano-tatico`, seção 6), com os passos de cada uma na coluna Como.
 
 ## 10. Pronto para avançar quando
 

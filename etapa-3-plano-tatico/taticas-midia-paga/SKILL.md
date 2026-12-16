@@ -112,7 +112,7 @@ Registre antes de lançar a regra de cada teste, como em `acompanhamento`.
 | Público | Curto prazo (3 meses) | Médio prazo (6 meses) | Longo prazo (12 meses) |
 | --- | --- | --- | --- |
 
-Siga o modelo de entrega, com as contas de limite, a estrutura das campanhas (incluindo governança de campanhas automatizadas, quando usadas), os públicos e exclusões, os criativos, a verba, a lista de ativação e a rotina. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano.
+Siga o modelo de entrega, com as contas de limite, a estrutura das campanhas (incluindo governança de campanhas automatizadas, quando usadas), os públicos e exclusões, os criativos, a verba, a lista de ativação e a rotina. Entregue como seção do `16-plano-tatico`, sem arquivo separado, com as ações no formato da tabela de ações do plano (`plano-tatico`, seção 6), com os passos de cada uma na coluna Como.
 
 ## 8. Pronto para avançar quando
 
