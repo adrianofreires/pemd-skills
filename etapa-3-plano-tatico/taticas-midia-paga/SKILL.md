@@ -34,7 +34,7 @@ Calcule os limites e escreva as contas:
 
 Número sem dado entra como `Estimado`, e o primeiro ciclo serve para medi-lo.
 
-Resolva antes de gastar: medição testada, página que responde ao anúncio, quem atenda o lead rápido (veja `../taticas-site/scripts/tempo_resposta.py`) e capacidade de entregar o que for vendido. Se o maior vazamento na `auditoria-midia-paga` estiver na chegada à página, na conversão da página ou no atendimento/comercial, trate esse degrau antes de subir verba de mídia. Em serviço com agenda, confira a agenda e use anúncios para preencher horários vazios, não para lotar o que já está cheio ([serviços](../../references/servicos.md), seção 7).
+Resolva antes de gastar: medição testada, página que responde ao anúncio, quem atenda o lead rápido (veja `../taticas-site/scripts/tempo_resposta.py`) e capacidade de entregar o que for vendido. Se o maior vazamento na `auditoria-midia-paga` estiver depois do clique (na página, na conversa ou no atendimento e comercial), trate esse degrau antes de subir verba de mídia. Em serviço com agenda, confira a agenda e use anúncios para preencher horários vazios, não para lotar o que já está cheio ([serviços](../../references/servicos.md), seção 7).
 
 ## 3. Pesquisar
 
@@ -99,7 +99,7 @@ Registre antes de lançar a regra de cada teste, como em `acompanhamento`.
 | Mensal | Vendas da fonte única × plataforma, custo real | Manter, mudar ou parar |
 
 - **Aprendizado:** enquanto a plataforma indicar que a campanha está aprendendo, evite mudanças grandes e não julgue o resultado.
-- **Vazamento por degrau:** confira se o problema está no clique, na chegada à página, na conversão da página ou no atendimento/comercial antes de mexer no lance ou cortar verba sem motivo.
+- **Vazamento por degrau:** no funil do destino do anúncio (site ou conversa), confira se o problema está no clique, na página, na conversa ou no atendimento e comercial antes de mexer no lance ou cortar verba sem motivo.
 - **Termos de pesquisa:** gasto relevante sem conversão vira candidato a negativa; termo que converte vira palavra-chave. Não decida só por cliques.
 - **Ritmo:** gasto até hoje ÷ gasto previsto até hoje.
 - **Cansaço:** compare com o começo da própria campanha. Frequência subindo com cliques e conversões caindo pede peça nova; alcance parado pede público maior. Antes, confirme que a medição não quebrou.

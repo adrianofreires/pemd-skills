@@ -108,11 +108,11 @@ Ação sem objetivo ou sem achado que a sustente volta para a lista de ideias. P
 
 1. **Segmentado:** diz para qual público e qual oferta.
 2. **Boa experiência para o cliente:**
-  - Tom de voz coerente entre site, redes, e-mail e respostas.
-  - Visual pensado para o cliente.
-  - Informação organizada do jeito que ele procura e usa.
-  - Rápido e utilizável em qualquer aparelho. *Complemento de fora do PEMD:* acessibilidade é obrigação legal nos sites de empresas e do governo ([Lei 13.146/2015, art. 63](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm)); veja `site-experiencia`.
-  - Alinhado com o que acontece fora da internet. Integração de todos os canais só onde fizer sentido e a organização conseguir entregar.
+   - Tom de voz coerente entre site, redes, e-mail e respostas.
+   - Visual pensado para o cliente.
+   - Informação organizada do jeito que ele procura e usa.
+   - Rápido e utilizável em qualquer aparelho. *Complemento de fora do PEMD:* acessibilidade é obrigação legal nos sites de empresas e do governo ([Lei 13.146/2015, art. 63](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm)); veja `site-experiencia`.
+   - Alinhado com o que acontece fora da internet. Integração de todos os canais só onde fizer sentido e a organização conseguir entregar.
 3. **Diferente dos concorrentes:** por que o público escolheria esta organização? A diferença precisa ser percebida e valorizada por ele, não só pela empresa.
 4. **Simples:** quem executa, aprova ou fornece entende o que se espera.
 

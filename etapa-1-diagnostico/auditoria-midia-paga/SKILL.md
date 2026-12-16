@@ -24,7 +24,7 @@ O PEMD permite incluir uma auditoria além das previstas quando ela é vital par
 | Plataformas usadas e para que serve a mídia paga (venda, lead, mensagem, visita à loja, alcance) | Julgar pelo objetivo certo | Sim |
 | Valor e margem do que se vende, e quanto vale a pena pagar por cliente ou lead | Julgar o retorno | Sim |
 | Exportações por campanha, conjunto ou grupo e anúncio: gasto, impressões, alcance, frequência, cliques, conversões e valor | Base da análise | Sim |
-| Sessões e conversões no site/Analytics e etapas no CRM/atendimento (contatos, propostas, vendas) no mesmo período | Ler o vazamento por degrau e conferir a plataforma | Sim |
+| Etapas depois do clique, no mesmo período: sessões e conversões no site ou no analytics (anúncio que leva ao site) ou conversas iniciadas e respondidas (anúncio que leva ao WhatsApp, Direct ou Messenger); e contatos, propostas e vendas no CRM ou na planilha | Ler o vazamento por degrau e conferir a plataforma | Sim |
 | Vendas ou leads do CRM, loja virtual ou sistema, com data, origem e identificador | Conferir o que a plataforma diz | Sim |
 | Lista dos eventos de conversão, janela de atribuição de cada plataforma e uma conversão de teste | Conferir a medição | Sim |
 | Anúncios veiculados e páginas de destino | Mensagem e conformidade | Sim |
@@ -52,10 +52,10 @@ Serve para qualquer CRM, sistema de vendas ou planilha. A pessoa não precisa ro
 1. Peça duas exportações, em CSV ou Excel: o gasto das plataformas e a lista de leads ou vendas. Quem não tem CRM pode preencher as planilhas-modelo `modelos/midia.csv` e `modelos/vendas.csv`: entregue-as e explique cada coluna.
 2. Veja as colunas de cada arquivo com `python3 scripts/cac_roas.py --listar ARQUIVO` (use `--linha-cabecalho N` se houver linhas de título).
 3. Monte a configuração a partir de `modelos/config-exemplo.json` e **confirme com a pessoa**:
-  - quais status contam como venda;
-  - quais origens são de anúncio e de qual plataforma. "Google" sozinho pode ser busca orgânica: não presuma;
-  - margem de contribuição, custos de gestão e criação do período e impostos cobrados por fora (confira na nota fiscal);
-  - o período.
+   - quais status contam como venda;
+   - quais origens são de anúncio e de qual plataforma. "Google" sozinho pode ser busca orgânica: não presuma;
+   - margem de contribuição, custos de gestão e criação do período e impostos cobrados por fora (confira na nota fiscal);
+   - o período.
 4. Rode `python3 scripts/cac_roas.py config.json`. Leia com a pessoa os avisos e as origens que ficaram fora, corrija o mapeamento e rode de novo.
 5. Leve o quadro para a entrega, em linguagem simples. Sem coluna de cliente novo, fale em custo por venda, não em CAC.
 
@@ -78,12 +78,23 @@ Marque cada item: `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado`. 
 
 **Leitura de vazamento por degrau** (*complemento de fora do PEMD*): antes de concluir que o anúncio é caro ou ruim, separe onde a oportunidade está vazando, comparando com a linha de base da própria conta ou do canal:
 
-1. **Clique no anúncio (CTR):** cliques ÷ impressões — mostra se a promessa, o formato e o público geram interesse.
-2. **Chegada na página:** sessões atribuídas à campanha ÷ cliques no anúncio — queda grande aqui aponta lentidão no carregamento, redirecionamento quebrado, perda de UTM ou bloqueio por banner/filtro antes de a página abrir.
-3. **Conversão na página:** conversões no site ÷ sessões da campanha — aponta atrito na página de destino, desalinhamento com a promessa do anúncio ou formulário ruim (cruze com `site-experiencia`).
-4. **Conversão no atendimento ou comercial:** vendas ou oportunidades fechadas no CRM ÷ leads ou contatos recebidos — aponta demora no primeiro contato (veja `tempo_resposta.py`), qualificação fraca ou falha de proposta/fechamento.
+**Anúncio que leva ao site:**
 
-Marque cada degrau com `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado` e aponte qual área (mídia, site ou comercial/atendimento) concentra o maior vazamento.
+1. **Clique no anúncio (CTR):** cliques ÷ impressões. Mostra se a promessa, o formato e o público geram interesse.
+2. **Chegada na página:** sessões atribuídas à campanha ÷ cliques no anúncio. Queda grande aqui aponta lentidão no carregamento, redirecionamento quebrado, perda de UTM ou bloqueio por banner ou filtro antes de a página abrir.
+3. **Conversão na página:** conversões no site ÷ sessões da campanha. Aponta atrito na página de destino, desalinhamento com a promessa do anúncio ou formulário ruim (cruze com `site-experiencia`).
+4. **Conversão no atendimento ou comercial:** vendas ou oportunidades fechadas no CRM ÷ leads ou contatos recebidos. Aponta demora no primeiro contato, qualificação fraca ou falha na proposta ou no fechamento.
+
+**Anúncio que leva a uma conversa (WhatsApp, Direct, Messenger):**
+
+1. **Clique no anúncio (CTR):** como acima.
+2. **Conversa iniciada:** conversas iniciadas ÷ cliques, pelo painel da plataforma. Queda aqui aponta link ou número errado, mensagem pronta ruim ou desistência antes de escrever.
+3. **Conversa respondida e qualificada:** contatos com resposta e próximo passo combinado (avaliação, visita, proposta) ÷ conversas iniciadas, pelo registro de conversas ou pelo CRM. É aqui que aparecem a demora na primeira resposta e quem para de responder.
+4. **Venda ou comparecimento:** vendas, comparecimentos ou propostas aceitas ÷ contatos qualificados. Aponta falta de confirmação, faltas e falha no fechamento.
+
+Para o tempo de resposta, use `../../etapa-3-plano-tatico/taticas-site/scripts/tempo_resposta.py`. Se a conta tiver os dois tipos de anúncio, leia cada um no seu funil.
+
+Marque cada degrau com `✓ atende`, `~ parcial`, `✕ não atende` ou `? sem dado` e aponte qual área (mídia, site, conversa ou comercial e atendimento) concentra o maior vazamento.
 
 - Impostos na Meta: desde janeiro de 2026, o PIS/Cofins (9,25%) e o ISS (2,9%) são [repassados ao anunciante](https://www.reformatributaria.com/wp-content/uploads/2025/09/Comunicado-oficial-Meta.pdf) e o gasto mostrado no Gerenciador de Anúncios não os inclui. Alíquotas e regras podem mudar com a reforma tributária: confira.
 - **O ROAS do painel não prova que o anúncio causou a venda.** *Complemento:* em experimentos no eBay, anúncios na busca pelo próprio nome não mostraram ganho de curto prazo, e o retorno do restante ficou muito abaixo do que as contas sem experimento indicavam ([Blake, Nosko e Tadelis, 2015](https://doi.org/10.3982/ECTA12423)). Os autores avisam que isso pode não valer para empresas pequenas ou pouco conhecidas. Não mande cortar a campanha de marca: proponha testar.
@@ -145,7 +156,7 @@ Veja os anúncios deles na [Biblioteca de Anúncios da Meta](https://www.faceboo
 - Forças e fraquezas: o que está sob controle da marca (conta, medição, criativos, equipe, verba, feed, sinais e exclusões).
 - Oportunidades e ameaças: o que vem de fora (concorrentes, custo, regras e automação das plataformas).
 - Dependência: quanto das vendas ou leads para se a mídia parar?
-- Onde está o maior vazamento por degrau (anúncio, chegada na página, conversão na página ou atendimento/comercial)?
+- Onde está o maior vazamento por degrau (no anúncio, na página, na conversa ou no atendimento e comercial)?
 - Correções urgentes separadas. Ideias de campanha vão para uma lista à parte, para o Plano Tático.
 
 ## 6. Entrega
@@ -154,7 +165,7 @@ Siga o modelo de entrega. Inclua:
 
 - Quadro da medição, item por item.
 - Comparação plataforma × CRM ou loja, com período e janela.
-- Leitura de vazamento por degrau (clique → chegada na página → conversão na página → atendimento/comercial) e custo real / custo por resultado, ou a lacuna que impede o cálculo.
+- Leitura de vazamento por degrau, no funil do destino do anúncio (site ou conversa), e custo real e custo por resultado, ou a lacuna que impede o cálculo.
 - Quadro dos blocos (incluindo campanhas automatizadas, quando houver) e os bloqueios.
 - Anúncios dos concorrentes, com data.
 - Forças, fraquezas, oportunidades e ameaças com evidência para a SWOT.
@@ -166,4 +177,4 @@ Siga o modelo de entrega. Inclua:
 - Nenhum ganho é apresentado como causado pela mídia sem teste que sustente.
 - Cada bloqueio tem evidência e responsável.
 
-- **Próximo passo:** `auditoria-social`.
+**Próximo passo:** `auditoria-social`.
