@@ -114,9 +114,12 @@ def empate(args):
     alvo = f"lucro de {reais(lucro)}" if lucro else "empatar"
     print(f"Margem de contribuição: {reais(contribuicao)} por unidade ({pct(contribuicao / preco)} do preço)")
     if abs(unidades - unidades_int) > 1e-6:
-        print(f"Para {alvo}: {unidades_int} unidades (exato: {dec(unidades, 1)}), ou {reais(unidades * preco)} de receita")
+        print(
+            f"Para {alvo}: {unidades_int} unidades ({reais(unidades_int * preco)} de receita); "
+            f"exato: {dec(unidades, 1)} unidades ({reais(unidades * preco)})"
+        )
     else:
-        print(f"Para {alvo}: {unidades_int} unidades, ou {reais(unidades * preco)} de receita")
+        print(f"Para {alvo}: {unidades_int} unidades, ou {reais(unidades_int * preco)} de receita")
     print("Custos fixos são os que não mudam com a quantidade vendida no período analisado.")
 
 
