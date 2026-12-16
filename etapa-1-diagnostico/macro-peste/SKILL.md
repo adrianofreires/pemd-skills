@@ -9,6 +9,8 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 
 O macroambiente reúne o que a organização não controla e que afeta todo o setor. É a primeira análise do Diagnóstico e alimenta as oportunidades e ameaças da SWOT.
 
+Em análises completas, prefira rodar em **duas sessões** para manter o rigor sem fadiga: Sessão 1 cobre os passos 3.0 a 3.3 (mapa de fontes, lista longa e perguntas de contexto local); Sessão 2 cobre os passos 3.4 a 3.8 (priorização, crenças, cenários, revisão independente e conferência humana).
+
 ## 1. Peça os dados
 
 | Dado | Para quê | Obrigatório |
@@ -16,7 +18,7 @@ O macroambiente reúne o que a organização não controla e que afeta todo o se
 | Objeto do PEMD aprovado (Etapa 0) | Limitar a análise | Sim |
 | Setor e lugares onde atua (cidade, estado, países) | Escolher fontes e leis | Sim |
 | Horizonte do plano | Separar o que pesa agora do que é distante | Sim |
-| Órgãos reguladores e conselhos de classe que já conhece | Ponto de partida legal | Sim |
+| Órgãos reguladores, conselhos de classe, associações ou boletins técnicos do setor | Montar o mapa de fontes do setor | Sim |
 | Quem valida questões legais | Não decidir lei sem especialista | Recomendado |
 | Mudanças que o cliente já sente ou teme | Hipóteses iniciais | Recomendado |
 | Vendas, custos e sazonalidade por período | Ver efeitos externos nos números | Opcional |
@@ -28,18 +30,31 @@ Sem a Etapa 0, avise que o resultado é rascunho. Se a Etapa 0 existe mas a fich
 
 Esta análise pesa sobre toda a estratégia. Antes da primeira busca, leia [fontes.md](../../references/fontes.md) e siga as regras dele. As que mais pesam aqui (*complemento de fora do PEMD*):
 
-- **Comece pelas fontes primárias** da tabela por fator do fontes.md. Imprensa só depois, e sempre indo à origem do dado que ela cita.
-- **Classifique cada fonte** (oficial, técnica, produtor, imprensa, interessada, opinião, pista) e declare as interessadas, com o nome de quem vende ou pagou.
-- **Variável priorizada só com base forte:** fonte oficial, técnica ou produtora, ou duas fontes independentes. Sem isso, ela fica marcada como fraca ou volta para a lista longa.
-- **Previsão com dono** (quem previu, quando, qual faixa) e **pesquisa com ficha** (quem fez, quem pagou, amostra, pergunta).
-- **Procure a evidência contrária** de cada variável priorizada e registre o que achou.
-- **Use as palavras da fonte:** não chame de recorde, inédito ou o maior o que a fonte não chamou.
+- **Comece pelas fontes primárias** da tabela estrutural do `fontes.md` e pelo **Mapa de fontes do setor** (passo 3.0). Imprensa só depois, sempre indo à origem do dado.
+- **Barra mais alta em temas críticos:** leis, normas de conselho, impostos, saúde, finanças e políticas de plataforma exigem fonte **Oficial**, **Técnica** ou **Produtor** no texto vigente.
+- **Variável priorizada só com base forte:** fonte oficial, técnica ou produtora, ou duas fontes independentes (nos temas não críticos). Sem isso, volta para a lista longa ou fica como lacuna.
+- **Reputação independente:** estudo de fornecedor ou consultoria continua sendo fonte **Interessada** (com quem pagou/vende declarado) até confirmação independente.
+- **Previsão com dono e consenso** (quem previu, quando, qual faixa) e **pesquisa com ficha** (quem fez, quem pagou, amostra, pergunta).
+- **Procure a evidência contrária** de cada variável priorizada e registre se há consenso ou divergência entre boas fontes.
+- **Use as palavras da fonte e guarde o trecho literal:** não chame de recorde, inédito ou o maior o que a fonte não chamou, e copie 1 a 2 linhas literais da fonte original para a conferência humana (`Ctrl+F` / `Cmd+F`).
 - **Antes de marcar como lacuna um dado com data marcada para sair** (decisão do Copom, índice do mês), procure de novo: pode já ter saído.
 - **Sem fonte forte, lacuna.** Não preencha com fonte fraca.
 
-Fonte boa não basta: interprete com as armadilhas da seção 5 do fontes.md, sobretudo ao usar dados internos do cliente.
+Fonte boa não basta: interprete com as armadilhas da seção 5 do `fontes.md`, sobretudo ao usar dados internos do cliente.
 
 ## 3. Passo a passo
+
+### 3.0 Mapa de fontes do setor e temas críticos
+
+Antes de abrir a lista longa, feche a cobertura com o usuário em uma tabela curta (*complemento de fora do PEMD*):
+
+1. Liste de **3 a 5 fontes-mãe do setor** (órgão regulador, conselho de classe, associação ou sindicato patronal, boletim técnico de referência) que se somam às fontes estruturais da seção 3 do `fontes.md`.
+2. Marque quais fatores são **temas críticos** para este negócio (impacto legal, regulatório, tributário, sanitário ou financeiro direto).
+
+| Fator | Tema crítico para o cliente? | Fontes-mãe obrigatórias (estruturais + setor) |
+| --- | --- | --- |
+
+Consultadas essas fontes, a cobertura está fechada: o objetivo é cobrir as referências autoritativas do setor, não vasculhar toda a internet.
 
 ### 3.1 Lista longa
 
@@ -77,13 +92,18 @@ Registre as respostas como `Informado`, com quem respondeu. O que ficar sem resp
 
 ### 3.4 Priorize
 
-Reconheça todas as variáveis, mas detalhe de 3 a 5 por fator. Para escolher, dê notas de 1 a 5 para o impacto e para a chance de acontecer dentro do horizonte (*complemento de fora do PEMD*). Em microempresas, reduza a quantidade e registre o corte.
+Reconheça todas as variáveis, mas detalhe **de 3 a 5 por fator** (em microempresas, reduza a quantidade e registre o corte).
+
+Para escolher, passe por dois filtros (*complemento de fora do PEMD*):
+
+1. **Filtro de decisão:** "Se isso acontecer no horizonte do plano, qual decisão de marketing muda?" Sem decisão concreta afetada, fica na lista longa.
+2. **Notas de 1 a 5** para o impacto e para a chance de acontecer dentro do horizonte.
 
 ### 3.5 Crenças, implicações e o que fazer
 
 Para cada variável priorizada:
 
-| Crença (o que deve acontecer no horizonte) | Implicações para a organização e o mercado | O que precisa estar na estratégia | Evidência | Evidência contrária e explicações alternativas | Sinal a acompanhar |
+| Crença (o que deve acontecer no horizonte) | Implicações para a organização e o mercado | O que precisa estar na estratégia | Evidência (fonte, tipo e data) | Evidência contrária, consenso e explicações alternativas | Sinal a acompanhar |
 | --- | --- | --- | --- | --- | --- |
 
 Crença sem evidência não entra. Toda crença é uma estimativa, com premissa. A coluna de sinal e a data de revisão são *complemento de fora do PEMD*.
@@ -100,27 +120,27 @@ Separe as mudanças que permitem agir já, sem esperar o plano tático. Não pro
 
 ### 3.8 Revisão
 
-Antes de entregar, faça as duas revisões da seção 6 do fontes.md: um revisor independente e a leitura de quem conhece o lugar. Corrija o que for aceito e registre o resto.
+Antes de entregar, faça as duas revisões da seção 6 do `fontes.md`: um revisor independente e a leitura de quem conhece o lugar. Corrija o que for aceito e registre o resto.
 
 ## 4. Cuidados
 
 - **Lei muda.** Confira o texto vigente na data do trabalho. Não use listas de agências ou tecnologias copiadas de livros.
-- **Proteção de dados (LGPD):** avisar o titular não basta; todo tratamento precisa de uma das bases legais da lei. O teto de multa por infração não limita a indenização por danos. Agentes de pequeno porte podem ser dispensados de nomear encarregado, mas precisam de um canal para os titulares. Se a marca oferece produto ou serviço digital usado por crianças ou adolescentes, ou dirige anúncios a eles, confira também o ECA Digital. Anúncio dirigido aos pais não entra nesse caso. Isto não é parecer jurídico.
+- **Proteção de dados (LGPD):** avisar o titular não basta; todo tratamento precisa de uma das bases legais da lei. O teto de multa por infração não limita a indenização por danos. Agentes de pequeno porte podem ser dispensados de nomear encarregado, mas precisam de um canal para os titulares. Se a marca oferece produto ou serviço digital usado por crianças ou adolescentes, ou dirige anúncios a eles, confira também o ECA Digital (Lei nº 15.211/2025). Anúncio dirigido aos pais não entra nesse caso. Isto não é parecer jurídico.
 - **Tecnologia da moda:** "todo mundo está lá" não é motivo para investir. Procure evidência de uso pelo público do cliente. Curvas como o Hype Cycle do Gartner servem de termômetro das expectativas, não de medida de adoção nem de previsão (*complemento de fora do PEMD*).
 - **Setor muito regulado:** garanta apoio da direção, aloque processos e recursos, trabalhe junto com o jurídico, conte com mais prazo e planeje como distribuir o conteúdo.
 - **Neutralidade:** descreva fatores políticos sem tomar partido e não acuse empresas sem fonte.
 
 ## 5. Entrega
 
-Use o modelo de entrega, com: lista completa por fator; variáveis priorizadas e a tabela 3.5; cenários; ações imediatas; temas repassados a outras áreas; respostas de contexto local (3.3); tabela de fontes com tipo, datas e linha de cobertura; registro das revisões, com o que mudou; lista das variáveis priorizadas com o link da fonte principal, para a pessoa conferir antes de validar (seções 4, 6 e 7 do fontes.md).
+Use o modelo de entrega, com: mapa de fontes do setor (3.0); lista completa por fator; variáveis priorizadas e a tabela 3.5; cenários; ações imediatas; temas repassados a outras áreas; respostas de contexto local (3.3); tabela de fontes com tipo, datas e linha de cobertura; registro das revisões, com o que mudou; tabela de conferência humana com o link da fonte original e o trecho literal de cada variável priorizada, para a pessoa conferir com `Ctrl+F` / `Cmd+F` antes de validar (seções 4, 6 e 7 do `fontes.md`).
 
 ## 6. Pronto para avançar quando
 
-- Os cinco fatores foram analisados, ou a ausência está justificada.
-- Cada variável priorizada tem evidência, data e classificação, apoiada em fonte oficial, técnica ou produtora, ou em duas fontes independentes, com a busca pela evidência contrária registrada.
+- O mapa de fontes do setor foi fechado e os cinco fatores foram analisados, ou a ausência está justificada.
+- Cada variável priorizada passa no filtro de decisão e tem evidência, data e classificação (fonte oficial, técnica ou produtora nos temas críticos; ou duas fontes independentes nos demais), com consenso e busca pela evidência contrária registrados.
 - O contexto local foi perguntado e as respostas estão registradas.
 - A revisão independente e a leitura de quem conhece o lugar foram feitas, e o que mudou está registrado.
-- A pessoa conferiu os links das variáveis priorizadas, ou a entrega diz que não foram conferidos.
+- A pessoa conferiu os links e os trechos literais das variáveis priorizadas, ou a entrega diz que não foram conferidos.
 - O que é legal e relevante foi validado por quem entende, ou está marcado como pendente.
 
 **Próximo passo:** auditorias do microambiente, começando por `capacidades-internas`.
