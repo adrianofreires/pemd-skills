@@ -129,6 +129,7 @@ Siga o modelo de entrega. Inclua:
 - Gráficos do Trends com período, país e termos usados.
 - Tabela de título e descrição por marca, com positivos e negativos.
 - Links e termos orgânicos comparados, marcados como `Estimado`.
+- Resumo do Google Search Console do próprio site (consultas, cliques, impressões, posição e relatório de IA generativa), quando houver acesso.
 - Quadro das respostas de IA: pergunta, ferramenta, data, quem foi citado e erros.
 - Quando houver atendimento local: diagnóstico do Perfil da Empresa no Google e tabela comparativa com os 3 primeiros do mapa nos termos testados (com data e cidade).
 - Forças e fraquezas com evidência para a SWOT.

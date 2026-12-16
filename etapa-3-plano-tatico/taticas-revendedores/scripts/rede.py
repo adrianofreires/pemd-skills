@@ -21,47 +21,89 @@ Repasse de promoção (uma linha por produto e loja, ou por pedido):
 """
 import argparse
 import csv
+import io
+import itertools
 import statistics
+
+VAZIOS = {"", "-", "--", "—", "n/a"}
+
+
+def detectar_separador(texto):
+    melhor_sep, melhor_placar = ",", (0, 0)
+    for sep in ("\t", ";", ","):
+        leitor = csv.reader(io.StringIO(texto, newline=""), delimiter=sep)
+        amostra = list(itertools.islice(leitor, 25))
+        if not amostra:
+            continue
+        cols_cab = len(amostra[0])
+        if cols_cab <= 1:
+            continue
+        iguais = sum(
+            1 for r in amostra[1:]
+            if any(c.strip() for c in r) and len(r) == cols_cab
+        )
+        placar = (iguais, cols_cab)
+        if placar > melhor_placar:
+            melhor_placar, melhor_sep = placar, sep
+    return melhor_sep
 
 
 def ler(caminho):
-    for codificacao in ("utf-8-sig", "latin-1"):
+    texto = None
+    for codificacao in ("utf-8-sig", "cp1252", "latin-1"):
         try:
             with open(caminho, newline="", encoding=codificacao) as arquivo:
                 texto = arquivo.read()
             break
         except UnicodeDecodeError:
             continue
-    linhas = texto.splitlines()
-    if not linhas:
+    if not texto or not texto.strip():
         raise SystemExit("Arquivo vazio.")
-    separador = max((";", ",", "\t"), key=linhas[0].count)
-    leitor = csv.DictReader(texto.splitlines(keepends=True), delimiter=separador)
+    separador = detectar_separador(texto)
+    leitor = csv.DictReader(io.StringIO(texto, newline=""), delimiter=separador)
     return leitor.fieldnames or [], list(leitor)
 
 
-def numero(valor):
-    """Aceita 1.234,56 / 1234,56 / 1,234.56 / 1234.56 / R$ 1.234 / vazio."""
-    texto = (valor or "").replace("R$", "").replace(" ", "").replace(" ", "").strip()
-    if not texto or texto == "-":
-        return 0.0
-    negativo = texto.startswith("(") and texto.endswith(")")
-    texto = texto.strip("()")
+def numero(valor, opcional=False):
+    """Aceita 1.234,56 / 1234,56 / 1,234.56 / 1234.56 / 0,500 / R$ 1.234 / vazio."""
+    texto = str(valor or "").replace("R$", "").replace(" ", "").replace("\xa0", "").strip()
+    if texto.lower() in VAZIOS:
+        return None if opcional else 0.0
+    negativo = False
+    if texto.startswith("(") and texto.endswith(")"):
+        negativo = True
+        texto = texto[1:-1].strip()
+    if texto.startswith("-"):
+        negativo = not negativo
+        texto = texto[1:].strip()
+    elif texto.startswith("+"):
+        texto = texto[1:].strip()
     if "," in texto and "." in texto:
         if texto.rfind(",") > texto.rfind("."):
             texto = texto.replace(".", "").replace(",", ".")
         else:
             texto = texto.replace(",", "")
     elif "," in texto:
-        texto = texto.replace(",", ".") if len(texto.split(",")[-1]) != 3 else texto.replace(",", "")
-    elif texto.count(".") > 1 or (texto.count(".") == 1 and len(texto.split(".")[-1]) == 3):
-        texto = texto.replace(".", "")
+        if texto.count(",") > 1:
+            texto = texto.replace(",", "")
+        else:
+            antes, depois = texto.split(",")
+            if len(depois) == 3 and antes not in ("", "0") and len(antes) <= 3:
+                texto = antes + depois
+            else:
+                texto = antes + "." + depois
+    elif "." in texto:
+        if texto.count(".") > 1:
+            texto = texto.replace(".", "")
+        else:
+            antes, depois = texto.split(".")
+            if len(depois) == 3 and antes not in ("", "0") and len(antes) <= 3:
+                texto = antes + depois
     try:
         resultado = float(texto)
     except ValueError:
         raise SystemExit(f"Valor que não é número: {valor!r}")
     return -resultado if negativo else resultado
-
 
 
 def reais(valor):
@@ -89,10 +131,13 @@ def resumo(campos, linhas, a):
         nome = (l.get(cp) or "").strip()
         if not nome:
             continue
-        d = dados.setdefault(nome, {"compras": 0.0, "vendas": 0.0, "grupo": ""})
+        d = dados.setdefault(nome, {"compras": 0.0, "vendas": 0.0, "tem_vendas": False, "grupo": ""})
         d["compras"] += numero(l.get(cc))
         if cv:
-            d["vendas"] += numero(l.get(cv))
+            v = numero(l.get(cv), opcional=True)
+            if v is not None:
+                d["vendas"] += v
+                d["tem_vendas"] = True
         if cg and not d["grupo"]:
             d["grupo"] = (l.get(cg) or "").strip() or "sem grupo"
     if not dados:
@@ -111,7 +156,7 @@ def resumo(campos, linhas, a):
         if n80 is None and acum >= 0.8 * total:
             n80 = k
     topo = max(1, round(len(ordem) * 0.2))
-    parte = pct(sum(d['compras'] for _, d in ordem[:topo]) / total)
+    parte = pct(sum(d["compras"] for _, d in ordem[:topo]) / total)
     quem = "O maior parceiro" if topo == 1 else f"Os {topo} maiores"
     verbo = "soma" if topo == 1 else "somam"
     print(f"{quem} (20% da lista) {verbo} {parte} das compras.")
@@ -130,18 +175,28 @@ def resumo(campos, linhas, a):
         for g, (n, at, v) in sorted(grupos.items(), key=lambda kv: -kv[1][2]):
             print(f"  {g}: {n} parceiro(s), {at} com compra, {pct(v / total)} das compras")
     if cv:
-        com_venda = {n: d for n, d in dados.items() if d["vendas"] > 0 or d["compras"] > 0}
-        tv = sum(d["vendas"] for d in com_venda.values())
-        if tv:
-            razao = f"{total / tv:.2f}".replace(".", ",")
-            print(f"Vendas ao cliente final somadas: {reais(tv)} (compras ÷ vendas = {razao})")
-        else:
+        com_venda = {n: d for n, d in dados.items() if d["tem_vendas"]}
+        sem_venda = len(dados) - len(com_venda)
+        if not com_venda:
             print("Sem vendas ao cliente final informadas.")
-        alerta = [(n, d) for n, d in com_venda.items() if d["compras"] > 1.2 * d["vendas"]]
-        if alerta:
-            print("Compraram mais de 20% acima do que venderam (estoque parado ou compra adiantada):")
-            for n, d in sorted(alerta, key=lambda kv: kv[1]["compras"] - kv[1]["vendas"], reverse=True)[:10]:
-                print(f"  {n}: comprou {reais(d['compras'])}, vendeu {reais(d['vendas'])}")
+        else:
+            tc = sum(d["compras"] for d in com_venda.values())
+            tv = sum(d["vendas"] for d in com_venda.values())
+            if tv > 0:
+                razao = f"{tc / tv:.2f}".replace(".", ",")
+                print(
+                    f"Vendas ao cliente final somadas ({len(com_venda)} de {len(dados)} parceiros): "
+                    f"{reais(tv)} (compras ÷ vendas nesse grupo = {razao})"
+                )
+            else:
+                print(f"Vendas ao cliente final zeradas nos {len(com_venda)} parceiro(s) com dado informado.")
+            if sem_venda:
+                print(f"Aviso: {sem_venda} parceiro(s) sem dado de vendas ficaram fora da razão e do alerta.")
+            alerta = [(n, d) for n, d in com_venda.items() if d["compras"] > 0 and d["compras"] > 1.2 * d["vendas"]]
+            if alerta:
+                print("Compraram mais de 20% acima do que venderam (estoque parado ou compra adiantada):")
+                for n, d in sorted(alerta, key=lambda kv: kv[1]["compras"] - kv[1]["vendas"], reverse=True)[:10]:
+                    print(f"  {n}: comprou {reais(d['compras'])}, vendeu {reais(d['vendas'])}")
         print("Compras e vendas precisam ser do mesmo período e na mesma base de preço (ambas a preço de compra, por exemplo).")
 
 
@@ -149,16 +204,27 @@ def repasse(campos, linhas, a):
     cn = coluna(campos, a.preco_normal)
     cp = coluna(campos, a.preco_promo)
     cd = coluna(campos, a.desconto)
-    taxas, sem = [], 0
+    taxas, sem_desc, sem_preco = [], 0, 0
     for l in linhas:
-        desc = numero(l.get(cd))
-        if desc <= 0:
-            sem += 1
+        desc = numero(l.get(cd), opcional=True)
+        if desc is None or desc <= 0:
+            sem_desc += 1
             continue
-        taxas.append((numero(l.get(cn)) - numero(l.get(cp))) / desc)
+        pn = numero(l.get(cn), opcional=True)
+        pp = numero(l.get(cp), opcional=True)
+        if pn is None or pp is None:
+            sem_preco += 1
+            continue
+        taxas.append((pn - pp) / desc)
     if not taxas:
-        raise SystemExit("Nenhuma linha com desconto dado à revenda maior que zero.")
-    print(f"Linhas lidas: {len(taxas)}" + (f" (ignoradas {sem} sem desconto)" if sem else ""))
+        raise SystemExit("Nenhuma linha válida com preços e desconto maior que zero.")
+    notas = []
+    if sem_desc:
+        notas.append(f"{sem_desc} sem desconto")
+    if sem_preco:
+        notas.append(f"{sem_preco} sem preço")
+    extra = f" (ignoradas: {', '.join(notas)})" if notas else ""
+    print(f"Linhas lidas: {len(taxas)}{extra}")
     print(f"Repasse médio: {pct(statistics.mean(taxas))}; mediana: {pct(statistics.median(taxas))}")
     faixas = [("nada ou preço subiu (<= 0%)", lambda t: t <= 0), ("até metade (0 a 50%)", lambda t: 0 < t <= 0.5),
               ("mais da metade (50 a 100%)", lambda t: 0.5 < t < 1), ("tudo ou mais (>= 100%)", lambda t: t >= 1)]

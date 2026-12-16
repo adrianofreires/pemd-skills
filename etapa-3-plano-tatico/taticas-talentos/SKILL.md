@@ -11,6 +11,7 @@ Leia antes: `../../references/regras-das-skills.md` e `../../references/modelo-d
 
 | Dado | Para quê | Obrigatório |
 | --- | --- | --- |
+| Entrega de `plano-tatico`: objetivos, segmentos e matriz | Ponto de partida | Sim |
 | Vagas de agora e dos próximos 12 meses, com requisitos | Saber quem atrair | Sim |
 | De onde vêm os candidatos e onde desistem | Corrigir o gargalo | Sim, ou lacuna com data |
 | O que a organização oferece de fato (crescimento, aprendizado, remuneração) | Não prometer demais | Sim |

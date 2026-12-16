@@ -65,6 +65,7 @@ Modelo de frase: **verbo + o quê + de quanto para quanto + em quem ou onde + at
 Exemplo ilustrativo: "Aumentar a receita da linha de cursos presenciais de R$ 200 mil para R$ 240 mil por trimestre, na região de Campinas, até dezembro de 2027."
 
 - Indicador, linha de base, meta e prazo vão em campos separados.
+- Aqui se define o indicador principal que comprova cada objetivo; fórmula detalhada, fonte, indicadores de proteção e rotina de leitura entram depois na skill `kpis`.
 - Objetivo de reputação também precisa de medida: diga quem avalia, o que se mede e como. "Ser referência" sozinho não basta.
 - *Complemento de fora do PEMD:* dê um responsável a cada objetivo. Na formulação original do SMART, de George Doran (1981), a letra A indicava justamente a quem atribuir o objetivo.
 

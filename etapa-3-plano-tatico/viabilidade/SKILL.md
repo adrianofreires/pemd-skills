@@ -84,7 +84,7 @@ Também mostra o ponto de equilíbrio, o mês em que o dinheiro volta (simples e
 - **Taxa de retorno** depende de quanto tempo o efeito dura. No exemplo do livro (R$ 1 milhão que gera R$ 50 mil por mês, a 1% ao mês), o dinheiro volta em 23 meses, descontado. A taxa ao mês fica em cerca de 1,5% se o ganho durar 24 meses e de 4,7% se durar 60. Não use 1 dividido pelo prazo de volta como taxa (D54).
 - Compare a taxa com o custo do capital da empresa ou com uma aplicação segura, nunca com juros de cheque especial.
 - Retorno sobre o investimento em marketing usa a margem de contribuição incremental, não a receita: (margem incremental − gasto) ÷ gasto. ROAS é outra coisa (receita ÷ gasto).
-- Se o cenário 30% pior der prejuízo ou faltar caixa, diga isso no resumo e proponha um começo menor ou um teste antes.
+- Se o cenário 30% pior der prejuízo ou faltar caixa, diga isso no resumo, aplique a régua de corte de `plano-tatico` (seção 6) e proponha um começo menor ou um teste antes, atualizando `01-plano-tatico` para a versão fechada.
 
 ## 7. Impostos e contabilidade
 

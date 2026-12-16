@@ -33,7 +33,7 @@ Se você não conseguir abrir uma ferramenta, peça a exportação ou a captura 
 
 - A tag dispara em todas as páginas, uma única vez.
 - Acessos da equipe e testes estão separados.
-- As conversões são registradas de ponta a ponta (por exemplo, um envio do formulário web-to-lead aparece no analytics e no Perfex).
+- As conversões são registradas de ponta a ponta (por exemplo, um envio do formulário aparece no analytics e no CRM).
 - Links de campanha usam UTM.
 - O aviso de cookies muda o que é medido? Registre. Para dizer se o site precisa pedir consentimento, siga a regra 20 de [regras das skills](../../references/regras-das-skills.md). O [guia da ANPD sobre cookies](https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf) admite o legítimo interesse para medir audiência em certos contextos (dados agregados, sem formar perfil) e trata o banner como boa prática; ferramentas que gravam sessões ou servem a anúncios pedem mais cuidado. Confira a versão vigente.
 

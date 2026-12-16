@@ -30,7 +30,7 @@ Cada informação leva uma marca:
 
 O que não foi obtido aparece como `Lacuna`. Nunca preencha uma lacuna com suposição sem marca.
 
-Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. Use verde para positivo, vermelho para negativo e laranja ou cinza para neutro. A cor nunca vai sozinha: cada nível tem também um símbolo ou palavra própria (por exemplo, `✓ bom`, `~ médio`, `✕ ruim`, `– não se aplica`), com legenda.
+Nas tabelas comparativas, a ordem das colunas é: a marca, os concorrentes e, por último e destacado, o benchmark. No Google Docs ou Word, use verde para positivo, vermelho para negativo e laranja ou cinza para neutro. A cor nunca vai sozinha: cada nível tem também um símbolo ou palavra própria (por exemplo, `✓ bom`, `~ médio`, `✕ ruim`, `– não se aplica`), com legenda. Em arquivos `.md`, use apenas os símbolos e palavras, sem HTML de cor.
 
 ## 4. Análise
 
@@ -38,7 +38,7 @@ Problemas, pontos fortes, comparação com concorrentes ou benchmarks e caminhos
 
 ## Conclusão da etapa
 
-Ao terminar o conjunto de análises, consolide os principais achados e os rumos possíveis num resumo único.
+Inclua esta seção apenas na entrega que fecha cada etapa (`04-portfolio-canais`, `10-swot`, `05-kpis` e `12-acompanhamento`), consolidando os principais achados e os rumos possíveis num resumo único.
 
 ## Fechamento
 

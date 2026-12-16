@@ -20,23 +20,48 @@
 Valores aceitam vírgula ou ponto (1.234,56 ou 1234.56). Percentuais vão sem o símbolo (80, não 0,8).
 """
 import argparse
+import math
 
 
 def numero(valor):
-    texto = str(valor).replace("R$", "").replace("%", "").replace(" ", "").strip()
+    texto = str(valor).replace("R$", "").replace("%", "").replace(" ", "").replace("\xa0", "").strip()
+    if not texto:
+        raise SystemExit(f"Valor que não é número: {valor!r}")
+    negativo = False
+    if texto.startswith("(") and texto.endswith(")"):
+        negativo = True
+        texto = texto[1:-1].strip()
+    if texto.startswith("-"):
+        negativo = not negativo
+        texto = texto[1:].strip()
+    elif texto.startswith("+"):
+        texto = texto[1:].strip()
     if "," in texto and "." in texto:
         if texto.rfind(",") > texto.rfind("."):
             texto = texto.replace(".", "").replace(",", ".")
         else:
             texto = texto.replace(",", "")
     elif "," in texto:
-        texto = texto.replace(",", ".") if len(texto.split(",")[-1]) != 3 else texto.replace(",", "")
-    elif texto.count(".") > 1 or (texto.count(".") == 1 and len(texto.split(".")[-1]) == 3):
-        texto = texto.replace(".", "")
+        if texto.count(",") > 1:
+            texto = texto.replace(",", "")
+        else:
+            antes, depois = texto.split(",")
+            if len(depois) == 3 and antes not in ("", "0") and len(antes) <= 3:
+                texto = antes + depois
+            else:
+                texto = antes + "." + depois
+    elif "." in texto:
+        if texto.count(".") > 1:
+            texto = texto.replace(".", "")
+        else:
+            antes, depois = texto.split(".")
+            if len(depois) == 3 and antes not in ("", "0") and len(antes) <= 3:
+                texto = antes + depois
     try:
-        return float(texto)
+        resultado = float(texto)
     except ValueError:
         raise SystemExit(f"Valor que não é número: {valor!r}")
+    return -resultado if negativo else resultado
 
 
 def reais(valor):
@@ -63,6 +88,8 @@ def margem(args):
         print(f"Markup sobre o custo: {pct(k) if custo else 'sem custo informado'}")
     elif args.markup is not None:
         k = numero(args.markup) / 100
+        if k <= -1:
+            raise SystemExit("Markup precisa ser maior que -100%.")
         print(f"Markup de {pct(k)} = margem de {pct(k / (1 + k))} sobre o preço")
     elif args.margem is not None:
         m = numero(args.margem) / 100
@@ -77,13 +104,22 @@ def margem(args):
 def empate(args):
     fixos, preco, cv = numero(args.fixos), numero(args.preco), numero(args.custo_variavel)
     lucro = numero(args.lucro) if args.lucro is not None else 0.0
+    if fixos < 0 or preco <= 0 or cv < 0:
+        raise SystemExit("Custos não podem ser negativos e preço precisa ser maior que zero.")
     contribuicao = preco - cv
     if contribuicao <= 0:
         raise SystemExit("O preço não cobre o custo variável: não há ponto de equilíbrio.")
     unidades = (fixos + lucro) / contribuicao
+    unidades_int = max(0, math.ceil(unidades - 1e-9))
     alvo = f"lucro de {reais(lucro)}" if lucro else "empatar"
     print(f"Margem de contribuição: {reais(contribuicao)} por unidade ({pct(contribuicao / preco)} do preço)")
-    print(f"Para {alvo}: {dec(unidades, 0)} unidades, ou {reais(unidades * preco)} de receita")
+    if abs(unidades - unidades_int) > 1e-6:
+        print(
+            f"Para {alvo}: {unidades_int} unidades ({reais(unidades_int * preco)} de receita); "
+            f"exato: {dec(unidades, 1)} unidades ({reais(unidades * preco)})"
+        )
+    else:
+        print(f"Para {alvo}: {unidades_int} unidades, ou {reais(unidades_int * preco)} de receita")
     print("Custos fixos são os que não mudam com a quantidade vendida no período analisado.")
 
 
@@ -128,13 +164,19 @@ def elasticidade(args):
     if args.custo is None:
         return
     c = numero(args.custo)
+    if c < 0:
+        raise SystemExit("Custo não pode ser negativo.")
     b = (q1 - q2) / (p2 - p1)
     a = q1 + b * p1
     p_lin = p_const = None
     if b > 0:
-        p_lin = (a / b + c) / 2
-        print(f"Curva linear pelos dois pontos: preço que maximiza a margem total ≈ {reais(p_lin)}"
-              f" (preço máximo em que alguém compra ≈ {reais(a / b)})")
+        preco_max = a / b
+        if preco_max <= c:
+            print(f"Curva linear: o preço máximo estimado ({reais(preco_max)}) não cobre o custo ({reais(c)}).")
+        else:
+            p_lin = (preco_max + c) / 2
+            print(f"Curva linear pelos dois pontos: preço que maximiza a margem total ≈ {reais(p_lin)}"
+                  f" (preço máximo em que alguém compra ≈ {reais(preco_max)})")
     if e < -1:
         p_const = c * e / (1 + e)
         print(f"Elasticidade constante: preço ótimo ≈ {reais(p_const)} (margem de {pct(-1 / e)} sobre o preço)")
@@ -142,7 +184,7 @@ def elasticidade(args):
         print("Elasticidade constante: com |elasticidade| até 1, a conta manda subir o preço sem limite;"
               " teste um degrau maior em vez de confiar nela.")
     menor, maior = min(p1, p2), max(p1, p2)
-    sugeridos = [x for x in ([p_lin] if b > 0 else []) + ([p_const] if e < -1 else [])]
+    sugeridos = [x for x in (p_lin, p_const) if x is not None]
     if any(x > maior * 1.3 or x < menor * 0.7 for x in sugeridos):
         print("Atenção: o preço sugerido fica longe dos preços testados; a curva pode não valer lá. Teste um passo de cada vez.")
     print("Os dois formatos dão respostas diferentes; trate como faixa a testar, não como preço final.")

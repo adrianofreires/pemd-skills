@@ -71,7 +71,7 @@ Para cada contato, registre: marca, canal, público, cenário, texto enviado, qu
 
 **Prazo.** Defina pelo que o cliente espera, não pelo que a equipe consegue hoje. Na dúvida, entre 48 horas corridas e 72 horas úteis. Público jovem e conectado pede menos; compras técnicas podem aceitar quatro ou cinco dias úteis. O prazo legal é o teto. Resposta fora do prazo conta como **não respondida** (anote mesmo assim quando chegou).
 
-*Complemento:* em formulário ligado a um CRM (como o web-to-lead do Perfex), confira se o contato chegou, para quem foi e quando foi tocado. Depois apague os registros de teste.
+*Complemento:* em formulário ligado a um CRM, confira se o contato chegou, para quem foi e quando foi tocado. Depois apague os registros de teste.
 
 ### 3.5 Análise
 
