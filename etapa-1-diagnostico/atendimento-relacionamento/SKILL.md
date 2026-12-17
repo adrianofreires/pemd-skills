@@ -57,6 +57,7 @@ Limites que valem sempre (*complemento de fora do PEMD*):
 - Com concorrentes, só perguntas que um interessado faria (preço, prazo, disponibilidade, funcionamento). Nada de reclamação inventada: publicar informação falsa sobre concorrente pode configurar concorrência desleal.
 - Nunca invente acusação de assédio, discriminação, dano à saúde ou à segurança.
 - Não feche pedido, não gere custo, não peça reembolso de verdade e não ocupe a equipe além do necessário.
+- A mensagem a concorrente não afirma intenção de compra, cargo ou empresa que quem envia não tem. Escolha um formato e registre no documento: ou a pessoa só diz a verdade sobre si (por exemplo, que pesquisa para alguém que conhece), ou é cliente oculto com contato mínimo, aprovado por quem decide antes do envio. O documento não pode dizer as duas coisas.
 - Para comparar reclamações entre marcas, use dados reais (seção 4).
 
 A gestão aprova o roteiro e sabe do teste. As equipes de atendimento não são avisadas, para não mudar o resultado.

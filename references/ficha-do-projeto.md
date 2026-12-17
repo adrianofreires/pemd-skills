@@ -73,7 +73,7 @@ Situação: não iniciada, rascunho, concluída, validada ou não se aplica.
 
 ## Regras conferidas
 
-Toda norma (lei, resolução de conselho profissional, política de plataforma) que uma entrega usar. Situação: `vale`; `pergunta ao órgão` (não afirme como regra); `mudou` ou `revogada`.
+Toda norma (lei, resolução de conselho profissional, política de plataforma) que uma entrega usar. Situação: `vale` (texto oficial aberto); `vale, a conferir no texto oficial` (vista em notícia, resumo ou reprodução; o texto oficial não abriu); `pergunta ao órgão` (não afirme como regra); `mudou` ou `revogada`.
 
 | Regra (o que diz, com artigo) | Texto oficial (link e versão) | Conferida em | Situação | Usada em |
 | --- | --- | --- | --- | --- |

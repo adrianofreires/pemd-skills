@@ -118,7 +118,11 @@ Classifique **cada** ameaça por probabilidade de ocorrer e tamanho do impacto.
 
 *Ajuste de fora do PEMD, por precaução:* ameaça de impacto alto tem plano de contingência **mesmo sendo improvável**: o que dispara, quem decide e os primeiros passos. Não há estudo mostrando que isso melhora resultados; a regra existe porque a matriz é só uma triagem e [matrizes de risco podem classificar mal](https://doi.org/10.1111/j.1539-6924.2008.01030.x) (não lido na íntegra), e porque uma contingência simples custa pouco.
 
-Nas duas matrizes: *complemento*, combine antes o que é "alto" e "baixo" e registre o motivo, quem avaliou e a data. Não use só cor.
+Nas duas matrizes (*complemento de fora do PEMD*):
+
+- Combine antes o que é "alto" e "baixo" e registre o motivo, quem avaliou e a data. Não use só cor.
+- Item cujo dado decisivo está em lacuna (o tamanho do mercado, o custo, a data) não entra em Foco nem em Acompanhar de perto: classifique como Examinar com cuidado ou Monitorar e diga qual dado falta.
+- Se mais da metade dos itens de uma matriz cair no quadrante de cima, o critério não está separando: aponte os 3 primeiros, em ordem, com o motivo, e diga que os outros vêm depois.
 
 ## 9. Entrega
 
