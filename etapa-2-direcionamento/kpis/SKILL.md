@@ -60,7 +60,8 @@ Indicador e meta ficam em campos separados. Se ajudar a comunicar, escreva tamb�
 1. **Mostra se o objetivo avança?** Se pode subir enquanto o objetivo cai, não é indicador-chave.
 2. **Dá para medir hoje?** Se não, quem instala a medição e até quando.
 3. **Muda alguma decisão?** Número que ninguém usa sai.
-4. *Complemento de fora do PEMD:* **dá para "bater a meta" estragando o resto?** Se sim, acompanhe um indicador de proteção ao lado (exemplo: custo por contato junto com a taxa de contatos que viram venda).
+4. **Mede o caminho escolhido?** O indicador olha para o segmento, o público e o posicionamento das `orientacoes-estrategicas`. Indicador herdado de um objetivo aprovado antes das orientações e que mede outra coisa se ajusta agora, antes da primeira leitura, ou fica registrado como desalinhado, com a data da decisão.
+5. *Complemento de fora do PEMD:* **dá para "bater a meta" estragando o resto?** Se sim, acompanhe um indicador de proteção ao lado (exemplo: custo por contato junto com a taxa de contatos que viram venda).
 
 Número de plataforma de anúncios é atribuição, não prova de que a venda veio do anúncio.
 

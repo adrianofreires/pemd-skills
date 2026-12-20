@@ -64,6 +64,8 @@ Apresente cada fator como pedido claro: "Para entregar este plano, precisamos de
 
 Condição essencial recusada ou impossível pede revisão: volte à skill `objetivos` e ajuste o que deixou de ser realista.
 
+Antes de dizer que um pedido recusado não afeta nenhum objetivo, pergunte para cada objetivo: se ele for atingido, o risco recusado cresce? Responda com a conta quando houver número (por exemplo, a receita projetada com a meta contra um limite legal ou de capacidade) e registre a resposta ao lado do risco aceito.
+
 ## 8. Entrega
 
 Siga o modelo de entrega, com a tabela, o quadro de apoio da direção, o registro das respostas e os riscos que continuam abertos.
@@ -72,6 +74,6 @@ Siga o modelo de entrega, com a tabela, o quadro de apoio da direção, o regist
 
 - Há de três a cinco fatores, cada um com responsável.
 - A direção respondeu a cada pedido.
-- O que não será atendido já mudou os objetivos ou está registrado como risco aceito.
+- O que não será atendido já mudou os objetivos ou está registrado como risco aceito, com a conta de quais objetivos fazem esse risco crescer.
 
 **Próximo passo:** definir os indicadores com a skill `kpis`.
