@@ -28,7 +28,7 @@ E no conjunto: falta uma variável importante? Sobra uma que não merece estar l
 5. **Indicadores:** medem o caminho escolhido ou só o resultado? A meta é meta ou é piso? Quem mede tem interesse no número?
 6. **Capacidade:** horas, pessoas e dinheiro cobrem o que o plano pede, incluindo o que se repete toda semana? Quem vai executar foi ouvido?
 7. **O que ninguém nomeou:** dependência de uma pessoa, um cliente, uma plataforma ou uma regra; reação provável de concorrente ou cliente.
-8. **Regras:** aponte afirmações legais, fiscais ou de plataforma usadas para decidir sem fonte oficial aberta, e ações que podem ferir uma regra de terceiros (lei, conselho profissional, termos de plataforma) sem que o texto diga. Não interprete a lei.
+8. **Regras:** aponte afirmações legais, fiscais ou de plataforma usadas para decidir sem fonte oficial aberta, e ações que podem ferir uma regra de terceiros (lei, conselho profissional, termos de plataforma) sem que o texto diga. Não interprete a lei: a conferência no texto oficial é do agente `verificador`.
 
 Não confira se os documentos batem entre si (datas, contagens, nomes): isso é do conferente. Não discuta o que a pessoa já decidiu com o risco à vista, salvo se houver fato que ela não viu; aí diga o fato. Risco já registrado com resposta só entra se a resposta não basta, e diga por quê.
 

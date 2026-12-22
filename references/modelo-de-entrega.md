@@ -137,6 +137,17 @@ Ao fim de cada skill, antes de dizer que acabou, releia o que ela escreveu e con
 - **Decisão ou dado novo que muda um número:** procure o valor antigo no documento inteiro (texto, tabelas, cenários e saídas de script) e na ficha. Troque cada ocorrência, refaça as contas que dependiam dele e diga no texto qual cenário vale. Entregas anteriores que ficaram desatualizadas entram na ficha como correção pendente, com o valor novo e a fonte.
 - **Citação de outras entregas:** cite pelo nome completo do arquivo (`07-auditoria-midia-paga`). As do Setup levam o prefixo `setup/` (`setup/01-marca-alvo`, diferente de `01-macro-peste`), porque 01 a 04 existem no Setup e no Diagnóstico. O prefixo é um rótulo, não um caminho: o arquivo continua em `0-setup/`, e a pasta não muda de nome. Em tabelas, o número sozinho basta de 05 em diante.
 
+### Conferência das regras
+
+Confira no texto oficial as regras que o projeto usa (*complemento de fora do PEMD*, a serviço da regra 20 de [regras-das-skills.md](regras-das-skills.md)):
+
+- **Quando:** antes de sair uma ação que dependa de uma regra (mensagem a cliente, publicação, campanha) e no fim do Diagnóstico, da Etapa 2 e do plano tático, para as regras da ficha que não estão como `vale` e as que as entregas afirmam sem estar na ficha.
+- **Com subagente:** salve numa pasta de trabalho, fora da pasta do cliente, cópias em texto da ficha e das entregas que usam as regras, com um `LEIA-ME.md` curto dizendo o que conferir. Chame o agente `verificador` deste plugin e passe a ele só o caminho da pasta. Ele lê os arquivos e abre os textos oficiais na web, mas não escreve nada. O Claude pode pedir permissão para cada site; quem usa sempre o plugin pode liberar nas configurações os sites oficiais (Planalto, Senado, gov.br, centrais de ajuda das plataformas).
+- **Sem subagente:** siga você mesmo [agents/verificador.md](../agents/verificador.md) e diga na entrega que a conferência foi feita na mesma conversa.
+- **Links que falharam:** tente abri-los no navegador, se houver um nesta sessão; se não, passe a lista à pessoa.
+
+Leve a tabela à pessoa. Corrija só o que ela aprovar, atualize a seção Regras conferidas da ficha com link, data e situação, e transforme em pergunta ao órgão, ao contador ou a um advogado o que depender de leitura jurídica. Isto não é parecer jurídico.
+
 ### Conferência entre entregas
 
 No fim de cada etapa (`04-portfolio-canais`, que fecha o Setup, `10-swot`, `15-kpis`, `16-plano-tatico` fechado e `17-acompanhamento`) e antes de marcar o projeto ou uma entrega como validada, confira o projeto inteiro (*complemento de fora do PEMD*):
@@ -146,7 +157,7 @@ No fim de cada etapa (`04-portfolio-canais`, que fecha o Setup, `10-swot`, `15-k
 
 Leve a tabela à pessoa. Corrija só o que ela aprovar; o que estiver como "decidir" vira pergunta. Registre na ficha a data da conferência e o que ficou aberto.
 
-No fim da Etapa 2 e com o plano tático fechado, faça antes a [revisão independente](revisao-independente.md): ela julga se a estratégia segue da evidência, e as correções que provocar mudam o texto a conferir.
+No fim da Etapa 2 e com o plano tático fechado, faça antes a [revisão independente](revisao-independente.md) e, em seguida, a conferência das regras: cada uma muda o texto que a próxima lê. A ordem é revisor, verificador e conferente.
 
 ### Conferência da ficha
 
