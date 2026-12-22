@@ -12,7 +12,7 @@ Nas Etapas 2 e 3, faça a revisão antes da conferência entre entregas do [mode
 
 ## O que mandar
 
-Salve numa pasta de trabalho, fora da pasta do cliente, cópias em texto com quebras de linha.
+Salve numa pasta de trabalho fora da pasta do cliente e de qualquer repositório, cópias em texto com quebras de linha.
 
 **Diagnóstico:**
 - A tabela das variáveis priorizadas: crença, implicações, evidência, evidência contrária e explicações alternativas.
