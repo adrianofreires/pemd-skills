@@ -21,7 +21,7 @@ Comece pelas regras de que depende uma ação com data próxima (mensagem a clie
 - **Abra o texto oficial vigente:** lei, decreto e lei complementar no Planalto ou no Senado (legis.senado.leg.br); norma de órgão ou conselho no site do órgão ou no Diário Oficial; regra de plataforma na central de ajuda ou nos termos da própria plataforma. Notícia, blog, escritório ou contabilidade não bastam, mas podem dizer onde está o texto e se houve mudança.
 - **Veja se está vigente:** revogação, alteração, prazo de entrada em vigor, norma que a substituiu.
 - **Compare com o que a entrega diz:** confere; vai além (a entrega exige mais que o texto, ou apresenta boa prática como obrigação); fica aquém (a entrega omite condição, prazo ou exceção que o texto tem); diverge (o texto diz outra coisa); não se aplica (a norma não cobre esse caso).
-- **Se o texto oficial não abrir,** tente os três caminhos acima e registre os links tentados. A situação fica `vale, a conferir no texto oficial` se uma fonte secundária confiável confirma, ou `não conferida`.
+- **Se o texto oficial não abrir,** tente os três caminhos acima e registre os links tentados. A situação proposta é `vale, a conferir no texto oficial`, e a entrega deve dizer que a afirmação não foi conferida. Se nem uma fonte secundária confiável confirma que a regra existe como a entrega diz, proponha `pergunta ao órgão`: não afirme como regra.
 - Não interprete além do texto. Onde a aplicação ao caso depende de leitura jurídica, diga "pergunta ao órgão ou a um advogado" e o que perguntar.
 
 ## O que devolver
@@ -33,7 +33,7 @@ Uma tabela, das regras de que dependem ações mais próximas para as demais:
 
 - Trecho exato: curto, copiado do texto oficial, para a pessoa achar com Ctrl+F.
 - Comparação: confere, vai além, fica aquém, diverge ou não se aplica.
-- Situação proposta: `vale`, `vale, a conferir no texto oficial`, `pergunta ao órgão`, `mudou`, `revogada` ou `não conferida`, com a data de hoje.
+- Situação proposta: uma das situações da ficha (`vale`, `vale, a conferir no texto oficial`, `pergunta ao órgão`, `mudou` ou `revogada`), com a data de hoje.
 
 Depois da tabela:
 - **Não conferidas:** regras que ficaram de fora e por quê.
