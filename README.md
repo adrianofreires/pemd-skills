@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.48.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
+Versão 0.49.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
 
 Próximo passo do projeto: testar o método completo com um cliente real.
 
@@ -71,7 +71,13 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 | `/pemd:viabilidade` | Verba, retorno, caixa e ponto de equilíbrio do plano |
 | `/pemd:acompanhamento` | Apresentar, colocar em prática e revisar o plano |
 
-Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente. **Não envie dados de clientes para este repositório.**
+Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente.
+
+## Agente
+
+| Agente | Para quê |
+| --- | --- |
+| `conferente` | Confere a consistência entre as entregas, a ficha e a versão resumida no fim de cada etapa e antes de validar. Só lê e aponta. Funciona onde o Claude abre subagentes (Cowork e Claude Code); no chat comum, a skill faz a mesma conferência na conversa | **Não envie dados de clientes para este repositório.**
 
 ## Estrutura
 
@@ -82,6 +88,7 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 | `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `etapa-2-direcionamento/` | Skills do Direcionamento |
 | `etapa-3-plano-tatico/` | Skills do Plano Tático |
+| `agents/` | Agente conferente |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Créditos
