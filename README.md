@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.51.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
+Versão 0.52.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
 
 Próximo passo do projeto: testar o método completo com um cliente real.
 
@@ -79,7 +79,8 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 | --- | --- |
 | `conferente` | Confere a consistência entre as entregas, a ficha e a versão resumida no fim de cada etapa e antes de validar. Só lê e aponta: recebe cópias em texto numa pasta e tem apenas ferramentas de leitura de arquivos. Funciona onde o Claude abre subagentes (Cowork e Claude Code); no chat comum, a skill faz a mesma conferência na conversa |
 | `revisor` | Revisor independente: julga se as conclusões do Diagnóstico, os objetivos, a estratégia e o plano seguem da evidência e se as premissas se sustentam. Usado antes de entregar análises com variáveis priorizadas, no fim da Etapa 2 e com o plano tático fechado. Lê cópias em texto numa pasta e pode abrir fontes na web (o Claude pode pedir permissão para isso), mas não escreve nada. No chat comum, o próprio autor faz a revisão e diz isso na entrega |
-| `verificador` | Confere no texto oficial as regras que o projeto usa (leis, normas de órgãos e conselhos, termos de plataformas) e diz se cada afirmação confere, vai além, fica aquém ou diverge do texto. Usado antes de sair uma ação que dependa de uma regra e no fim do Diagnóstico e das Etapas 2 e 3. Lê cópias em texto e abre os textos oficiais na web; o Claude pode pedir permissão para cada site, e quem usa sempre o plugin pode liberar os sites oficiais nas configurações. Não escreve nada e não é parecer jurídico | **Não envie dados de clientes para este repositório.**
+| `verificador` | Confere no texto oficial as regras que o projeto usa (leis, normas de órgãos e conselhos, termos de plataformas) e diz se cada afirmação confere, vai além, fica aquém ou diverge do texto. Usado antes de sair uma ação que dependa de uma regra e no fim do Diagnóstico e das Etapas 2 e 3. Lê cópias em texto e abre os textos oficiais na web; o Claude pode pedir permissão para cada site, e quem usa sempre o plugin pode liberar os sites oficiais nas configurações. Não escreve nada e não é parecer jurídico |
+| `pesquisador` | Pesquisa em fontes públicas os fatos de que uma skill precisa (macroambiente, mercado, concorrentes, plataformas), seguindo o `fontes.md`, e devolve achados com fonte, tipo, datas e trecho literal. Usado quando a pesquisa tem muitas buscas, um pedido por fator ou tema, para que as buscas fiquem fora da conversa principal. Não interpreta, não prioriza e não pesquisa pessoas; o Claude pode pedir permissão para cada site | **Não envie dados de clientes para este repositório.**
 
 ## Estrutura
 
@@ -90,7 +91,7 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 | `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `etapa-2-direcionamento/` | Skills do Direcionamento |
 | `etapa-3-plano-tatico/` | Skills do Plano Tático |
-| `agents/` | Agentes conferente, revisor e verificador |
+| `agents/` | Agentes conferente, revisor, verificador e pesquisador |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Créditos

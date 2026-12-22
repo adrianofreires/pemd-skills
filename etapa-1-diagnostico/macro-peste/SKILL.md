@@ -72,6 +72,8 @@ Levante de 8 a 12 variáveis por fator, priorizando o que toca o digital. Se um 
 
 Políticos e legais ficam juntos; separe se fizer sentido para o cliente.
 
+Se puder abrir subagentes, passe a pesquisa de cada fator ao agente `pesquisador`, em paralelo, como diz a seção 3 do `fontes.md`. A classificação, o contexto local e a priorização (3.2 a 3.4) continuam com você.
+
 ### 3.2 Classifique e encaminhe
 
 - Marque cada variável como **oportunidade** ou **ameaça** para esta organização.
