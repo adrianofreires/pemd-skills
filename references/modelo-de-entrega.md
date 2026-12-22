@@ -137,6 +137,15 @@ Ao fim de cada skill, antes de dizer que acabou, releia o que ela escreveu e con
 - **Decisão ou dado novo que muda um número:** procure o valor antigo no documento inteiro (texto, tabelas, cenários e saídas de script) e na ficha. Troque cada ocorrência, refaça as contas que dependiam dele e diga no texto qual cenário vale. Entregas anteriores que ficaram desatualizadas entram na ficha como correção pendente, com o valor novo e a fonte.
 - **Citação de outras entregas:** cite pelo nome completo do arquivo (`07-auditoria-midia-paga`). As do Setup levam o prefixo `setup/` (`setup/01-marca-alvo`, diferente de `01-macro-peste`), porque 01 a 04 existem no Setup e no Diagnóstico. O prefixo é um rótulo, não um caminho: o arquivo continua em `0-setup/`, e a pasta não muda de nome. Em tabelas, o número sozinho basta de 05 em diante.
 
+### Conferência entre entregas
+
+No fim de cada etapa (`04-portfolio-canais`, que fecha o Setup, `10-swot`, `15-kpis`, `16-plano-tatico` fechado e `17-acompanhamento`) e antes de marcar o projeto ou uma entrega como validada, confira o projeto inteiro (*complemento de fora do PEMD*):
+
+- **Com subagente:** salve numa pasta de trabalho, fora da pasta do cliente, uma cópia em texto de cada arquivo: as entregas, a ficha, os comentários abertos de cada documento e, se houver, os arquivos da versão resumida. Cada cópia com quebras de linha (de um Google Doc, o texto que o conector devolve, não o JSON numa linha só). Chame o agente `conferente` deste plugin e passe a ele só o caminho dessa pasta, nada da conversa. Ele tem só ferramentas de leitura de arquivos e devolve uma tabela de divergências.
+- **Sem subagente** (por exemplo, no chat comum): siga você mesmo as instruções de [agents/conferente.md](../agents/conferente.md), relendo os arquivos agora, e diga na entrega que a conferência foi feita na mesma conversa.
+
+Leve a tabela à pessoa. Corrija só o que ela aprovar; o que estiver como "decidir" vira pergunta. Registre na ficha a data da conferência e o que ficou aberto.
+
 ### Conferência da ficha
 
 Ao terminar cada skill, antes de dizer que acabou, confira a ficha (*complemento de fora do PEMD*):
