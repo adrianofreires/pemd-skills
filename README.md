@@ -77,7 +77,7 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 
 | Agente | Para quê |
 | --- | --- |
-| `conferente` | Confere a consistência entre as entregas, a ficha e a versão resumida no fim de cada etapa e antes de validar. Só lê e aponta. Funciona onde o Claude abre subagentes (Cowork e Claude Code); no chat comum, a skill faz a mesma conferência na conversa | **Não envie dados de clientes para este repositório.**
+| `conferente` | Confere a consistência entre as entregas, a ficha e a versão resumida no fim de cada etapa e antes de validar. Só lê e aponta: recebe cópias em texto numa pasta e tem apenas ferramentas de leitura de arquivos. Funciona onde o Claude abre subagentes (Cowork e Claude Code); no chat comum, a skill faz a mesma conferência na conversa | **Não envie dados de clientes para este repositório.**
 
 ## Estrutura
 

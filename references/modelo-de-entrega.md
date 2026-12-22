@@ -139,9 +139,9 @@ Ao fim de cada skill, antes de dizer que acabou, releia o que ela escreveu e con
 
 ### Conferência entre entregas
 
-No fim de cada etapa (`10-swot`, `15-kpis`, `16-plano-tatico` fechado e `17-acompanhamento`) e antes de marcar o projeto ou uma entrega como validada, confira o projeto inteiro (*complemento de fora do PEMD*):
+No fim de cada etapa (`04-portfolio-canais`, que fecha o Setup, `10-swot`, `15-kpis`, `16-plano-tatico` fechado e `17-acompanhamento`) e antes de marcar o projeto ou uma entrega como validada, confira o projeto inteiro (*complemento de fora do PEMD*):
 
-- **Com subagente:** chame o agente `conferente` deste plugin e passe a ele só a lista de arquivos (entregas, ficha e versão resumida, com caminho ou ID), nada da conversa. Ele devolve uma tabela de divergências.
+- **Com subagente:** salve numa pasta de trabalho, fora da pasta do cliente, uma cópia em texto de cada arquivo: as entregas, a ficha, os comentários abertos de cada documento e, se houver, os arquivos da versão resumida. Cada cópia com quebras de linha (de um Google Doc, o texto que o conector devolve, não o JSON numa linha só). Chame o agente `conferente` deste plugin e passe a ele só o caminho dessa pasta, nada da conversa. Ele tem só ferramentas de leitura de arquivos e devolve uma tabela de divergências.
 - **Sem subagente** (por exemplo, no chat comum): siga você mesmo as instruções de [agents/conferente.md](../agents/conferente.md), relendo os arquivos agora, e diga na entrega que a conferência foi feita na mesma conversa.
 
 Leve a tabela à pessoa. Corrija só o que ela aprovar; o que estiver como "decidir" vira pergunta. Registre na ficha a data da conferência e o que ficou aberto.
