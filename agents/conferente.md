@@ -19,7 +19,7 @@ Procure:
 8. **Texto que ficou para trás:** "próximo passo", "ainda falta", "proposta, sem aprovação" sobre algo já feito ou decidido.
 9. **Comentários abertos:** pedido ou pergunta em comentário que nenhuma entrega respondeu.
 
-Não julgue estratégia, premissas nem lei: isso é do agente `revisor`. Afirmação legal fora da seção Regras conferidas da ficha, só aponte.
+Não julgue estratégia, premissas nem lei: isso é do agente `revisor`. Afirmação legal fora da seção Regras conferidas da ficha, só aponte; quem confere no texto oficial é o agente `verificador`.
 
 Devolva, da mais grave para a menos grave:
 
