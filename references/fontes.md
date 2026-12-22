@@ -63,6 +63,15 @@ Comece pelas instituições abaixo (cobertura estrutural). Em outros países, us
 
 Se o site oficial não abrir ou o dado estiver num painel que a ferramenta não lê, diga isso e peça à pessoa que abra e informe o número, ou deixe a lacuna.
 
+**Pesquisa com subagente.** Quando a pesquisa tiver muitas buscas (por exemplo, um fator do macro-peste), você pode passá-la ao agente `pesquisador` deste plugin, um pedido por fator ou tema, ao mesmo tempo. Assim as buscas ficam fora da conversa principal. Salve numa pasta de trabalho fora da pasta do cliente e de qualquer repositório, um `PEDIDO.md` com:
+
+- o cliente em termos gerais (setor, porte, região, públicos), sem nomes de pessoas nem dados internos;
+- o que pesquisar e quantos achados por tema;
+- as fontes-mãe do setor combinadas com a pessoa e a data de hoje;
+- se quiser atualizar o projeto, os números de fontes públicas que ele já registrou, com a fonte. Números internos do cliente (receita, preços, clientes, resultados de campanha) não entram no pedido.
+
+Passe ao agente só o caminho da pasta. Ele segue as regras deste arquivo e devolve achados com fonte, tipo, datas e trecho literal, mas não interpreta nem prioriza: leitura, priorização e conferência das variáveis priorizadas (seções 2, 6 e 7) continuam com você. O Claude pode pedir permissão para cada site. Sem subagente, pesquise na própria conversa, como sempre.
+
 ## 4. Como mostrar na entrega
 
 A lista de fontes vira uma tabela:
