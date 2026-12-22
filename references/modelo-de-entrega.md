@@ -146,6 +146,8 @@ No fim de cada etapa (`04-portfolio-canais`, que fecha o Setup, `10-swot`, `15-k
 
 Leve a tabela à pessoa. Corrija só o que ela aprovar; o que estiver como "decidir" vira pergunta. Registre na ficha a data da conferência e o que ficou aberto.
 
+No fim da Etapa 2 e com o plano tático fechado, faça antes a [revisão independente](revisao-independente.md): ela julga se a estratégia segue da evidência, e as correções que provocar mudam o texto a conferir.
+
 ### Conferência da ficha
 
 Ao terminar cada skill, antes de dizer que acabou, confira a ficha (*complemento de fora do PEMD*):

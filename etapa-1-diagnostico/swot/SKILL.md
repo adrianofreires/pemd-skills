@@ -121,7 +121,8 @@ Classifique **cada** ameaça por probabilidade de ocorrer e tamanho do impacto.
 Nas duas matrizes (*complemento de fora do PEMD*):
 
 - Combine antes o que é "alto" e "baixo" e registre o motivo, quem avaliou e a data. Não use só cor.
-- Item cujo dado decisivo está em lacuna (o tamanho do mercado, o custo, a data) não entra em Foco nem em Acompanhar de perto: classifique como Examinar com cuidado ou Monitorar e diga qual dado falta.
+- Oportunidade cujo dado decisivo está em lacuna (o tamanho do mercado, o custo, a data) não entra em Foco: classifique como Examinar com cuidado e diga qual dado falta.
+- Ameaça de impacto alto cujo dado decisivo está em lacuna fica em Acompanhar de perto, com contingência: faltar o dado pede mais atenção, não menos. Diga qual dado falta, quem vai buscá-lo e até quando.
 - Se mais da metade dos itens de uma matriz cair no quadrante de cima, o critério não está separando: aponte os 3 primeiros, em ordem, com o motivo, e diga que os outros vêm depois.
 
 ## 9. Entrega

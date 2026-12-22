@@ -94,7 +94,7 @@ Registre na entrega qual armadilha mudou alguma leitura.
 
 O autor tende a confirmar o que escreveu. Antes de entregar uma análise com variáveis priorizadas, faça duas revisões (*complemento de fora do PEMD*):
 
-1. **Revisor independente.** Se você puder abrir um subagente, passe a ele o briefing de [revisao-independente.md](revisao-independente.md), com o material que ele pede, e nada da sua conversa. Sem subagente, releia como revisor cético, item por item, com as armadilhas da seção 5, e diga na entrega que a revisão foi do próprio autor.
+1. **Revisor independente.** Se você puder abrir um subagente, chame o agente `revisor` deste plugin com o material que [revisao-independente.md](revisao-independente.md) pede, e nada da sua conversa. Sem subagente, releia como revisor cético, item por item, com as armadilhas da seção 5, e diga na entrega que a revisão foi do próprio autor.
 2. **Quem conhece o lugar.** Mostre à pessoa a leitura de cada variável priorizada e pergunte se ela bate com o que ela e o cliente veem. Essa revisão vem junto com a conferência dos links (seção 7).
 
 Registre na entrega o que cada revisão apontou, o que foi aceito, o que não foi e por quê.

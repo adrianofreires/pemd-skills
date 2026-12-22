@@ -6,7 +6,7 @@ Projeto independente e não oficial, sem vínculo com o autor ou a editora. As s
 
 ## Situação
 
-Versão 0.49.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
+Versão 0.50.0: as Etapas 0 (Setup), 1 (Diagnóstico) e 2 (Direcionamento) estão completas e prontas para teste. A Etapa 3 (Plano Tático) também, com o ponto de partida do plano e as táticas para clientes, potenciais clientes, imprensa e influenciadores, colaboradores, talentos, revendedores e distribuidores, site, redes sociais e mídia paga, a viabilidade econômica e financeira e o acompanhamento do plano.
 
 Próximo passo do projeto: testar o método completo com um cliente real.
 
@@ -73,11 +73,12 @@ Para calcular CAC e ROAS, basta uma exportação dos anúncios e outra do seu CR
 
 Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto do cliente.
 
-## Agente
+## Agentes
 
 | Agente | Para quê |
 | --- | --- |
-| `conferente` | Confere a consistência entre as entregas, a ficha e a versão resumida no fim de cada etapa e antes de validar. Só lê e aponta: recebe cópias em texto numa pasta e tem apenas ferramentas de leitura de arquivos. Funciona onde o Claude abre subagentes (Cowork e Claude Code); no chat comum, a skill faz a mesma conferência na conversa | **Não envie dados de clientes para este repositório.**
+| `conferente` | Confere a consistência entre as entregas, a ficha e a versão resumida no fim de cada etapa e antes de validar. Só lê e aponta: recebe cópias em texto numa pasta e tem apenas ferramentas de leitura de arquivos. Funciona onde o Claude abre subagentes (Cowork e Claude Code); no chat comum, a skill faz a mesma conferência na conversa |
+| `revisor` | Revisor independente: julga se as conclusões do Diagnóstico, os objetivos, a estratégia e o plano seguem da evidência e se as premissas se sustentam. Usado antes de entregar análises com variáveis priorizadas, no fim da Etapa 2 e com o plano tático fechado. Lê cópias em texto numa pasta e pode abrir fontes na web (o Claude pode pedir permissão para isso), mas não escreve nada. No chat comum, o próprio autor faz a revisão e diz isso na entrega | **Não envie dados de clientes para este repositório.**
 
 ## Estrutura
 
@@ -88,7 +89,7 @@ Cada skill começa pedindo os dados de que precisa e atualiza a ficha do projeto
 | `etapa-1-diagnostico/` | Skills do Diagnóstico |
 | `etapa-2-direcionamento/` | Skills do Direcionamento |
 | `etapa-3-plano-tatico/` | Skills do Plano Tático |
-| `agents/` | Agente conferente |
+| `agents/` | Agentes conferente e revisor |
 | `references/` | Regras, modelo de entrega, referências e divergências |
 
 ## Créditos
@@ -108,7 +109,7 @@ A viabilidade econômica e financeira parte de Mitsuru Higuchi Yanaze, *Gestão 
 - [Quando a marca vende serviço](references/servicos.md)
 - [Dicionário de métricas](references/metricas.md)
 - [Fontes: como pesquisar e o que aceitar](references/fontes.md)
-- [Revisão independente: briefing para quem não fez o trabalho](references/revisao-independente.md)
+- [Revisão independente: quando pedir e o que mandar ao revisor](references/revisao-independente.md)
 
 ## Licença
 
